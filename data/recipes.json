@@ -1,0 +1,63 @@
+{
+  "_about": "Draft home-style recipes for the first 50 launch dishes. Ingredient grams are RAW weights. 'piece' dishes list ingredients for one piece; 'batch' dishes list a whole pot with its cooked weight (yield_g). Spices, salt and water are left out (negligible calories). All values are assumptions for dietitian review. Oil and ghee are 'normal' home amounts; the app offers light (x0.5) and rich (x1.5) versions.",
+  "dishes": [
+    {"name": "Roti", "basis": "piece", "unit": "piece", "unit_g": 40, "ingredients": {"atta": 30}, "note": "Plain phulka, no ghee"},
+    {"name": "Ghee roti", "basis": "piece", "unit": "piece", "unit_g": 43, "ingredients": {"atta": 30, "ghee": 3}},
+    {"name": "Missi roti", "basis": "piece", "unit": "piece", "unit_g": 50, "ingredients": {"atta": 20, "besan": 15, "onion": 5, "oil": 2}},
+    {"name": "Plain paratha", "basis": "piece", "unit": "piece", "unit_g": 60, "ingredients": {"atta": 40, "oil": 8}, "note": "Tawa paratha cooked with oil/ghee"},
+    {"name": "Aloo paratha", "basis": "piece", "unit": "piece", "unit_g": 110, "ingredients": {"atta": 45, "potato": 50, "onion": 5, "oil": 8}},
+    {"name": "Gobhi paratha", "basis": "piece", "unit": "piece", "unit_g": 105, "ingredients": {"atta": 45, "cauliflower": 45, "oil": 8}},
+    {"name": "Paneer paratha", "basis": "piece", "unit": "piece", "unit_g": 100, "ingredients": {"atta": 45, "paneer": 35, "onion": 5, "oil": 8}},
+
+    {"name": "Plain rice", "basis": "batch", "yield_g": 300, "unit": "katori", "unit_g": 150, "density": 0.8, "ingredients": {"rice": 100}, "note": "Boiled, water absorbed (about 3x raw weight)"},
+    {"name": "Jeera rice", "basis": "batch", "yield_g": 305, "unit": "katori", "unit_g": 150, "density": 0.8, "ingredients": {"rice": 100, "ghee": 5}},
+    {"name": "Veg pulao", "basis": "batch", "yield_g": 420, "unit": "katori", "unit_g": 150, "density": 0.8, "ingredients": {"rice": 100, "peas": 30, "carrot": 30, "onion": 30, "oil": 10}},
+    {"name": "Matar pulao", "basis": "batch", "yield_g": 410, "unit": "katori", "unit_g": 150, "density": 0.8, "ingredients": {"rice": 100, "peas": 50, "onion": 20, "ghee": 8}},
+    {"name": "Moong dal khichdi", "basis": "batch", "yield_g": 500, "unit": "katori", "unit_g": 180, "density": 1.0, "ingredients": {"rice": 60, "moong_dal": 40, "ghee": 8}},
+
+    {"name": "Arhar dal tadka", "basis": "batch", "yield_g": 500, "unit": "katori", "unit_g": 150, "density": 1.0, "ingredients": {"toor_dal": 100, "tomato": 50, "onion": 30, "ghee": 10}, "note": "Medium-thick home dal"},
+    {"name": "Yellow moong dal", "basis": "batch", "yield_g": 480, "unit": "katori", "unit_g": 150, "density": 1.0, "ingredients": {"moong_dal": 100, "tomato": 30, "ghee": 8}},
+    {"name": "Masoor dal", "basis": "batch", "yield_g": 480, "unit": "katori", "unit_g": 150, "density": 1.0, "ingredients": {"masoor_dal": 100, "tomato": 40, "onion": 30, "oil": 10}},
+    {"name": "Chana dal", "basis": "batch", "yield_g": 450, "unit": "katori", "unit_g": 150, "density": 1.0, "ingredients": {"chana_dal": 100, "tomato": 40, "onion": 30, "oil": 10}},
+    {"name": "Urad dal", "basis": "batch", "yield_g": 450, "unit": "katori", "unit_g": 150, "density": 1.0, "ingredients": {"urad_dal": 100, "tomato": 40, "onion": 30, "ghee": 10}},
+    {"name": "Sabut moong dal", "basis": "batch", "yield_g": 480, "unit": "katori", "unit_g": 150, "density": 1.0, "ingredients": {"moong_whole": 100, "tomato": 40, "onion": 30, "oil": 10}},
+    {"name": "Dal palak", "basis": "batch", "yield_g": 480, "unit": "katori", "unit_g": 150, "density": 1.0, "ingredients": {"toor_dal": 80, "spinach": 100, "tomato": 30, "ghee": 10}},
+    {"name": "Chana dal lauki", "basis": "batch", "yield_g": 500, "unit": "katori", "unit_g": 150, "density": 1.0, "ingredients": {"chana_dal": 70, "bottle_gourd": 200, "tomato": 40, "oil": 10}},
+    {"name": "Rajma", "basis": "batch", "yield_g": 550, "unit": "katori", "unit_g": 150, "density": 1.0, "ingredients": {"rajma": 100, "onion": 80, "tomato": 100, "ginger": 5, "garlic": 5, "oil": 15}, "note": "Dry rajma soaked and pressure cooked"},
+    {"name": "Chole", "basis": "batch", "yield_g": 550, "unit": "katori", "unit_g": 150, "density": 1.0, "ingredients": {"chana_whole": 100, "onion": 80, "tomato": 100, "ginger": 5, "garlic": 5, "oil": 15}, "note": "Uses whole Bengal gram values for kabuli chana: REVIEW"},
+    {"name": "Kala chana curry", "basis": "batch", "yield_g": 500, "unit": "katori", "unit_g": 150, "density": 1.0, "ingredients": {"chana_whole": 100, "onion": 60, "tomato": 80, "oil": 12}},
+
+    {"name": "Aloo gobhi", "basis": "batch", "yield_g": 480, "unit": "katori", "unit_g": 120, "density": 0.65, "ingredients": {"potato": 250, "cauliflower": 250, "onion": 50, "tomato": 50, "oil": 20}, "note": "Dry sabzi"},
+    {"name": "Aloo matar", "basis": "batch", "yield_g": 700, "unit": "katori", "unit_g": 150, "density": 1.0, "ingredients": {"potato": 250, "peas": 150, "tomato": 150, "onion": 60, "oil": 20}, "note": "With gravy"},
+    {"name": "Jeera aloo", "basis": "batch", "yield_g": 430, "unit": "katori", "unit_g": 120, "density": 0.65, "ingredients": {"potato": 500, "oil": 20}},
+    {"name": "Aloo tamatar", "basis": "batch", "yield_g": 750, "unit": "katori", "unit_g": 150, "density": 1.0, "ingredients": {"potato": 300, "tomato": 200, "oil": 15}, "note": "Rasedar (thin gravy)"},
+    {"name": "Bhindi masala", "basis": "batch", "yield_g": 380, "unit": "katori", "unit_g": 100, "density": 0.6, "ingredients": {"okra": 400, "onion": 100, "tomato": 50, "oil": 25}},
+    {"name": "Baingan bharta", "basis": "batch", "yield_g": 450, "unit": "katori", "unit_g": 120, "density": 0.9, "ingredients": {"brinjal": 500, "onion": 100, "tomato": 100, "oil": 15}},
+    {"name": "Lauki sabzi", "basis": "batch", "yield_g": 430, "unit": "katori", "unit_g": 130, "density": 0.85, "ingredients": {"bottle_gourd": 500, "tomato": 60, "oil": 12}},
+    {"name": "Patta gobhi sabzi", "basis": "batch", "yield_g": 400, "unit": "katori", "unit_g": 110, "density": 0.6, "ingredients": {"cabbage": 500, "peas": 50, "oil": 15}},
+    {"name": "Gajar matar", "basis": "batch", "yield_g": 430, "unit": "katori", "unit_g": 120, "density": 0.65, "ingredients": {"carrot": 300, "peas": 200, "oil": 15}},
+    {"name": "Mix veg", "basis": "batch", "yield_g": 600, "unit": "katori", "unit_g": 130, "density": 0.75, "ingredients": {"potato": 150, "carrot": 100, "peas": 100, "cauliflower": 100, "french_beans": 100, "onion": 50, "tomato": 80, "oil": 20}},
+    {"name": "Palak aloo", "basis": "batch", "yield_g": 450, "unit": "katori", "unit_g": 130, "density": 0.85, "ingredients": {"spinach": 400, "potato": 200, "onion": 50, "oil": 15}},
+
+    {"name": "Palak paneer", "basis": "batch", "yield_g": 650, "unit": "katori", "unit_g": 150, "density": 1.0, "ingredients": {"spinach": 400, "paneer": 200, "onion": 60, "tomato": 60, "oil": 15}, "note": "Home style, no cream"},
+    {"name": "Matar paneer", "basis": "batch", "yield_g": 750, "unit": "katori", "unit_g": 150, "density": 1.0, "ingredients": {"paneer": 200, "peas": 150, "onion": 80, "tomato": 150, "oil": 20}},
+    {"name": "Paneer bhurji", "basis": "batch", "yield_g": 340, "unit": "katori", "unit_g": 120, "density": 0.6, "ingredients": {"paneer": 200, "onion": 60, "tomato": 60, "capsicum": 40, "oil": 10}},
+    {"name": "Raw paneer", "basis": "piece", "unit": "piece", "unit_g": 25, "ingredients": {"paneer": 25}, "note": "One cube, about 25 g"},
+
+    {"name": "Poha", "basis": "batch", "yield_g": 330, "unit": "katori", "unit_g": 120, "density": 0.55, "ingredients": {"poha": 100, "onion": 40, "potato": 50, "peas": 30, "peanuts": 15, "oil": 10}},
+    {"name": "Upma", "basis": "batch", "yield_g": 450, "unit": "katori", "unit_g": 150, "density": 0.75, "ingredients": {"suji": 100, "onion": 40, "carrot": 20, "peas": 20, "oil": 12}},
+    {"name": "Besan chilla", "basis": "piece", "unit": "piece", "unit_g": 70, "ingredients": {"besan": 30, "onion": 10, "tomato": 10, "oil": 4}},
+    {"name": "Moong dal chilla", "basis": "piece", "unit": "piece", "unit_g": 70, "ingredients": {"moong_dal": 30, "onion": 10, "oil": 4}, "note": "Raw dal weight before soaking"},
+
+    {"name": "Boiled egg", "basis": "piece", "unit": "piece", "unit_g": 50, "ingredients": {"egg_boiled": 50}, "note": "One large egg, edible part"},
+    {"name": "Omelette", "basis": "piece", "unit": "piece", "unit_g": 125, "ingredients": {"egg_raw": 100, "onion": 15, "tomato": 10, "oil": 5}, "note": "One omelette = 2 eggs"},
+    {"name": "Egg bhurji", "basis": "batch", "yield_g": 300, "unit": "katori", "unit_g": 120, "density": 0.6, "ingredients": {"egg_raw": 200, "onion": 60, "tomato": 60, "oil": 10}, "note": "4 eggs"},
+
+    {"name": "Chicken curry", "basis": "batch", "yield_g": 850, "unit": "katori", "unit_g": 150, "density": 1.0, "ingredients": {"chicken_curry_cut": 500, "onion": 150, "tomato": 150, "curd": 50, "ginger": 10, "garlic": 10, "oil": 30}, "note": "Chicken weight is edible meat, bones excluded"},
+    {"name": "Grilled chicken breast", "basis": "piece", "unit": "piece", "unit_g": 110, "ingredients": {"chicken_breast": 150, "oil": 5}, "note": "150 g raw breast cooks down to about 110 g"},
+
+    {"name": "Dahi", "basis": "piece", "unit": "katori", "unit_g": 150, "density": 1.05, "ingredients": {"curd": 150}, "note": "Home curd from whole milk"},
+    {"name": "Kheera raita", "basis": "batch", "yield_g": 300, "unit": "katori", "unit_g": 150, "density": 1.05, "ingredients": {"curd": 200, "cucumber": 100}},
+    {"name": "Full cream milk", "basis": "piece", "unit": "glass", "unit_g": 258, "density": 1.03, "ingredients": {"milk_full_cream": 258}, "note": "One 250 ml glass"}
+  ]
+}
