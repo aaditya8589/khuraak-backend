@@ -10,6 +10,7 @@ Usage:  python scripts/build_dish_nutrition.py
 from __future__ import annotations
 
 import csv
+import json
 import sys
 from pathlib import Path
 
@@ -20,7 +21,7 @@ from openpyxl.comments import Comment  # noqa: E402
 from openpyxl.styles import Alignment, Font, PatternFill  # noqa: E402
 from openpyxl.utils import get_column_letter  # noqa: E402
 
-from app.nutrition import DATA, OIL_LEVELS, batch_weight, compute, load_ingredients, load_recipes  # noqa: E402
+from app.nutrition import DATA, FATS, OIL_LEVELS, batch_weight, compute, load_ingredients, load_recipes  # noqa: E402
 
 SOURCE = "Computed from IFCT 2017 ingredients x draft home recipe (data/recipes.json)"
 
@@ -194,11 +195,41 @@ def build_workbook(recipes, ingredients_csv: Path, out: Path) -> None:
     wb.save(out)
 
 
+def write_app_dishes(recipes, ingredients) -> Path:
+    """Dish data bundled into the Android app (assets/dishes.json)."""
+    with open(DATA / "north_indian_dishes.csv", encoding="utf-8") as f:
+        meta = {r["name"]: r for r in csv.DictReader(f)}
+    dishes = []
+    for r in recipes:
+        m = meta[r["name"]]
+        has_fat = any(i in FATS for i in r["ingredients"])
+        dishes.append({
+            "id": m["id"],
+            "name": r["name"],
+            "aliases": [a for a in m["aliases"].split("|") if a],
+            "category": m["category"],
+            "diet": m["diet"],
+            "unit": r["unit"],
+            "unit_g": r["unit_g"],
+            "density": r.get("density"),
+            "has_fat": has_fat,
+            "per_100g": {
+                level: compute(r, ingredients, level).per_100g
+                for level in (OIL_LEVELS if has_fat else ["normal"])
+            },
+        })
+    out = DATA / "app_dishes.json"
+    with open(out, "w", encoding="utf-8") as f:
+        json.dump({"source": SOURCE, "dishes": dishes}, f, ensure_ascii=False, indent=1)
+    return out
+
+
 def main() -> None:
     ingredients = load_ingredients()
     recipes = load_recipes()
     rows = write_nutrition_csv(recipes, ingredients)
     filled = update_dish_list(recipes, ingredients)
+    write_app_dishes(recipes, ingredients)
     build_workbook(recipes, DATA / "ingredients.csv", DATA / "dietitian_review.xlsx")
     print(f"{len(rows)} dishes computed; {filled} filled in north_indian_dishes.csv; review workbook written")
 
