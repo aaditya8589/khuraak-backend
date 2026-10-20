@@ -1,18 +1,22 @@
-ingredient_id,name,ifct_code,ifct_name,kcal_per_100g,protein_g,carbs_g,fat_g,fibre_g,water_g,source,note
+ingredient_id,name,source_code,source_name,kcal_per_100g,protein_g,carbs_g,fat_g,fibre_g,water_g,source,note
 atta,Wheat flour (atta),A019,"Wheat flour, atta",320.3,10.57,64.17,1.53,11.36,11.1,IFCT 2017 (NIN),
 rice,"Rice, raw, milled",A015,"Rice, raw, milled",356.4,7.94,78.24,0.52,2.81,9.93,IFCT 2017 (NIN),
 poha,Rice flakes (poha),A011,Rice flakes,353.7,7.44,76.75,1.14,3.46,10.36,IFCT 2017 (NIN),
 suji,Semolina (suji/rava),A022,"Wheat, semolina",333.7,11.38,68.43,0.74,9.72,8.94,IFCT 2017 (NIN),
+makki_atta,Maize flour (makki ka atta),A006,"Maize, dry",334.1,8.8,64.77,3.77,12.24,9.26,IFCT 2017 (NIN),IFCT dry maize used for maize flour
+bajra,Bajra (pearl millet) flour,A003,Bajra,348.0,10.96,61.78,5.43,11.49,8.97,IFCT 2017 (NIN),IFCT whole bajra used for bajra flour
 toor_dal,Arhar/toor dal,B021,"Red gram, dal",330.8,21.7,55.23,1.56,9.06,9.2,IFCT 2017 (NIN),
 moong_dal,"Moong dal (yellow, split)",B010,"Green gram, dal",325.8,23.88,52.59,1.35,9.37,9.77,IFCT 2017 (NIN),
 moong_whole,"Moong, whole (green)",B011,"Green gram, whole",293.7,22.53,46.13,1.14,17.04,9.95,IFCT 2017 (NIN),
 masoor_dal,Masoor dal,B013,Lentil dal,322.4,24.35,52.53,0.75,10.43,9.71,IFCT 2017 (NIN),
 chana_dal,Chana dal,B001,"Bengal gram, dal",329.1,21.55,46.72,5.31,15.15,9.18,IFCT 2017 (NIN),
 urad_dal,Urad dal,B003,"Black gram, dal",324.1,23.06,51.0,1.69,11.93,9.16,IFCT 2017 (NIN),
+urad_whole,"Urad, whole (black)",B004,"Black gram, whole",291.3,21.97,43.99,1.58,20.41,8.7,IFCT 2017 (NIN),
 rajma,"Rajma, red (dry)",B020,"Rajmah, red",299.2,19.91,48.61,1.77,16.57,9.87,IFCT 2017 (NIN),
-chana_whole,"Chana, whole (dry)",B002,"Bengal gram, whole",287.0,18.77,39.56,5.11,25.22,8.56,IFCT 2017 (NIN),IFCT has only whole Bengal gram; used for both kala chana and kabuli chana (chole). Kabuli has less fibre: REVIEW
-besan,Besan (gram flour),B001,"Bengal gram, dal",329.1,21.55,46.72,5.31,15.15,9.18,IFCT 2017 (NIN),DERIVED: besan is ground chana dal; uses IFCT chana dal values: REVIEW
+chana_whole,"Kala chana (whole Bengal gram, dry)",B002,"Bengal gram, whole",287.0,18.77,39.56,5.11,25.22,8.56,IFCT 2017 (NIN),
 peanuts,Groundnut (peanuts),H012,Ground nut,520.1,23.65,17.27,39.63,10.38,6.97,IFCT 2017 (NIN),
+almonds,Almonds,H001,Almond,609.2,18.41,3.04,58.49,13.06,4.37,IFCT 2017 (NIN),
+cashew,Cashew nuts,H005,Cashew nut,582.7,18.78,25.46,45.2,3.86,4.44,IFCT 2017 (NIN),
 potato,Potato,F006,"Potato, brown skin, big",69.8,1.54,14.89,0.23,1.71,80.72,IFCT 2017 (NIN),
 cauliflower,Cauliflower,D036,Cauliflower,22.9,2.15,2.03,0.44,3.71,90.76,IFCT 2017 (NIN),
 peas,"Green peas, fresh",D061,"Peas, fresh",81.3,7.25,11.88,0.13,6.32,73.37,IFCT 2017 (NIN),
@@ -20,23 +24,42 @@ onion,Onion,G017,"Onion, big",48.0,1.5,9.56,0.24,2.45,85.76,IFCT 2017 (NIN),
 tomato,"Tomato, ripe",D076,"Tomato, ripe, local",19.6,0.9,2.71,0.47,1.77,93.62,IFCT 2017 (NIN),
 okra,Bhindi (ladies finger),D056,Ladies finger,27.5,2.08,3.62,0.22,4.08,89.06,IFCT 2017 (NIN),
 spinach,Spinach (palak),C033,Spinach,24.4,2.14,2.05,0.64,2.38,90.31,IFCT 2017 (NIN),
+methi,Methi (fenugreek leaves),C020,Fenugreek leaves,34.4,3.68,2.17,0.83,4.9,86.73,IFCT 2017 (NIN),
+sarson,Sarson (mustard leaves),C026,Mustard leaves,30.4,3.52,2.41,0.51,3.92,88.17,IFCT 2017 (NIN),
 bottle_gourd,Lauki (bottle gourd),D007,"Bottle gourd, elongate, pale green",11.0,0.53,1.68,0.13,2.12,95.17,IFCT 2017 (NIN),
+karela,Karela (bitter gourd),D004,"Bitter gourd, jagged, teeth ridges, elongate",20.8,1.44,2.82,0.24,3.78,90.87,IFCT 2017 (NIN),
+kaddu,Kaddu (pumpkin),D066,"Pumpkin, orange, round",23.2,0.84,4.0,0.16,2.56,91.85,IFCT 2017 (NIN),
 brinjal,Baingan (brinjal),D010,Brinjal-1,27.2,1.77,3.49,0.39,3.57,89.95,IFCT 2017 (NIN),IFCT lists several varieties; Brinjal-1 used
 cabbage,"Cabbage, green",C015,"Cabbage, green",21.5,1.36,3.25,0.12,2.76,91.85,IFCT 2017 (NIN),
 carrot,Carrot,F002,"Carrot, orange",33.2,0.95,5.55,0.47,4.18,87.69,IFCT 2017 (NIN),
 capsicum,"Capsicum, green",D033,"Capsicum, green",16.3,1.11,1.84,0.34,2.06,93.89,IFCT 2017 (NIN),
 french_beans,French beans,D049,"French beans, country",24.4,2.49,2.68,0.26,4.38,89.14,IFCT 2017 (NIN),
 cucumber,Cucumber,D043,"Cucumber, green, elongate",19.6,0.71,3.48,0.16,2.14,92.96,IFCT 2017 (NIN),
+mushroom,Button mushroom,J001,"Button mushroom, fresh",27.5,3.68,1.98,0.42,3.11,90.09,IFCT 2017 (NIN),
+banana,"Banana, ripe",E012,"Banana, ripe, robusta",105.2,1.23,23.63,0.33,1.94,71.93,IFCT 2017 (NIN),
 ginger,"Ginger, fresh",G014,"Ginger, fresh",55.0,2.22,8.97,0.85,5.36,81.27,IFCT 2017 (NIN),
 garlic,Garlic,G011,"Garlic, big clove",123.8,6.92,21.93,0.16,5.22,64.38,IFCT 2017 (NIN),
 paneer,Paneer,L003,Paneer,257.9,18.86,12.41,14.78,0.0,51.96,IFCT 2017 (NIN),
+khoa,Khoa (mawa),L004,Khoa,316.0,16.34,16.53,20.62,0.0,42.51,IFCT 2017 (NIN),
 milk_cow,"Milk, cow, whole",L002,"Milk, whole, Cow",72.9,3.26,4.94,4.48,0.0,86.64,IFCT 2017 (NIN),
 milk_full_cream,"Milk, full cream",L001,"Milk, whole, Buffalo",107.3,3.68,8.39,6.58,0.0,80.68,IFCT 2017 (NIN),"Uses IFCT buffalo milk (about 6.5% fat), close to packaged full cream milk (6%): REVIEW"
-curd,Curd (dahi),L002,"Milk, whole, Cow",72.9,3.26,4.94,4.48,0.0,86.64,IFCT 2017 (NIN),"DERIVED: home curd from whole cow milk; IFCT has no curd entry, so milk values used: REVIEW"
 egg_raw,"Egg, whole, raw",M001,"Egg, poultry, whole, raw",134.8,13.28,0.0,9.15,0.0,76.51,IFCT 2017 (NIN),
 egg_boiled,"Egg, whole, boiled",M004,"Egg, poultry, whole, boiled",147.7,13.43,0.0,10.54,0.0,73.46,IFCT 2017 (NIN),
 chicken_curry_cut,"Chicken, leg, skinless",N001,"Chicken, poultry, leg, skinless",191.5,19.44,0.0,12.64,0.0,67.61,IFCT 2017 (NIN),Curry cut approximated by leg meat (edible portion) | Energy missing or inconsistent in source; computed from macros (Atwater 4/4/9/2): REVIEW
 chicken_breast,"Chicken breast, skinless",N003,"Chicken, poultry, breast, skinless",168.3,21.81,0.0,9.0,0.0,67.15,IFCT 2017 (NIN),IFCT fat (9 g) is much higher than most databases report for skinless breast: REVIEW
+mutton,Mutton (goat meat),O001,"Goat, shoulder, meat",188.1,20.33,0.0,11.94,0.0,66.39,IFCT 2017 (NIN),IFCT goat shoulder meat
 ghee,Ghee,T013,Ghee,900.0,0.0,0.0,100.0,0.0,0.0,IFCT 2017 (NIN),Energy missing or inconsistent in source; computed from macros (Atwater 4/4/9/2): REVIEW
 oil,Cooking oil (refined sunflower),T012,Sunflower oil,900.0,0.0,0.0,100.0,0.0,0.0,IFCT 2017 (NIN),Most refined oils have near-identical energy | Energy missing or inconsistent in source; computed from macros (Atwater 4/4/9/2): REVIEW
 mustard_oil,Mustard oil,T006,Mustard oil,900.0,0.0,0.0,100.0,0.0,0.0,IFCT 2017 (NIN),Energy missing or inconsistent in source; computed from macros (Atwater 4/4/9/2): REVIEW
+sugar,Sugar (white),19335,"SUGARS,GRANULATED",387.0,0.0,99.98,0.0,0.0,0.02,USDA SR28,
+butter,"Butter, salted",01001,"BUTTER,WITH SALT",717.0,0.85,0.06,81.11,0.0,15.87,USDA SR28,
+cream,Fresh cream,01052,"CREAM,FLUID,LT WHIPPING",292.0,2.17,2.96,30.91,0.0,63.5,USDA SR28,USDA light whipping cream (about 31% fat); Indian fresh cream is often 25%: REVIEW
+maida,Maida (refined wheat flour),20081,"WHEAT FLR,WHITE,ALL-PURPOSE,ENR,BLEACHED",364.0,10.33,73.61,0.98,2.7,11.92,USDA SR28,
+bread_white,White bread,18069,"BREAD,WHITE,COMMLY PREP (INCL SOFT BREAD CRUMBS)",266.0,8.85,46.72,3.33,2.7,36.42,USDA SR28,
+oats,"Oats, rolled",08120,"CEREALS,OATS,REG & QUICK,NOT FORT,DRY",379.0,13.15,57.6,6.52,10.1,10.84,USDA SR28,
+raisins,Raisins (kishmish),09298,"RAISINS,SEEDLESS",299.0,3.07,75.48,0.46,3.7,15.43,USDA SR28,
+soya_chunks,Soya chunks (dry),16117,"SOY FLOUR,DEFATTED",327.0,51.46,16.42,1.22,17.5,7.25,USDA SR28,USDA defatted soy flour; soya chunks are made from it
+besan,Besan (gram flour),16157,CHICKPEA FLOUR (BESAN),387.0,22.39,47.02,6.69,10.8,10.28,USDA SR28,
+kabuli_chana,Kabuli chana (dry),16056,"CHICKPEAS (GARBANZO BNS,BENGAL GM),MATURE SEEDS,RAW",378.0,20.47,50.75,6.04,12.2,7.68,USDA SR28,
+curd,"Curd (dahi), whole milk",01116,"YOGURT,PLN,WHL MILK,8 GRAMS PROT PER 8 OZ",61.0,3.47,4.66,3.25,0.0,87.9,USDA SR28,USDA plain whole-milk yogurt; IFCT has no curd entry
+milk_toned,"Milk, toned",01077,"MILK,WHL,3.25% MILKFAT,W/ ADDED VITAMIN D",61.0,3.15,4.8,3.25,0.0,88.13,USDA SR28,USDA whole milk (3.25% fat) used for Indian toned milk (3% fat): REVIEW

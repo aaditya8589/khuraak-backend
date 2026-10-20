@@ -6,8 +6,8 @@ INGREDIENTS = load_ingredients()
 RECIPES = {r["name"]: r for r in load_recipes()}
 
 
-def test_fifty_launch_dishes():
-    assert len(RECIPES) == 50
+def test_hundred_launch_dishes():
+    assert len(RECIPES) == 100
 
 
 @pytest.mark.parametrize("name", sorted(RECIPES))

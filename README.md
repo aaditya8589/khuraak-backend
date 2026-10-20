@@ -53,23 +53,26 @@ psql "$DATABASE_URL" -f db/schema.sql
 Fill the nutrition columns by building each dish from IFCT 2017 ingredient values, then
 email the sheet to the reviewer with `review_status` and `reviewer_notes` as their columns.
 
-## Dish nutrition (first 50 dishes)
+## Dish nutrition (100 dishes)
 
 | File | What it is |
 |---|---|
-| `data/ingredients.csv` | 41 raw ingredients per 100 g from IFCT 2017 (NIN), built by `scripts/import_ifct.py` |
-| `data/recipes.json` | Draft home recipes for 50 dishes: raw grams, cooked weight, serving size |
+| `data/ingredients.csv` | 64 raw ingredients per 100 g: IFCT 2017 (NIN) first, USDA SR28 for items IFCT lacks; built by `scripts/import_ingredients.py` |
+| `data/recipes.json` | Draft home recipes for 100 dishes: raw grams, cooked weight, serving size |
 | `app/nutrition.py` | Calculates per 100 g and per serving, with light/normal/rich oil levels |
-| `data/dish_nutrition.csv` | Output for all 50 dishes |
+| `data/dish_nutrition.csv` | Output for all 100 dishes |
+| `data/app_dishes.json` | Dish data for the Android app (copy to `app/src/main/assets/dishes.json`) |
 | `data/dietitian_review.xlsx` | Review workbook with live formulas: edit grams, totals recalculate |
 
 To change a recipe, edit `data/recipes.json` and run `python scripts/build_dish_nutrition.py`
 (needs `pip install openpyxl`). It refreshes the CSVs and the review workbook.
 
-Source: Indian Food Composition Tables 2017, National Institute of Nutrition, Hyderabad,
-via the MIT-licensed transcription at github.com/ifct2017/compositions. Rows marked REVIEW use a
-substitute (curd, besan, kabuli chana) or an energy value recomputed from macros because the
-transcribed value was missing or inconsistent (oils, ghee, chicken leg).
+Sources: Indian Food Composition Tables 2017, National Institute of Nutrition, Hyderabad, via the
+MIT-licensed transcription at github.com/ifct2017/compositions; and the USDA National Nutrient
+Database for Standard Reference, Release 28 (public domain) for sugar, butter, cream, maida, bread,
+oats, raisins, soya chunks, besan, kabuli chana, curd and toned milk. Rows marked REVIEW use a
+substitute or an energy value recomputed from macros because the source value was missing or
+inconsistent (oils, ghee, chicken leg).
 
 ## Android app (set up separately)
 

@@ -105,7 +105,7 @@ def build_workbook(recipes, ingredients_csv: Path, out: Path) -> None:
         ("Thank you for reviewing. These are draft values for an app that helps Indians track calories and protein using home food.", False),
         ("", False),
         ("How the numbers are built", True),
-        ("1. Ingredients sheet: nutrition per 100 g RAW, from the Indian Food Composition Tables 2017 (NIN, Hyderabad).", False),
+        ("1. Ingredients sheet: nutrition per 100 g RAW, from the Indian Food Composition Tables 2017 (NIN, Hyderabad); USDA SR28 only for items IFCT lacks (sugar, butter, cream, maida, bread, oats, soya chunks, curd, besan).", False),
         ("2. Recipes sheet: a typical North Indian home recipe for each dish, in raw grams (spices, salt and water left out).", False),
         ("3. Dishes sheet: totals / cooked weight = nutrition per 100 g, then per serving (katori, roti, piece, glass).", False),
         ("", False),
@@ -117,7 +117,8 @@ def build_workbook(recipes, ingredients_csv: Path, out: Path) -> None:
         ("Questions we most want answered", True),
         ("- Are the oil and ghee amounts realistic for an average home? (The app also offers light x0.5 and rich x1.5.)", False),
         ("- Are the cooked weights (yield) and serving sizes reasonable?", False),
-        ("- Are the curd, besan and kabuli chana substitutions acceptable?", False),
+        ("- Are the fried-item oil absorption estimates (puri, samosa, pakora, gulab jamun) reasonable?", False),
+        ("- Rows marked REVIEW use a substitute: please check those (for example fresh cream, toned milk, rasgulla).", False),
     ]
     for i, (text, bold) in enumerate(lines, 1):
         ws.cell(row=i, column=1, value=text).font = Font(name=FONT, bold=bold, size=14 if i == 1 else 11)
@@ -125,14 +126,15 @@ def build_workbook(recipes, ingredients_csv: Path, out: Path) -> None:
 
     # --- Ingredients ---
     wi = wb.create_sheet("Ingredients")
-    cols = ["Ingredient ID", "Name", "IFCT code", "IFCT name", "kcal / 100 g", "Protein g", "Carbs g",
-            "Fat g", "Fibre g", "Note"]
-    header(wi, cols, [18, 30, 10, 32, 11, 10, 10, 10, 10, 70])
+    cols = ["Ingredient ID", "Name", "Source code", "Source food name", "kcal / 100 g", "Protein g", "Carbs g",
+            "Fat g", "Fibre g", "Note", "Source"]
+    header(wi, cols, [18, 30, 11, 36, 11, 10, 10, 10, 10, 70, 16])
     with open(ingredients_csv, encoding="utf-8") as f:
         ing_rows = list(csv.DictReader(f))
     for i, r in enumerate(ing_rows, 2):
-        vals = [r["ingredient_id"], r["name"], r["ifct_code"], r["ifct_name"], float(r["kcal_per_100g"]),
-                float(r["protein_g"]), float(r["carbs_g"]), float(r["fat_g"]), float(r["fibre_g"]), r["note"]]
+        vals = [r["ingredient_id"], r["name"], r["source_code"], r["source_name"], float(r["kcal_per_100g"]),
+                float(r["protein_g"]), float(r["carbs_g"]), float(r["fat_g"]), float(r["fibre_g"]), r["note"],
+                r["source"]]
         for j, v in enumerate(vals, 1):
             c = wi.cell(row=i, column=j, value=v)
             c.font = INPUT if 5 <= j <= 9 else BODY
@@ -140,8 +142,9 @@ def build_workbook(recipes, ingredients_csv: Path, out: Path) -> None:
                 c.fill = PatternFill("solid", fgColor="FDE2C4")
     last_ing = len(ing_rows) + 1
     wi.cell(row=last_ing + 2, column=1,
-            value="Source: Indian Food Composition Tables 2017, National Institute of Nutrition, Hyderabad "
-                  "(transcribed in github.com/ifct2017/compositions). Per 100 g edible portion, raw.").font = Font(name=FONT, italic=True)
+            value="Sources: Indian Food Composition Tables 2017, National Institute of Nutrition, Hyderabad "
+                  "(github.com/ifct2017/compositions); USDA National Nutrient Database for Standard Reference, "
+                  "Release 28, only for items IFCT lacks. Per 100 g edible portion; carbs exclude fibre.").font = Font(name=FONT, italic=True)
 
     # --- Recipes (one row per ingredient) ---
     wr = wb.create_sheet("Recipes")
