@@ -1,5 +1,5 @@
 {
- "_about": "Draft home-style recipes for the first 50 launch dishes. Ingredient grams are RAW weights. 'piece' dishes list ingredients for one piece; 'batch' dishes list a whole pot with its cooked weight (yield_g). Spices, salt and water are left out (negligible calories). All values are assumptions for dietitian review. Oil and ghee are 'normal' home amounts; the app offers light (x0.5) and rich (x1.5) versions.",
+ "_about": "Draft home-style recipes for the 150 launch dishes. Ingredient grams are RAW weights. 'piece' dishes list ingredients for one piece; 'batch' dishes list a whole pot with its cooked weight (yield_g). Spices, salt and water are left out (negligible calories). All values are assumptions for dietitian review. Oil and ghee are 'normal' home amounts; the app offers light (x0.5) and rich (x1.5) versions.",
  "dishes": [
   {
    "name": "Roti",
@@ -1352,6 +1352,694 @@
     "sugar": 18
    },
    "note": "One piece with absorbed syrup; chenna approximated by paneer: REVIEW"
+  },
+  {
+   "name": "Mooli paratha",
+   "basis": "piece",
+   "unit": "piece",
+   "unit_g": 110,
+   "ingredients": {
+    "atta": 45,
+    "mooli": 50,
+    "oil": 8
+   },
+   "note": "Grated mooli, water squeezed out"
+  },
+  {
+   "name": "Pyaaz paratha",
+   "basis": "piece",
+   "unit": "piece",
+   "unit_g": 100,
+   "ingredients": {
+    "atta": 45,
+    "onion": 40,
+    "oil": 8
+   }
+  },
+  {
+   "name": "Lachha paratha",
+   "basis": "piece",
+   "unit": "piece",
+   "unit_g": 70,
+   "ingredients": {
+    "atta": 45,
+    "ghee": 10
+   },
+   "note": "Layered with ghee, cooked on tawa"
+  },
+  {
+   "name": "Bhatura",
+   "basis": "piece",
+   "unit": "piece",
+   "unit_g": 80,
+   "ingredients": {
+    "maida": 50,
+    "curd": 8,
+    "oil": 15
+   },
+   "note": "Deep fried; about 15 g oil absorbed"
+  },
+  {
+   "name": "Kulcha",
+   "basis": "piece",
+   "unit": "piece",
+   "unit_g": 80,
+   "ingredients": {
+    "maida": 55,
+    "curd": 5,
+    "butter": 5
+   },
+   "note": "Plain tawa kulcha with butter; stuffed Amritsari kulcha is heavier"
+  },
+  {
+   "name": "Pav",
+   "basis": "piece",
+   "unit": "piece",
+   "unit_g": 40,
+   "ingredients": {
+    "bread_white": 40
+   },
+   "note": "One ladi pav; same composition as white bread"
+  },
+  {
+   "name": "Masala khichdi",
+   "basis": "batch",
+   "yield_g": 850,
+   "unit": "katori",
+   "unit_g": 150,
+   "density": 0.9,
+   "ingredients": {
+    "rice": 100,
+    "moong_dal": 50,
+    "potato": 50,
+    "peas": 40,
+    "carrot": 30,
+    "onion": 40,
+    "tomato": 40,
+    "ghee": 15
+   }
+  },
+  {
+   "name": "Sabut masoor dal",
+   "basis": "batch",
+   "yield_g": 600,
+   "unit": "katori",
+   "unit_g": 150,
+   "density": 1.0,
+   "ingredients": {
+    "masoor_whole": 100,
+    "onion": 40,
+    "tomato": 50,
+    "oil": 10
+   },
+   "note": "Dry dal weight"
+  },
+  {
+   "name": "Lobia curry",
+   "basis": "batch",
+   "yield_g": 550,
+   "unit": "katori",
+   "unit_g": 150,
+   "density": 1.0,
+   "ingredients": {
+    "lobia": 100,
+    "onion": 60,
+    "tomato": 80,
+    "ginger": 5,
+    "garlic": 5,
+    "oil": 15
+   },
+   "note": "Dry lobia soaked and pressure cooked"
+  },
+  {
+   "name": "Bhindi do pyaza",
+   "basis": "batch",
+   "yield_g": 520,
+   "unit": "katori",
+   "unit_g": 100,
+   "density": 0.6,
+   "ingredients": {
+    "okra": 500,
+    "onion": 200,
+    "tomato": 50,
+    "oil": 35
+   }
+  },
+  {
+   "name": "Tinda sabzi",
+   "basis": "batch",
+   "yield_g": 500,
+   "unit": "katori",
+   "unit_g": 130,
+   "density": 0.85,
+   "ingredients": {
+    "tinda": 500,
+    "onion": 50,
+    "tomato": 80,
+    "oil": 15
+   }
+  },
+  {
+   "name": "Tori sabzi",
+   "basis": "batch",
+   "yield_g": 450,
+   "unit": "katori",
+   "unit_g": 130,
+   "density": 0.85,
+   "ingredients": {
+    "tori": 500,
+    "onion": 50,
+    "tomato": 60,
+    "oil": 12
+   }
+  },
+  {
+   "name": "Arbi sabzi",
+   "basis": "batch",
+   "yield_g": 450,
+   "unit": "katori",
+   "unit_g": 100,
+   "density": 0.7,
+   "ingredients": {
+    "arbi": 500,
+    "oil": 35
+   },
+   "note": "Boiled, peeled and shallow fried with ajwain"
+  },
+  {
+   "name": "Aloo methi",
+   "basis": "batch",
+   "yield_g": 450,
+   "unit": "katori",
+   "unit_g": 120,
+   "density": 0.65,
+   "ingredients": {
+    "potato": 400,
+    "methi": 200,
+    "oil": 25
+   }
+  },
+  {
+   "name": "Beans aloo",
+   "basis": "batch",
+   "yield_g": 400,
+   "unit": "katori",
+   "unit_g": 120,
+   "density": 0.6,
+   "ingredients": {
+    "french_beans": 300,
+    "potato": 150,
+    "oil": 15
+   }
+  },
+  {
+   "name": "Parwal sabzi",
+   "basis": "batch",
+   "yield_g": 500,
+   "unit": "katori",
+   "unit_g": 120,
+   "density": 0.7,
+   "ingredients": {
+    "parwal": 500,
+    "potato": 100,
+    "onion": 40,
+    "oil": 25
+   }
+  },
+  {
+   "name": "Soya keema",
+   "basis": "batch",
+   "yield_g": 650,
+   "unit": "katori",
+   "unit_g": 150,
+   "density": 0.9,
+   "ingredients": {
+    "soya_chunks": 100,
+    "peas": 100,
+    "onion": 100,
+    "tomato": 120,
+    "ginger": 5,
+    "garlic": 5,
+    "oil": 20
+   },
+   "note": "Dry soya chunks weight"
+  },
+  {
+   "name": "Chana saag",
+   "basis": "batch",
+   "yield_g": 650,
+   "unit": "katori",
+   "unit_g": 150,
+   "density": 1.0,
+   "ingredients": {
+    "kabuli_chana": 100,
+    "spinach": 300,
+    "onion": 60,
+    "tomato": 80,
+    "oil": 15
+   },
+   "note": "Dry chana weight"
+  },
+  {
+   "name": "Lauki kofta",
+   "basis": "batch",
+   "yield_g": 750,
+   "unit": "katori",
+   "unit_g": 150,
+   "density": 1.0,
+   "ingredients": {
+    "bottle_gourd": 400,
+    "besan": 80,
+    "onion": 80,
+    "tomato": 120,
+    "oil": 40
+   },
+   "note": "Koftas fried (about 25 g oil absorbed) plus 15 g in the gravy"
+  },
+  {
+   "name": "Malai kofta",
+   "basis": "batch",
+   "yield_g": 750,
+   "unit": "katori",
+   "unit_g": 150,
+   "density": 1.0,
+   "ingredients": {
+    "paneer": 150,
+    "potato": 150,
+    "maida": 15,
+    "cashew": 20,
+    "cream": 50,
+    "onion": 80,
+    "tomato": 150,
+    "oil": 40
+   },
+   "note": "Koftas fried (about 25 g oil absorbed) plus 15 g in the gravy"
+  },
+  {
+   "name": "Aloo pyaz sabzi",
+   "basis": "batch",
+   "yield_g": 480,
+   "unit": "katori",
+   "unit_g": 120,
+   "density": 0.65,
+   "ingredients": {
+    "potato": 400,
+    "onion": 200,
+    "oil": 25
+   }
+  },
+  {
+   "name": "Suji chilla",
+   "basis": "piece",
+   "unit": "piece",
+   "unit_g": 70,
+   "ingredients": {
+    "suji": 30,
+    "curd": 20,
+    "onion": 10,
+    "tomato": 10,
+    "oil": 4
+   }
+  },
+  {
+   "name": "Namkeen dalia",
+   "basis": "batch",
+   "yield_g": 600,
+   "unit": "katori",
+   "unit_g": 150,
+   "density": 0.9,
+   "ingredients": {
+    "dalia": 100,
+    "peas": 40,
+    "carrot": 40,
+    "onion": 40,
+    "tomato": 40,
+    "oil": 10
+   }
+  },
+  {
+   "name": "Meetha dalia",
+   "basis": "batch",
+   "yield_g": 400,
+   "unit": "katori",
+   "unit_g": 150,
+   "density": 1.0,
+   "ingredients": {
+    "dalia": 60,
+    "milk_toned": 400,
+    "sugar": 25
+   }
+  },
+  {
+   "name": "Veg sandwich",
+   "basis": "piece",
+   "unit": "piece",
+   "unit_g": 135,
+   "ingredients": {
+    "bread_white": 50,
+    "potato": 40,
+    "onion": 10,
+    "tomato": 15,
+    "cucumber": 15,
+    "butter": 5
+   },
+   "note": "2 slices, aloo-veg filling, buttered"
+  },
+  {
+   "name": "Egg white omelette",
+   "basis": "piece",
+   "unit": "piece",
+   "unit_g": 125,
+   "ingredients": {
+    "egg_white": 100,
+    "onion": 15,
+    "tomato": 15,
+    "oil": 3
+   },
+   "note": "3 egg whites"
+  },
+  {
+   "name": "Kadai chicken",
+   "basis": "batch",
+   "yield_g": 800,
+   "unit": "katori",
+   "unit_g": 150,
+   "density": 1.0,
+   "ingredients": {
+    "chicken_curry_cut": 500,
+    "capsicum": 100,
+    "onion": 120,
+    "tomato": 150,
+    "ginger": 10,
+    "garlic": 10,
+    "oil": 35
+   },
+   "note": "Chicken weight is edible meat, bones excluded"
+  },
+  {
+   "name": "Chicken keema",
+   "basis": "batch",
+   "yield_g": 750,
+   "unit": "katori",
+   "unit_g": 150,
+   "density": 0.9,
+   "ingredients": {
+    "chicken_curry_cut": 500,
+    "peas": 100,
+    "onion": 120,
+    "tomato": 120,
+    "ginger": 10,
+    "garlic": 10,
+    "oil": 25
+   },
+   "note": "Minced leg meat"
+  },
+  {
+   "name": "Fish curry",
+   "basis": "batch",
+   "yield_g": 800,
+   "unit": "katori",
+   "unit_g": 150,
+   "density": 1.0,
+   "ingredients": {
+    "fish_rohu": 500,
+    "onion": 100,
+    "tomato": 120,
+    "mustard_oil": 30
+   },
+   "note": "Rohu pieces, edible weight"
+  },
+  {
+   "name": "Boondi raita",
+   "basis": "batch",
+   "yield_g": 280,
+   "unit": "katori",
+   "unit_g": 150,
+   "density": 1.05,
+   "ingredients": {
+    "curd": 250,
+    "besan": 15,
+    "oil": 6
+   },
+   "note": "Boondi fried; about 6 g oil absorbed"
+  },
+  {
+   "name": "Aloo raita",
+   "basis": "batch",
+   "yield_g": 310,
+   "unit": "katori",
+   "unit_g": 150,
+   "density": 1.05,
+   "ingredients": {
+    "curd": 250,
+    "potato": 60
+   }
+  },
+  {
+   "name": "Coffee with milk",
+   "basis": "piece",
+   "unit": "cup",
+   "unit_g": 150,
+   "density": 1.02,
+   "ingredients": {
+    "milk_toned": 100,
+    "sugar": 8
+   },
+   "note": "Instant coffee (about 2 g) adds negligible calories"
+  },
+  {
+   "name": "Nimbu pani",
+   "basis": "piece",
+   "unit": "glass",
+   "unit_g": 250,
+   "density": 1.02,
+   "ingredients": {
+    "lemon_juice": 20,
+    "sugar": 20
+   },
+   "note": "Half lemon, 4 tsp sugar"
+  },
+  {
+   "name": "Kachori",
+   "basis": "piece",
+   "unit": "piece",
+   "unit_g": 50,
+   "ingredients": {
+    "maida": 25,
+    "moong_dal": 8,
+    "oil": 12
+   },
+   "note": "Khasta kachori, deep fried; about 12 g oil absorbed"
+  },
+  {
+   "name": "Pakora",
+   "basis": "piece",
+   "unit": "piece",
+   "unit_g": 20,
+   "ingredients": {
+    "besan": 7,
+    "onion": 10,
+    "oil": 4
+   },
+   "note": "One onion pakora; deep fried"
+  },
+  {
+   "name": "Bread pakora",
+   "basis": "piece",
+   "unit": "piece",
+   "unit_g": 90,
+   "ingredients": {
+    "bread_white": 30,
+    "potato": 30,
+    "besan": 15,
+    "oil": 12
+   },
+   "note": "Aloo-stuffed, deep fried"
+  },
+  {
+   "name": "Aloo tikki",
+   "basis": "piece",
+   "unit": "piece",
+   "unit_g": 60,
+   "ingredients": {
+    "potato": 55,
+    "peas": 5,
+    "oil": 8
+   },
+   "note": "Shallow fried"
+  },
+  {
+   "name": "Pav bhaji",
+   "basis": "piece",
+   "unit": "plate",
+   "unit_g": 330,
+   "ingredients": {
+    "bread_white": 80,
+    "butter": 15,
+    "potato": 80,
+    "cauliflower": 30,
+    "peas": 30,
+    "capsicum": 20,
+    "onion": 30,
+    "tomato": 60,
+    "oil": 5
+   },
+   "note": "One plate: 2 buttered pav and 1 katori bhaji"
+  },
+  {
+   "name": "Dahi bhalla",
+   "basis": "piece",
+   "unit": "plate",
+   "unit_g": 220,
+   "ingredients": {
+    "urad_dal": 40,
+    "oil": 10,
+    "curd": 120,
+    "sugar": 5,
+    "tamarind": 5,
+    "jaggery": 5
+   },
+   "note": "One plate of 2 bhallas with curd and chutney"
+  },
+  {
+   "name": "Chana chaat",
+   "basis": "batch",
+   "yield_g": 380,
+   "unit": "katori",
+   "unit_g": 120,
+   "density": 0.6,
+   "ingredients": {
+    "kabuli_chana": 100,
+    "onion": 40,
+    "tomato": 40,
+    "cucumber": 30,
+    "lemon_juice": 10
+   },
+   "note": "Dry chana weight"
+  },
+  {
+   "name": "Makhana",
+   "basis": "piece",
+   "unit": "handful",
+   "unit_g": 16,
+   "ingredients": {
+    "makhana": 15,
+    "ghee": 1.5
+   },
+   "note": "One handful, roasted in a little ghee"
+  },
+  {
+   "name": "Jalebi",
+   "basis": "piece",
+   "unit": "piece",
+   "unit_g": 25,
+   "ingredients": {
+    "maida": 6,
+    "sugar": 12,
+    "oil": 5
+   },
+   "note": "One piece with absorbed syrup; deep fried"
+  },
+  {
+   "name": "Sewaiyan kheer",
+   "basis": "batch",
+   "yield_g": 850,
+   "unit": "katori",
+   "unit_g": 120,
+   "density": 1.05,
+   "ingredients": {
+    "milk_full_cream": 1000,
+    "vermicelli": 60,
+    "sugar": 80,
+    "ghee": 10,
+    "almonds": 10
+   }
+  },
+  {
+   "name": "Moong dal halwa",
+   "basis": "batch",
+   "yield_g": 700,
+   "unit": "katori",
+   "unit_g": 100,
+   "density": 0.95,
+   "ingredients": {
+    "moong_dal": 200,
+    "ghee": 150,
+    "sugar": 180,
+    "milk_full_cream": 300,
+    "almonds": 15
+   }
+  },
+  {
+   "name": "Green salad",
+   "basis": "batch",
+   "yield_g": 120,
+   "unit": "katori",
+   "unit_g": 120,
+   "density": 0.6,
+   "ingredients": {
+    "cucumber": 50,
+    "tomato": 40,
+    "onion": 30
+   }
+  },
+  {
+   "name": "Kachumber",
+   "basis": "batch",
+   "yield_g": 145,
+   "unit": "katori",
+   "unit_g": 120,
+   "density": 0.6,
+   "ingredients": {
+    "cucumber": 60,
+    "tomato": 50,
+    "onion": 30,
+    "lemon_juice": 5
+   }
+  },
+  {
+   "name": "Mango pickle",
+   "basis": "piece",
+   "unit": "spoon",
+   "unit_g": 15,
+   "ingredients": {
+    "raw_mango": 8,
+    "mustard_oil": 5
+   },
+   "note": "1 tablespoon with its oil"
+  },
+  {
+   "name": "Roasted papad",
+   "basis": "piece",
+   "unit": "piece",
+   "unit_g": 12,
+   "ingredients": {
+    "papad": 12
+   },
+   "note": "Flame roasted, no oil"
+  },
+  {
+   "name": "Green chutney",
+   "basis": "piece",
+   "unit": "spoon",
+   "unit_g": 15,
+   "ingredients": {
+    "coriander": 8,
+    "mint": 4,
+    "lemon_juice": 2
+   },
+   "note": "1 tablespoon"
+  },
+  {
+   "name": "Imli chutney",
+   "basis": "piece",
+   "unit": "spoon",
+   "unit_g": 20,
+   "ingredients": {
+    "tamarind": 5,
+    "jaggery": 10
+   },
+   "note": "1 tablespoon"
   }
  ]
 }

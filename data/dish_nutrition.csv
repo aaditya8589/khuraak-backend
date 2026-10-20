@@ -99,3 +99,53 @@ Gajar halwa,katori,100,244.0,265.8,265.8,5.2,29.8,13.9,4.7,5.2,29.8,13.9,4.7,286
 Gulab jamun,piece,40,141.4,152.4,380.9,6.9,49.2,17.8,0.2,2.8,19.7,7.1,0.1,162.3,One piece with absorbed syrup; fried in ghee
 Besan ladoo,piece,35,161.9,181.6,518.9,9.6,51.6,28.6,4.6,3.4,18.1,10.0,1.6,196.8,
 Rasgulla,piece,45,121.2,121.2,269.4,8.4,45.5,6.6,0.0,3.8,20.5,3.0,0.0,121.2,One piece with absorbed syrup; chenna approximated by paneer: REVIEW
+Mooli paratha,piece,110,203.7,232.3,211.2,4.7,29.2,8.0,5.9,5.1,32.2,8.8,6.4,258.9,"Grated mooli, water squeezed out"
+Pyaaz paratha,piece,100,207.6,235.3,235.3,5.4,32.7,8.8,6.1,5.4,32.7,8.8,6.1,260.9,
+Lachha paratha,piece,70,203.7,234.1,334.5,6.8,41.3,15.3,7.3,4.8,28.9,10.7,5.1,260.5,"Layered with ghee, cooked on tawa"
+Bhatura,piece,80,280.7,321.9,402.4,6.8,46.5,19.7,1.7,5.4,37.2,15.8,1.4,356.0,Deep fried; about 15 g oil absorbed
+Kulcha,piece,80,239.1,239.1,298.9,7.4,50.9,5.9,1.9,5.9,40.7,4.8,1.5,239.1,Plain tawa kulcha with butter; stuffed Amritsari kulcha is heavier
+Pav,piece,40,106.4,106.4,266.0,8.8,46.7,3.3,2.7,3.5,18.7,1.3,1.1,106.4,One ladi pav; same composition as white bread
+Masala khichdi,katori,150,123.1,133.9,89.3,2.9,14.5,2.0,1.6,4.4,21.8,3.0,2.4,144.5,
+Sabut masoor dal,katori,150,94.0,104.5,69.7,3.9,8.9,1.8,3.1,5.9,13.4,2.7,4.7,114.8,Dry dal weight
+Lobia curry,katori,150,122.0,138.7,92.5,4.2,11.5,3.0,2.7,6.4,17.2,4.6,4.1,155.0,Dry lobia soaked and pressure cooked
+Bhindi do pyaza,katori,100,79.8,107.4,107.4,2.7,7.4,7.1,5.0,2.7,7.4,7.1,5.0,133.2,
+Tinda sabzi,katori,130,46.6,63.5,48.8,1.3,3.3,3.3,2.5,1.7,4.3,4.2,3.3,79.8,
+Tori sabzi,katori,130,45.5,60.5,46.5,1.3,3.3,2.9,2.5,1.7,4.3,3.8,3.3,75.1,
+Arbi sabzi,katori,100,139.2,168.8,168.8,3.7,19.8,8.0,3.6,3.7,19.8,8.0,3.6,196.1,"Boiled, peeled and shallow fried with ajwain"
+Aloo methi,katori,120,126.3,152.8,127.3,3.0,14.2,6.1,3.7,3.6,17.0,7.4,4.4,177.9,
+Beans aloo,katori,120,75.0,93.9,78.2,2.4,7.6,4.0,3.9,2.9,9.1,4.8,4.7,112.0,
+Parwal sabzi,katori,120,79.3,104.3,86.9,1.8,7.3,5.4,3.1,2.2,8.7,6.4,3.8,128.1,
+Soya keema,katori,150,135.6,154.3,102.9,9.5,6.6,3.4,4.4,14.2,9.8,5.1,6.7,172.4,Dry soya chunks weight
+Chana saag,katori,150,131.5,145.5,97.0,4.4,10.0,3.6,3.4,6.6,15.0,5.4,5.1,159.3,Dry chana weight
+Lauki kofta,katori,150,122.4,155.1,103.4,3.0,7.4,6.2,2.8,4.5,11.0,9.3,4.2,186.1,Koftas fried (about 25 g oil absorbed) plus 15 g in the gravy
+Malai kofta,katori,150,217.1,247.3,164.9,5.3,9.4,11.7,1.1,7.9,14.1,17.6,1.7,275.9,Koftas fried (about 25 g oil absorbed) plus 15 g in the gravy
+Aloo pyaz sabzi,katori,120,125.2,150.1,125.0,1.9,16.4,5.5,2.4,2.3,19.7,6.6,2.9,173.7,
+Suji chilla,piece,70,141.1,155.1,221.5,6.2,32.4,7.1,4.8,4.3,22.7,4.9,3.3,168.3,
+Namkeen dalia,katori,150,115.9,126.2,84.1,2.5,13.5,2.0,2.4,3.8,20.2,3.0,3.7,136.3,
+Meetha dalia,katori,150,204.7,204.7,136.5,4.8,21.4,3.5,1.3,7.2,32.1,5.2,2.0,204.7,
+Veg sandwich,piece,135,207.5,207.5,153.7,4.1,23.1,4.4,2.1,5.5,31.2,5.9,2.9,207.5,"2 slices, aloo-veg filling, buttered"
+Egg white omelette,piece,125,69.2,81.8,65.5,9.0,1.5,2.5,0.5,11.2,1.8,3.2,0.6,94.2,3 egg whites
+Kadai chicken,katori,150,237.0,261.3,174.2,12.8,2.6,12.5,1.1,19.2,3.8,18.7,1.6,284.6,"Chicken weight is edible meat, bones excluded"
+Chicken keema,katori,150,254.3,272.6,181.7,14.4,4.0,11.9,1.7,21.6,5.9,17.9,2.5,290.2,Minced leg meat
+Fish curry,katori,150,137.2,159.9,106.6,12.6,1.6,5.3,0.6,19.0,2.4,8.0,0.9,181.8,"Rohu pieces, edible weight"
+Boondi raita,katori,150,128.6,141.7,94.5,4.3,6.7,5.4,0.6,6.4,10.0,8.1,0.9,154.5,Boondi fried; about 6 g oil absorbed
+Aloo raita,katori,150,94.1,94.1,62.7,3.1,6.6,2.7,0.3,4.6,10.0,4.0,0.5,94.1,
+Coffee with milk,cup,150,92.0,92.0,61.3,2.1,8.5,2.2,0.0,3.1,12.8,3.2,0.0,92.0,Instant coffee (about 2 g) adds negligible calories
+Nimbu pani,glass,250,81.8,81.8,32.7,0.0,8.5,0.0,0.0,0.1,21.3,0.0,0.1,81.8,"Half lemon, 4 tsp sugar"
+Kachori,piece,50,194.4,225.1,450.1,9.0,45.2,24.7,2.8,4.5,22.6,12.4,1.4,249.2,"Khasta kachori, deep fried; about 12 g oil absorbed"
+Pakora,piece,20,55.4,67.9,339.4,8.6,21.2,22.5,5.0,1.7,4.2,4.5,1.0,78.1,One onion pakora; deep fried
+Bread pakora,piece,90,228.0,266.8,296.4,7.2,28.4,15.6,3.3,6.5,25.5,14.1,2.9,300.7,"Aloo-stuffed, deep fried"
+Aloo tikki,piece,60,84.1,114.5,190.8,2.0,14.6,13.6,2.1,1.2,8.8,8.1,1.3,141.1,Shallow fried
+Pav bhaji,plate,330,462.9,481.9,146.0,3.8,17.7,6.2,2.7,12.5,58.3,20.6,8.7,500.6,One plate: 2 buttered pav and 1 katori bhaji
+Dahi bhalla,plate,220,306.3,344.3,156.5,6.2,17.5,6.6,2.3,13.6,38.6,14.6,5.0,380.6,One plate of 2 bhallas with curd and chutney
+Chana chaat,katori,120,130.5,130.5,108.7,5.7,15.1,1.7,3.8,6.8,18.1,2.0,4.6,130.5,Dry chana weight
+Makhana,handful,16,59.3,63.3,395.6,14.4,60.4,11.2,0.0,2.3,9.7,1.8,0.0,66.9,"One handful, roasted in a little ghee"
+Jalebi,piece,25,100.9,113.3,453.1,2.5,65.7,20.2,0.6,0.6,16.4,5.1,0.2,123.4,One piece with absorbed syrup; deep fried
+Sewaiyan kheer,katori,120,240.4,245.3,204.4,5.3,24.4,9.6,0.8,6.3,29.2,11.6,1.0,250.2,
+Moong dal halwa,katori,100,389.8,444.5,444.5,8.8,44.4,25.9,3.0,8.8,44.4,25.9,3.0,488.6,
+Green salad,katori,120,32.0,32.0,26.7,1.0,4.7,0.3,2.1,1.2,5.7,0.3,2.5,32.0,
+Kachumber,katori,120,30.7,30.7,25.6,0.9,4.6,0.3,2.0,1.1,5.5,0.3,2.4,30.7,
+Mango pickle,spoon,15,31.7,48.9,326.1,0.4,5.6,33.4,1.6,0.1,0.8,5.0,0.2,61.2,1 tablespoon with its oil
+Roasted papad,piece,12,44.5,44.5,371.0,25.6,41.3,3.2,18.6,3.1,5.0,0.4,2.2,44.5,"Flame roasted, no oil"
+Green chutney,spoon,15,4.4,4.4,29.4,3.2,2.5,0.6,4.1,0.5,0.4,0.1,0.6,4.4,1 tablespoon
+Imli chutney,spoon,20,49.8,49.8,249.0,1.7,59.3,0.1,1.3,0.3,11.9,0.0,0.3,49.8,1 tablespoon

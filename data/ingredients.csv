@@ -51,6 +51,22 @@ mutton,Mutton (goat meat),O001,"Goat, shoulder, meat",188.1,20.33,0.0,11.94,0.0,
 ghee,Ghee,T013,Ghee,900.0,0.0,0.0,100.0,0.0,0.0,IFCT 2017 (NIN),Energy missing or inconsistent in source; computed from macros (Atwater 4/4/9/2): REVIEW
 oil,Cooking oil (refined sunflower),T012,Sunflower oil,900.0,0.0,0.0,100.0,0.0,0.0,IFCT 2017 (NIN),Most refined oils have near-identical energy | Energy missing or inconsistent in source; computed from macros (Atwater 4/4/9/2): REVIEW
 mustard_oil,Mustard oil,T006,Mustard oil,900.0,0.0,0.0,100.0,0.0,0.0,IFCT 2017 (NIN),Energy missing or inconsistent in source; computed from macros (Atwater 4/4/9/2): REVIEW
+mooli,"Mooli (radish, white)",F010,"Radish, elongate, white skin",32.3,0.77,6.56,0.15,2.65,89.05,IFCT 2017 (NIN),
+tinda,Tinda (apple gourd),D073,"Tinda, tender",13.9,1.02,1.9,0.17,2.0,94.41,IFCT 2017 (NIN),
+tori,Tori (ridge gourd),D068,Ridge gourd,13.1,0.91,1.72,0.14,1.81,94.99,IFCT 2017 (NIN),
+parwal,Parwal (pointed gourd),D060,Parwar,24.1,1.4,3.54,0.3,2.61,91.57,IFCT 2017 (NIN),
+arbi,Arbi (colocasia root),F004,Colocasia,88.9,3.31,17.85,0.17,3.22,73.49,IFCT 2017 (NIN),
+lobia,"Lobia (cowpea, white, dry)",B006,"Cowpea, white",320.3,21.25,53.77,1.14,11.7,9.32,IFCT 2017 (NIN),
+masoor_whole,"Sabut masoor (whole lentil, brown)",B014,"Lentil whole, brown",299.0,22.49,48.47,0.64,16.82,9.2,IFCT 2017 (NIN),
+dalia,Dalia (broken wheat),A021,"Wheat, bulgur",341.8,10.84,69.06,1.45,8.81,8.61,IFCT 2017 (NIN),IFCT bulgur wheat used for dalia
+vermicelli,"Sewaiyan (wheat vermicelli, roasted)",A024,"Wheat, vermicelli, roasted",340.1,10.37,71.42,0.49,9.55,7.61,IFCT 2017 (NIN),
+egg_white,"Egg white, raw",M002,"Egg, poultry, white, raw",44.7,10.84,0.0,0.06,0.0,86.68,IFCT 2017 (NIN),
+fish_rohu,"Fish, rohu",S006,Rohu,102.3,19.71,0.0,2.39,0.0,76.34,IFCT 2017 (NIN),"Rohu, the most common curry fish in North India"
+mint,Pudina (mint leaves),G016,Mint leaves,37.0,4.66,2.39,0.65,5.89,84.24,IFCT 2017 (NIN),
+coriander,Dhania (coriander leaves),G009,Coriander leaves,31.1,3.52,1.93,0.7,4.66,86.99,IFCT 2017 (NIN),
+tamarind,Imli (tamarind pulp),E064,"Tamarind, pulp",288.5,2.92,67.35,0.15,5.31,20.83,IFCT 2017 (NIN),
+jaggery,Gud (jaggery),I001,"Jaggery, cane",353.7,1.85,84.87,0.16,0.0,11.2,IFCT 2017 (NIN),
+raw_mango,Raw mango (kairi),D057,"Mango, green, raw",49.0,0.69,10.59,0.08,3.01,85.14,IFCT 2017 (NIN),
 sugar,Sugar (white),19335,"SUGARS,GRANULATED",387.0,0.0,99.98,0.0,0.0,0.02,USDA SR28,
 butter,"Butter, salted",01001,"BUTTER,WITH SALT",717.0,0.85,0.06,81.11,0.0,15.87,USDA SR28,
 cream,Fresh cream,01052,"CREAM,FLUID,LT WHIPPING",292.0,2.17,2.96,30.91,0.0,63.5,USDA SR28,USDA light whipping cream (about 31% fat); Indian fresh cream is often 25%: REVIEW
@@ -63,3 +79,6 @@ besan,Besan (gram flour),16157,CHICKPEA FLOUR (BESAN),387.0,22.39,47.02,6.69,10.
 kabuli_chana,Kabuli chana (dry),16056,"CHICKPEAS (GARBANZO BNS,BENGAL GM),MATURE SEEDS,RAW",378.0,20.47,50.75,6.04,12.2,7.68,USDA SR28,
 curd,"Curd (dahi), whole milk",01116,"YOGURT,PLN,WHL MILK,8 GRAMS PROT PER 8 OZ",61.0,3.47,4.66,3.25,0.0,87.9,USDA SR28,USDA plain whole-milk yogurt; IFCT has no curd entry
 milk_toned,"Milk, toned",01077,"MILK,WHL,3.25% MILKFAT,W/ ADDED VITAMIN D",61.0,3.15,4.8,3.25,0.0,88.13,USDA SR28,USDA whole milk (3.25% fat) used for Indian toned milk (3% fat): REVIEW
+lemon_juice,Nimbu (lemon juice),09152,"LEMON JUICE,RAW",22.0,0.35,6.6,0.24,0.3,92.31,USDA SR28,"IFCT lemon juice lists no carbohydrate, so USDA is used"
+papad,"Papad (urad, dry)",42200,PAPAD,371.0,25.56,41.27,3.25,18.6,3.49,USDA SR28,
+makhana,"Makhana (lotus seeds, dried)",12013,"LOTUS SEEDS,DRIED",332.0,15.41,64.47,1.97,0.0,14.16,USDA SR28,USDA lists no fibre for lotus seeds: REVIEW

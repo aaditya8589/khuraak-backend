@@ -1,7 +1,7 @@
 import pytest
 
 from app.calculations import (
-    Activity, Goal, Sex, bmr_mifflin_st_jeor, compute_targets, grams_for_portion,
+    Activity, Goal, Sex, Training, bmr_mifflin_st_jeor, compute_targets, grams_for_portion,
     losing_too_fast, protein_target, update_maintenance, weight_trend,
 )
 
@@ -86,3 +86,18 @@ def test_losing_too_fast():
 def test_grams_use_household_katori_when_set():
     assert grams_for_portion(1.5, 180, 1.05, 150) == 283.5
     assert grams_for_portion(1.5, None, None, 150) == 225
+
+
+def test_workouts_add_a_modest_amount():
+    # Same case as the app's TargetCalculatorTest: 1718.75 x 1.2 + 5 x 3 x 72 / 7
+    t = compute_targets(weight_kg=72, height_cm=175, age=20, sex=Sex.male,
+                        activity=Activity.sedentary, goal=Goal.maintain, training=Training.regular)
+    assert t.training_kcal == 154
+    assert t.maintenance_kcal == 2217
+
+
+def test_no_workouts_adds_nothing():
+    t = compute_targets(weight_kg=72, height_cm=176, age=20, sex=Sex.male,
+                        activity=Activity.sedentary, goal=Goal.maintain)
+    assert t.training_kcal == 0
+    assert t.maintenance_kcal == 2070

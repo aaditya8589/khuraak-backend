@@ -15,10 +15,16 @@ class Sex(str, Enum):
 
 
 class Activity(str, Enum):
-    sedentary = "sedentary"      # desk job, no gym
-    light = "light"              # gym 1-3 days a week
-    moderate = "moderate"        # gym 3-5 days a week
-    very_active = "very_active"  # gym 6-7 days, or a physical job
+    """Daily movement outside workouts (workouts are counted in Training)."""
+    sedentary = "sedentary"      # mostly sitting, under ~5k steps
+    light = "light"              # on feet some of the day, 5-10k steps
+    moderate = "moderate"        # on feet most of the day / physical job, 10k+ steps
+
+
+class Training(str, Enum):
+    none = "none"                # no regular workouts
+    some = "some"                # 1-3 days a week
+    regular = "regular"          # 4-6 days a week
 
 
 class Goal(str, Enum):
@@ -31,8 +37,10 @@ ACTIVITY_FACTORS = {
     Activity.sedentary: 1.2,
     Activity.light: 1.375,
     Activity.moderate: 1.55,
-    Activity.very_active: 1.725,
 }
+
+TRAINING_SESSIONS_PER_WEEK = {Training.none: 0, Training.some: 2, Training.regular: 5}
+WORKOUT_KCAL_PER_KG = 3.0     # net extra burn of one workout (about an hour of lifting)
 
 CALORIE_FLOOR = {Sex.male: 1500, Sex.female: 1200}
 CUT_DEFICIT_KCAL = 500        # default deficit
@@ -59,6 +67,11 @@ def tdee(bmr: float, activity: Activity) -> float:
     return bmr * ACTIVITY_FACTORS[activity]
 
 
+def training_kcal(weight_kg: float, training: Training) -> float:
+    """Workout calories averaged over the week, kcal/day. Kept modest on purpose."""
+    return TRAINING_SESSIONS_PER_WEEK[training] * WORKOUT_KCAL_PER_KG * weight_kg / 7
+
+
 @dataclass(frozen=True)
 class Targets:
     bmr: int
@@ -67,6 +80,7 @@ class Targets:
     protein_g: int
     fat_min_g: int
     warnings: tuple[str, ...]
+    training_kcal: int = 0
 
 
 def calorie_target(maintenance: float, goal: Goal, sex: Sex) -> tuple[int, list[str]]:
@@ -99,16 +113,18 @@ def protein_target(weight_kg: float, g_per_kg: float = PROTEIN_G_PER_KG_DEFAULT,
 
 def compute_targets(*, weight_kg: float, height_cm: float, age: int, sex: Sex,
                     activity: Activity, goal: Goal,
+                    training: Training = Training.none,
                     protein_g_per_kg: float = PROTEIN_G_PER_KG_DEFAULT,
                     goal_weight_kg: float | None = None) -> Targets:
     if age < 18:
         raise ValueError("Khuraak gives targets only to adults (18+).")
     b = bmr_mifflin_st_jeor(weight_kg, height_cm, age, sex)
-    m = tdee(b, activity)
+    extra = training_kcal(weight_kg, training)
+    m = tdee(b, activity) + extra
     cal, warnings = calorie_target(m, goal, sex)
     protein = protein_target(weight_kg, protein_g_per_kg, goal_weight_kg)
     fat_min = round(cal * MIN_FAT_FRACTION / 9)
-    return Targets(round(b), round(m), cal, protein, fat_min, tuple(warnings))
+    return Targets(round(b), round(m), cal, protein, fat_min, tuple(warnings), round(extra))
 
 
 # ---------- adaptive maintenance ----------

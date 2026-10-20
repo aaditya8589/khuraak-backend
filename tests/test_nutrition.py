@@ -7,7 +7,7 @@ RECIPES = {r["name"]: r for r in load_recipes()}
 
 
 def test_hundred_launch_dishes():
-    assert len(RECIPES) == 100
+    assert len(RECIPES) == 150
 
 
 @pytest.mark.parametrize("name", sorted(RECIPES))

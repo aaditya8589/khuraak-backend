@@ -78,6 +78,23 @@ IFCT: dict[str, tuple[str, str, str]] = {
     "ghee":            ("T013", "Ghee", ""),
     "oil":             ("T012", "Cooking oil (refined sunflower)", "Most refined oils have near-identical energy"),
     "mustard_oil":     ("T006", "Mustard oil", ""),
+    # added for dishes 101-150
+    "mooli":           ("F010", "Mooli (radish, white)", ""),
+    "tinda":           ("D073", "Tinda (apple gourd)", ""),
+    "tori":            ("D068", "Tori (ridge gourd)", ""),
+    "parwal":          ("D060", "Parwal (pointed gourd)", ""),
+    "arbi":            ("F004", "Arbi (colocasia root)", ""),
+    "lobia":           ("B006", "Lobia (cowpea, white, dry)", ""),
+    "masoor_whole":    ("B014", "Sabut masoor (whole lentil, brown)", ""),
+    "dalia":           ("A021", "Dalia (broken wheat)", "IFCT bulgur wheat used for dalia"),
+    "vermicelli":      ("A024", "Sewaiyan (wheat vermicelli, roasted)", ""),
+    "egg_white":       ("M002", "Egg white, raw", ""),
+    "fish_rohu":       ("S006", "Fish, rohu", "Rohu, the most common curry fish in North India"),
+    "mint":            ("G016", "Pudina (mint leaves)", ""),
+    "coriander":       ("G009", "Dhania (coriander leaves)", ""),
+    "tamarind":        ("E064", "Imli (tamarind pulp)", ""),
+    "jaggery":         ("I001", "Gud (jaggery)", ""),
+    "raw_mango":       ("D057", "Raw mango (kairi)", ""),
 }
 
 # ingredient_id -> (USDA NDB number, display name, note). Only items IFCT lacks.
@@ -94,6 +111,9 @@ USDA: dict[str, tuple[str, str, str]] = {
     "kabuli_chana": ("16056", "Kabuli chana (dry)", ""),
     "curd":         ("01116", "Curd (dahi), whole milk", "USDA plain whole-milk yogurt; IFCT has no curd entry"),
     "milk_toned":   ("01077", "Milk, toned", "USDA whole milk (3.25% fat) used for Indian toned milk (3% fat): REVIEW"),
+    "lemon_juice":  ("09152", "Nimbu (lemon juice)", "IFCT lemon juice lists no carbohydrate, so USDA is used"),
+    "papad":        ("42200", "Papad (urad, dry)", ""),
+    "makhana":      ("12013", "Makhana (lotus seeds, dried)", "USDA lists no fibre for lotus seeds: REVIEW"),
 }
 
 IFCT_FIELDS = {"enerc": "energy_kj", "protcnt": "protein_g", "choavldf": "carbs_g",

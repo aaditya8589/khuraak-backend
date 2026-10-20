@@ -3324,6 +3324,1626 @@
      "fibre_g": 0.0
     }
    }
+  },
+  {
+   "id": "NI011",
+   "name": "Mooli paratha",
+   "aliases": [
+    "radish paratha"
+   ],
+   "category": "bread",
+   "diet": "veg",
+   "unit": "piece",
+   "unit_g": 110,
+   "density": null,
+   "has_fat": true,
+   "per_100g": {
+    "light": {
+     "kcal": 185.2,
+     "protein_g": 4.9,
+     "carbs_g": 30.3,
+     "fat_g": 4.5,
+     "fibre_g": 6.1
+    },
+    "normal": {
+     "kcal": 211.2,
+     "protein_g": 4.7,
+     "carbs_g": 29.2,
+     "fat_g": 8.0,
+     "fibre_g": 5.9
+    },
+    "rich": {
+     "kcal": 235.3,
+     "protein_g": 4.5,
+     "carbs_g": 28.2,
+     "fat_g": 11.2,
+     "fibre_g": 5.6
+    }
+   }
+  },
+  {
+   "id": "NI013",
+   "name": "Pyaaz paratha",
+   "aliases": [
+    "onion paratha"
+   ],
+   "category": "bread",
+   "diet": "veg",
+   "unit": "piece",
+   "unit_g": 100,
+   "density": null,
+   "has_fat": true,
+   "per_100g": {
+    "light": {
+     "kcal": 207.6,
+     "protein_g": 5.6,
+     "carbs_g": 34.1,
+     "fat_g": 5.0,
+     "fibre_g": 6.3
+    },
+    "normal": {
+     "kcal": 235.3,
+     "protein_g": 5.4,
+     "carbs_g": 32.7,
+     "fat_g": 8.8,
+     "fibre_g": 6.1
+    },
+    "rich": {
+     "kcal": 260.9,
+     "protein_g": 5.2,
+     "carbs_g": 31.4,
+     "fat_g": 12.3,
+     "fibre_g": 5.9
+    }
+   }
+  },
+  {
+   "id": "NI014",
+   "name": "Lachha paratha",
+   "aliases": [
+    "laccha paratha"
+   ],
+   "category": "bread",
+   "diet": "veg",
+   "unit": "piece",
+   "unit_g": 70,
+   "density": null,
+   "has_fat": true,
+   "per_100g": {
+    "light": {
+     "kcal": 291.0,
+     "protein_g": 7.3,
+     "carbs_g": 44.4,
+     "fat_g": 8.8,
+     "fibre_g": 7.9
+    },
+    "normal": {
+     "kcal": 334.5,
+     "protein_g": 6.8,
+     "carbs_g": 41.3,
+     "fat_g": 15.3,
+     "fibre_g": 7.3
+    },
+    "rich": {
+     "kcal": 372.2,
+     "protein_g": 6.3,
+     "carbs_g": 38.5,
+     "fat_g": 20.9,
+     "fibre_g": 6.8
+    }
+   }
+  },
+  {
+   "id": "NI016",
+   "name": "Bhatura",
+   "aliases": [
+    "bhature"
+   ],
+   "category": "bread",
+   "diet": "veg",
+   "unit": "piece",
+   "unit_g": 80,
+   "density": null,
+   "has_fat": true,
+   "per_100g": {
+    "light": {
+     "kcal": 350.9,
+     "protein_g": 7.5,
+     "carbs_g": 51.3,
+     "fat_g": 11.4,
+     "fibre_g": 1.9
+    },
+    "normal": {
+     "kcal": 402.4,
+     "protein_g": 6.8,
+     "carbs_g": 46.5,
+     "fat_g": 19.7,
+     "fibre_g": 1.7
+    },
+    "rich": {
+     "kcal": 445.0,
+     "protein_g": 6.2,
+     "carbs_g": 42.5,
+     "fat_g": 26.6,
+     "fibre_g": 1.5
+    }
+   }
+  },
+  {
+   "id": "NI018",
+   "name": "Kulcha",
+   "aliases": [
+    "amritsari kulcha"
+   ],
+   "category": "bread",
+   "diet": "veg",
+   "unit": "piece",
+   "unit_g": 80,
+   "density": null,
+   "has_fat": false,
+   "per_100g": {
+    "normal": {
+     "kcal": 298.9,
+     "protein_g": 7.4,
+     "carbs_g": 50.9,
+     "fat_g": 5.9,
+     "fibre_g": 1.9
+    }
+   }
+  },
+  {
+   "id": "NI020",
+   "name": "Pav",
+   "aliases": [
+    "ladi pav",
+    "bun"
+   ],
+   "category": "bread",
+   "diet": "veg",
+   "unit": "piece",
+   "unit_g": 40,
+   "density": null,
+   "has_fat": false,
+   "per_100g": {
+    "normal": {
+     "kcal": 266.0,
+     "protein_g": 8.8,
+     "carbs_g": 46.7,
+     "fat_g": 3.3,
+     "fibre_g": 2.7
+    }
+   }
+  },
+  {
+   "id": "NI026",
+   "name": "Masala khichdi",
+   "aliases": [
+    "veg khichdi"
+   ],
+   "category": "rice",
+   "diet": "veg",
+   "unit": "katori",
+   "unit_g": 150,
+   "density": 0.9,
+   "has_fat": true,
+   "per_100g": {
+    "light": {
+     "kcal": 82.0,
+     "protein_g": 2.9,
+     "carbs_g": 14.6,
+     "fat_g": 1.1,
+     "fibre_g": 1.6
+    },
+    "normal": {
+     "kcal": 89.3,
+     "protein_g": 2.9,
+     "carbs_g": 14.5,
+     "fat_g": 2.0,
+     "fibre_g": 1.6
+    },
+    "rich": {
+     "kcal": 96.4,
+     "protein_g": 2.9,
+     "carbs_g": 14.4,
+     "fat_g": 2.8,
+     "fibre_g": 1.6
+    }
+   }
+  },
+  {
+   "id": "NI037",
+   "name": "Sabut masoor dal",
+   "aliases": [
+    "kali masoor"
+   ],
+   "category": "dal",
+   "diet": "veg",
+   "unit": "katori",
+   "unit_g": 150,
+   "density": 1.0,
+   "has_fat": true,
+   "per_100g": {
+    "light": {
+     "kcal": 62.7,
+     "protein_g": 4.0,
+     "carbs_g": 9.0,
+     "fat_g": 1.0,
+     "fibre_g": 3.1
+    },
+    "normal": {
+     "kcal": 69.7,
+     "protein_g": 3.9,
+     "carbs_g": 8.9,
+     "fat_g": 1.8,
+     "fibre_g": 3.1
+    },
+    "rich": {
+     "kcal": 76.5,
+     "protein_g": 3.9,
+     "carbs_g": 8.9,
+     "fat_g": 2.6,
+     "fibre_g": 3.1
+    }
+   }
+  },
+  {
+   "id": "NI043",
+   "name": "Lobia curry",
+   "aliases": [
+    "lobiya",
+    "black eyed beans"
+   ],
+   "category": "dal",
+   "diet": "veg",
+   "unit": "katori",
+   "unit_g": 150,
+   "density": 1.0,
+   "has_fat": true,
+   "per_100g": {
+    "light": {
+     "kcal": 81.3,
+     "protein_g": 4.3,
+     "carbs_g": 11.7,
+     "fat_g": 1.7,
+     "fibre_g": 2.8
+    },
+    "normal": {
+     "kcal": 92.5,
+     "protein_g": 4.2,
+     "carbs_g": 11.5,
+     "fat_g": 3.0,
+     "fibre_g": 2.7
+    },
+    "rich": {
+     "kcal": 103.4,
+     "protein_g": 4.2,
+     "carbs_g": 11.3,
+     "fat_g": 4.3,
+     "fibre_g": 2.7
+    }
+   }
+  },
+  {
+   "id": "NI052",
+   "name": "Bhindi do pyaza",
+   "aliases": [],
+   "category": "sabzi",
+   "diet": "veg",
+   "unit": "katori",
+   "unit_g": 100,
+   "density": 0.6,
+   "has_fat": true,
+   "per_100g": {
+    "light": {
+     "kcal": 79.8,
+     "protein_g": 2.8,
+     "carbs_g": 7.7,
+     "fat_g": 3.8,
+     "fibre_g": 5.2
+    },
+    "normal": {
+     "kcal": 107.4,
+     "protein_g": 2.7,
+     "carbs_g": 7.4,
+     "fat_g": 7.1,
+     "fibre_g": 5.0
+    },
+    "rich": {
+     "kcal": 133.2,
+     "protein_g": 2.6,
+     "carbs_g": 7.2,
+     "fat_g": 10.1,
+     "fibre_g": 4.9
+    }
+   }
+  },
+  {
+   "id": "NI056",
+   "name": "Tinda sabzi",
+   "aliases": [
+    "tinda"
+   ],
+   "category": "sabzi",
+   "diet": "veg",
+   "unit": "katori",
+   "unit_g": 130,
+   "density": 0.85,
+   "has_fat": true,
+   "per_100g": {
+    "light": {
+     "kcal": 35.9,
+     "protein_g": 1.3,
+     "carbs_g": 3.3,
+     "fat_g": 1.8,
+     "fibre_g": 2.6
+    },
+    "normal": {
+     "kcal": 48.8,
+     "protein_g": 1.3,
+     "carbs_g": 3.3,
+     "fat_g": 3.3,
+     "fibre_g": 2.5
+    },
+    "rich": {
+     "kcal": 61.4,
+     "protein_g": 1.3,
+     "carbs_g": 3.2,
+     "fat_g": 4.7,
+     "fibre_g": 2.5
+    }
+   }
+  },
+  {
+   "id": "NI057",
+   "name": "Tori sabzi",
+   "aliases": [
+    "turai",
+    "ridge gourd"
+   ],
+   "category": "sabzi",
+   "diet": "veg",
+   "unit": "katori",
+   "unit_g": 130,
+   "density": 0.85,
+   "has_fat": true,
+   "per_100g": {
+    "light": {
+     "kcal": 35.0,
+     "protein_g": 1.3,
+     "carbs_g": 3.4,
+     "fat_g": 1.6,
+     "fibre_g": 2.6
+    },
+    "normal": {
+     "kcal": 46.5,
+     "protein_g": 1.3,
+     "carbs_g": 3.3,
+     "fat_g": 2.9,
+     "fibre_g": 2.5
+    },
+    "rich": {
+     "kcal": 57.7,
+     "protein_g": 1.3,
+     "carbs_g": 3.3,
+     "fat_g": 4.2,
+     "fibre_g": 2.5
+    }
+   }
+  },
+  {
+   "id": "NI060",
+   "name": "Arbi sabzi",
+   "aliases": [
+    "arbi fry",
+    "colocasia"
+   ],
+   "category": "sabzi",
+   "diet": "veg",
+   "unit": "katori",
+   "unit_g": 100,
+   "density": 0.7,
+   "has_fat": true,
+   "per_100g": {
+    "light": {
+     "kcal": 139.2,
+     "protein_g": 3.8,
+     "carbs_g": 20.6,
+     "fat_g": 4.2,
+     "fibre_g": 3.7
+    },
+    "normal": {
+     "kcal": 168.8,
+     "protein_g": 3.7,
+     "carbs_g": 19.8,
+     "fat_g": 8.0,
+     "fibre_g": 3.6
+    },
+    "rich": {
+     "kcal": 196.1,
+     "protein_g": 3.5,
+     "carbs_g": 19.1,
+     "fat_g": 11.4,
+     "fibre_g": 3.4
+    }
+   }
+  },
+  {
+   "id": "NI065",
+   "name": "Aloo methi",
+   "aliases": [
+    "methi aloo"
+   ],
+   "category": "sabzi",
+   "diet": "veg",
+   "unit": "katori",
+   "unit_g": 120,
+   "density": 0.65,
+   "has_fat": true,
+   "per_100g": {
+    "light": {
+     "kcal": 105.3,
+     "protein_g": 3.1,
+     "carbs_g": 14.6,
+     "fat_g": 3.4,
+     "fibre_g": 3.8
+    },
+    "normal": {
+     "kcal": 127.3,
+     "protein_g": 3.0,
+     "carbs_g": 14.2,
+     "fat_g": 6.1,
+     "fibre_g": 3.7
+    },
+    "rich": {
+     "kcal": 148.2,
+     "protein_g": 2.9,
+     "carbs_g": 13.8,
+     "fat_g": 8.7,
+     "fibre_g": 3.6
+    }
+   }
+  },
+  {
+   "id": "NI069",
+   "name": "Beans aloo",
+   "aliases": [
+    "french beans sabzi",
+    "beans ki sabzi"
+   ],
+   "category": "sabzi",
+   "diet": "veg",
+   "unit": "katori",
+   "unit_g": 120,
+   "density": 0.6,
+   "has_fat": true,
+   "per_100g": {
+    "light": {
+     "kcal": 62.5,
+     "protein_g": 2.5,
+     "carbs_g": 7.7,
+     "fat_g": 2.2,
+     "fibre_g": 4.0
+    },
+    "normal": {
+     "kcal": 78.2,
+     "protein_g": 2.4,
+     "carbs_g": 7.6,
+     "fat_g": 4.0,
+     "fibre_g": 3.9
+    },
+    "rich": {
+     "kcal": 93.3,
+     "protein_g": 2.4,
+     "carbs_g": 7.5,
+     "fat_g": 5.8,
+     "fibre_g": 3.9
+    }
+   }
+  },
+  {
+   "id": "NI070",
+   "name": "Parwal sabzi",
+   "aliases": [
+    "parval",
+    "pointed gourd"
+   ],
+   "category": "sabzi",
+   "diet": "veg",
+   "unit": "katori",
+   "unit_g": 120,
+   "density": 0.7,
+   "has_fat": true,
+   "per_100g": {
+    "light": {
+     "kcal": 66.1,
+     "protein_g": 1.9,
+     "carbs_g": 7.5,
+     "fat_g": 2.9,
+     "fibre_g": 3.2
+    },
+    "normal": {
+     "kcal": 86.9,
+     "protein_g": 1.8,
+     "carbs_g": 7.3,
+     "fat_g": 5.4,
+     "fibre_g": 3.1
+    },
+    "rich": {
+     "kcal": 106.7,
+     "protein_g": 1.8,
+     "carbs_g": 7.1,
+     "fat_g": 7.7,
+     "fibre_g": 3.1
+    }
+   }
+  },
+  {
+   "id": "NI073",
+   "name": "Soya keema",
+   "aliases": [
+    "soya matar keema"
+   ],
+   "category": "sabzi",
+   "diet": "veg",
+   "unit": "katori",
+   "unit_g": 150,
+   "density": 0.9,
+   "has_fat": true,
+   "per_100g": {
+    "light": {
+     "kcal": 90.4,
+     "protein_g": 9.6,
+     "carbs_g": 6.7,
+     "fat_g": 1.9,
+     "fibre_g": 4.5
+    },
+    "normal": {
+     "kcal": 102.9,
+     "protein_g": 9.5,
+     "carbs_g": 6.6,
+     "fat_g": 3.4,
+     "fibre_g": 4.4
+    },
+    "rich": {
+     "kcal": 115.0,
+     "protein_g": 9.4,
+     "carbs_g": 6.5,
+     "fat_g": 4.9,
+     "fibre_g": 4.4
+    }
+   }
+  },
+  {
+   "id": "NI074",
+   "name": "Chana saag",
+   "aliases": [
+    "palak chana"
+   ],
+   "category": "sabzi",
+   "diet": "veg",
+   "unit": "katori",
+   "unit_g": 150,
+   "density": 1.0,
+   "has_fat": true,
+   "per_100g": {
+    "light": {
+     "kcal": 87.7,
+     "protein_g": 4.4,
+     "carbs_g": 10.1,
+     "fat_g": 2.5,
+     "fibre_g": 3.5
+    },
+    "normal": {
+     "kcal": 97.0,
+     "protein_g": 4.4,
+     "carbs_g": 10.0,
+     "fat_g": 3.6,
+     "fibre_g": 3.4
+    },
+    "rich": {
+     "kcal": 106.2,
+     "protein_g": 4.3,
+     "carbs_g": 9.9,
+     "fat_g": 4.7,
+     "fibre_g": 3.4
+    }
+   }
+  },
+  {
+   "id": "NI075",
+   "name": "Lauki kofta",
+   "aliases": [
+    "ghiya kofta"
+   ],
+   "category": "sabzi",
+   "diet": "veg",
+   "unit": "katori",
+   "unit_g": 150,
+   "density": 1.0,
+   "has_fat": true,
+   "per_100g": {
+    "light": {
+     "kcal": 81.6,
+     "protein_g": 3.1,
+     "carbs_g": 7.6,
+     "fat_g": 3.6,
+     "fibre_g": 2.9
+    },
+    "normal": {
+     "kcal": 103.4,
+     "protein_g": 3.0,
+     "carbs_g": 7.4,
+     "fat_g": 6.2,
+     "fibre_g": 2.8
+    },
+    "rich": {
+     "kcal": 124.1,
+     "protein_g": 2.9,
+     "carbs_g": 7.2,
+     "fat_g": 8.7,
+     "fibre_g": 2.8
+    }
+   }
+  },
+  {
+   "id": "NI076",
+   "name": "Malai kofta",
+   "aliases": [],
+   "category": "sabzi",
+   "diet": "veg",
+   "unit": "katori",
+   "unit_g": 150,
+   "density": 1.0,
+   "has_fat": true,
+   "per_100g": {
+    "light": {
+     "kcal": 144.7,
+     "protein_g": 5.4,
+     "carbs_g": 9.6,
+     "fat_g": 9.3,
+     "fibre_g": 1.1
+    },
+    "normal": {
+     "kcal": 164.9,
+     "protein_g": 5.3,
+     "carbs_g": 9.4,
+     "fat_g": 11.7,
+     "fibre_g": 1.1
+    },
+    "rich": {
+     "kcal": 184.0,
+     "protein_g": 5.1,
+     "carbs_g": 9.1,
+     "fat_g": 14.0,
+     "fibre_g": 1.1
+    }
+   }
+  },
+  {
+   "id": "NI077",
+   "name": "Aloo pyaz sabzi",
+   "aliases": [
+    "aloo pyaaz"
+   ],
+   "category": "sabzi",
+   "diet": "veg",
+   "unit": "katori",
+   "unit_g": 120,
+   "density": 0.65,
+   "has_fat": true,
+   "per_100g": {
+    "light": {
+     "kcal": 104.3,
+     "protein_g": 2.0,
+     "carbs_g": 16.8,
+     "fat_g": 3.0,
+     "fibre_g": 2.5
+    },
+    "normal": {
+     "kcal": 125.0,
+     "protein_g": 1.9,
+     "carbs_g": 16.4,
+     "fat_g": 5.5,
+     "fibre_g": 2.4
+    },
+    "rich": {
+     "kcal": 144.7,
+     "protein_g": 1.9,
+     "carbs_g": 16.0,
+     "fat_g": 7.9,
+     "fibre_g": 2.4
+    }
+   }
+  },
+  {
+   "id": "NI090",
+   "name": "Suji chilla",
+   "aliases": [
+    "rava chilla"
+   ],
+   "category": "breakfast",
+   "diet": "veg",
+   "unit": "piece",
+   "unit_g": 70,
+   "density": null,
+   "has_fat": true,
+   "per_100g": {
+    "light": {
+     "kcal": 201.6,
+     "protein_g": 6.4,
+     "carbs_g": 33.4,
+     "fat_g": 4.3,
+     "fibre_g": 4.9
+    },
+    "normal": {
+     "kcal": 221.5,
+     "protein_g": 6.2,
+     "carbs_g": 32.4,
+     "fat_g": 7.1,
+     "fibre_g": 4.8
+    },
+    "rich": {
+     "kcal": 240.4,
+     "protein_g": 6.0,
+     "carbs_g": 31.5,
+     "fat_g": 9.6,
+     "fibre_g": 4.6
+    }
+   }
+  },
+  {
+   "id": "NI091",
+   "name": "Namkeen dalia",
+   "aliases": [
+    "masala dalia",
+    "vegetable dalia"
+   ],
+   "category": "breakfast",
+   "diet": "veg",
+   "unit": "katori",
+   "unit_g": 150,
+   "density": 0.9,
+   "has_fat": true,
+   "per_100g": {
+    "light": {
+     "kcal": 77.3,
+     "protein_g": 2.5,
+     "carbs_g": 13.6,
+     "fat_g": 1.2,
+     "fibre_g": 2.5
+    },
+    "normal": {
+     "kcal": 84.1,
+     "protein_g": 2.5,
+     "carbs_g": 13.5,
+     "fat_g": 2.0,
+     "fibre_g": 2.4
+    },
+    "rich": {
+     "kcal": 90.8,
+     "protein_g": 2.5,
+     "carbs_g": 13.4,
+     "fat_g": 2.8,
+     "fibre_g": 2.4
+    }
+   }
+  },
+  {
+   "id": "NI092",
+   "name": "Meetha dalia",
+   "aliases": [
+    "sweet dalia",
+    "milk dalia"
+   ],
+   "category": "breakfast",
+   "diet": "veg",
+   "unit": "katori",
+   "unit_g": 150,
+   "density": 1.0,
+   "has_fat": false,
+   "per_100g": {
+    "normal": {
+     "kcal": 136.5,
+     "protein_g": 4.8,
+     "carbs_g": 21.4,
+     "fat_g": 3.5,
+     "fibre_g": 1.3
+    }
+   }
+  },
+  {
+   "id": "NI095",
+   "name": "Veg sandwich",
+   "aliases": [
+    "bread sandwich",
+    "aloo sandwich"
+   ],
+   "category": "breakfast",
+   "diet": "veg",
+   "unit": "piece",
+   "unit_g": 135,
+   "density": null,
+   "has_fat": false,
+   "per_100g": {
+    "normal": {
+     "kcal": 153.7,
+     "protein_g": 4.1,
+     "carbs_g": 23.1,
+     "fat_g": 4.4,
+     "fibre_g": 2.1
+    }
+   }
+  },
+  {
+   "id": "NI103",
+   "name": "Egg white omelette",
+   "aliases": [],
+   "category": "egg",
+   "diet": "egg",
+   "unit": "piece",
+   "unit_g": 125,
+   "density": null,
+   "has_fat": true,
+   "per_100g": {
+    "light": {
+     "kcal": 55.3,
+     "protein_g": 9.1,
+     "carbs_g": 1.5,
+     "fat_g": 1.3,
+     "fibre_g": 0.5
+    },
+    "normal": {
+     "kcal": 65.5,
+     "protein_g": 9.0,
+     "carbs_g": 1.5,
+     "fat_g": 2.5,
+     "fibre_g": 0.5
+    },
+    "rich": {
+     "kcal": 75.4,
+     "protein_g": 8.9,
+     "carbs_g": 1.5,
+     "fat_g": 3.7,
+     "fibre_g": 0.5
+    }
+   }
+  },
+  {
+   "id": "NI108",
+   "name": "Kadai chicken",
+   "aliases": [
+    "kadhai chicken"
+   ],
+   "category": "nonveg",
+   "diet": "nonveg",
+   "unit": "katori",
+   "unit_g": 150,
+   "density": 1.0,
+   "has_fat": true,
+   "per_100g": {
+    "light": {
+     "kcal": 158.0,
+     "protein_g": 13.1,
+     "carbs_g": 2.6,
+     "fat_g": 10.5,
+     "fibre_g": 1.1
+    },
+    "normal": {
+     "kcal": 174.2,
+     "protein_g": 12.8,
+     "carbs_g": 2.6,
+     "fat_g": 12.5,
+     "fibre_g": 1.1
+    },
+    "rich": {
+     "kcal": 189.7,
+     "protein_g": 12.5,
+     "carbs_g": 2.5,
+     "fat_g": 14.3,
+     "fibre_g": 1.1
+    }
+   }
+  },
+  {
+   "id": "NI109",
+   "name": "Chicken keema",
+   "aliases": [
+    "keema matar"
+   ],
+   "category": "nonveg",
+   "diet": "nonveg",
+   "unit": "katori",
+   "unit_g": 150,
+   "density": 0.9,
+   "has_fat": true,
+   "per_100g": {
+    "light": {
+     "kcal": 169.5,
+     "protein_g": 14.7,
+     "carbs_g": 4.0,
+     "fat_g": 10.4,
+     "fibre_g": 1.7
+    },
+    "normal": {
+     "kcal": 181.7,
+     "protein_g": 14.4,
+     "carbs_g": 4.0,
+     "fat_g": 11.9,
+     "fibre_g": 1.7
+    },
+    "rich": {
+     "kcal": 193.5,
+     "protein_g": 14.2,
+     "carbs_g": 3.9,
+     "fat_g": 13.3,
+     "fibre_g": 1.6
+    }
+   }
+  },
+  {
+   "id": "NI111",
+   "name": "Fish curry",
+   "aliases": [
+    "machli curry"
+   ],
+   "category": "nonveg",
+   "diet": "nonveg",
+   "unit": "katori",
+   "unit_g": 150,
+   "density": 1.0,
+   "has_fat": true,
+   "per_100g": {
+    "light": {
+     "kcal": 91.5,
+     "protein_g": 12.9,
+     "carbs_g": 1.6,
+     "fat_g": 3.5,
+     "fibre_g": 0.6
+    },
+    "normal": {
+     "kcal": 106.6,
+     "protein_g": 12.6,
+     "carbs_g": 1.6,
+     "fat_g": 5.3,
+     "fibre_g": 0.6
+    },
+    "rich": {
+     "kcal": 121.2,
+     "protein_g": 12.4,
+     "carbs_g": 1.6,
+     "fat_g": 7.1,
+     "fibre_g": 0.6
+    }
+   }
+  },
+  {
+   "id": "NI114",
+   "name": "Boondi raita",
+   "aliases": [],
+   "category": "dairy",
+   "diet": "veg",
+   "unit": "katori",
+   "unit_g": 150,
+   "density": 1.05,
+   "has_fat": true,
+   "per_100g": {
+    "light": {
+     "kcal": 85.8,
+     "protein_g": 4.3,
+     "carbs_g": 6.8,
+     "fat_g": 4.4,
+     "fibre_g": 0.6
+    },
+    "normal": {
+     "kcal": 94.5,
+     "protein_g": 4.3,
+     "carbs_g": 6.7,
+     "fat_g": 5.4,
+     "fibre_g": 0.6
+    },
+    "rich": {
+     "kcal": 103.0,
+     "protein_g": 4.3,
+     "carbs_g": 6.6,
+     "fat_g": 6.4,
+     "fibre_g": 0.6
+    }
+   }
+  },
+  {
+   "id": "NI116",
+   "name": "Aloo raita",
+   "aliases": [],
+   "category": "dairy",
+   "diet": "veg",
+   "unit": "katori",
+   "unit_g": 150,
+   "density": 1.05,
+   "has_fat": false,
+   "per_100g": {
+    "normal": {
+     "kcal": 62.7,
+     "protein_g": 3.1,
+     "carbs_g": 6.6,
+     "fat_g": 2.7,
+     "fibre_g": 0.3
+    }
+   }
+  },
+  {
+   "id": "NI122",
+   "name": "Coffee with milk",
+   "aliases": [
+    "doodh coffee"
+   ],
+   "category": "drink",
+   "diet": "veg",
+   "unit": "cup",
+   "unit_g": 150,
+   "density": 1.02,
+   "has_fat": false,
+   "per_100g": {
+    "normal": {
+     "kcal": 61.3,
+     "protein_g": 2.1,
+     "carbs_g": 8.5,
+     "fat_g": 2.2,
+     "fibre_g": 0.0
+    }
+   }
+  },
+  {
+   "id": "NI125",
+   "name": "Nimbu pani",
+   "aliases": [
+    "shikanji",
+    "lemonade"
+   ],
+   "category": "drink",
+   "diet": "veg",
+   "unit": "glass",
+   "unit_g": 250,
+   "density": 1.02,
+   "has_fat": false,
+   "per_100g": {
+    "normal": {
+     "kcal": 32.7,
+     "protein_g": 0.0,
+     "carbs_g": 8.5,
+     "fat_g": 0.0,
+     "fibre_g": 0.0
+    }
+   }
+  },
+  {
+   "id": "NI127",
+   "name": "Kachori",
+   "aliases": [
+    "khasta kachori",
+    "pyaz kachori"
+   ],
+   "category": "snack",
+   "diet": "veg",
+   "unit": "piece",
+   "unit_g": 50,
+   "density": null,
+   "has_fat": true,
+   "per_100g": {
+    "light": {
+     "kcal": 388.8,
+     "protein_g": 10.2,
+     "carbs_g": 51.4,
+     "fat_g": 14.4,
+     "fibre_g": 3.2
+    },
+    "normal": {
+     "kcal": 450.1,
+     "protein_g": 9.0,
+     "carbs_g": 45.2,
+     "fat_g": 24.7,
+     "fibre_g": 2.8
+    },
+    "rich": {
+     "kcal": 498.3,
+     "protein_g": 8.0,
+     "carbs_g": 40.4,
+     "fat_g": 32.8,
+     "fibre_g": 2.5
+    }
+   }
+  },
+  {
+   "id": "NI128",
+   "name": "Pakora",
+   "aliases": [
+    "pakoda",
+    "bhajiya",
+    "onion pakora"
+   ],
+   "category": "snack",
+   "diet": "veg",
+   "unit": "piece",
+   "unit_g": 20,
+   "density": null,
+   "has_fat": true,
+   "per_100g": {
+    "light": {
+     "kcal": 277.2,
+     "protein_g": 9.5,
+     "carbs_g": 23.6,
+     "fat_g": 13.8,
+     "fibre_g": 5.6
+    },
+    "normal": {
+     "kcal": 339.4,
+     "protein_g": 8.6,
+     "carbs_g": 21.2,
+     "fat_g": 22.5,
+     "fibre_g": 5.0
+    },
+    "rich": {
+     "kcal": 390.4,
+     "protein_g": 7.8,
+     "carbs_g": 19.3,
+     "fat_g": 29.5,
+     "fibre_g": 4.6
+    }
+   }
+  },
+  {
+   "id": "NI129",
+   "name": "Bread pakora",
+   "aliases": [],
+   "category": "snack",
+   "diet": "veg",
+   "unit": "piece",
+   "unit_g": 90,
+   "density": null,
+   "has_fat": true,
+   "per_100g": {
+    "light": {
+     "kcal": 253.3,
+     "protein_g": 7.7,
+     "carbs_g": 30.4,
+     "fat_g": 9.6,
+     "fibre_g": 3.5
+    },
+    "normal": {
+     "kcal": 296.4,
+     "protein_g": 7.2,
+     "carbs_g": 28.4,
+     "fat_g": 15.6,
+     "fibre_g": 3.3
+    },
+    "rich": {
+     "kcal": 334.2,
+     "protein_g": 6.7,
+     "carbs_g": 26.6,
+     "fat_g": 20.9,
+     "fibre_g": 3.1
+    }
+   }
+  },
+  {
+   "id": "NI130",
+   "name": "Aloo tikki",
+   "aliases": [
+    "tikki"
+   ],
+   "category": "snack",
+   "diet": "veg",
+   "unit": "piece",
+   "unit_g": 60,
+   "density": null,
+   "has_fat": true,
+   "per_100g": {
+    "light": {
+     "kcal": 140.1,
+     "protein_g": 2.2,
+     "carbs_g": 15.7,
+     "fat_g": 7.4,
+     "fibre_g": 2.2
+    },
+    "normal": {
+     "kcal": 190.8,
+     "protein_g": 2.0,
+     "carbs_g": 14.6,
+     "fat_g": 13.6,
+     "fibre_g": 2.1
+    },
+    "rich": {
+     "kcal": 235.1,
+     "protein_g": 1.9,
+     "carbs_g": 13.7,
+     "fat_g": 19.0,
+     "fibre_g": 2.0
+    }
+   }
+  },
+  {
+   "id": "NI131",
+   "name": "Pav bhaji",
+   "aliases": [],
+   "category": "snack",
+   "diet": "veg",
+   "unit": "plate",
+   "unit_g": 330,
+   "density": null,
+   "has_fat": true,
+   "per_100g": {
+    "light": {
+     "kcal": 140.3,
+     "protein_g": 3.8,
+     "carbs_g": 17.8,
+     "fat_g": 5.5,
+     "fibre_g": 2.7
+    },
+    "normal": {
+     "kcal": 146.0,
+     "protein_g": 3.8,
+     "carbs_g": 17.7,
+     "fat_g": 6.2,
+     "fibre_g": 2.7
+    },
+    "rich": {
+     "kcal": 151.7,
+     "protein_g": 3.8,
+     "carbs_g": 17.5,
+     "fat_g": 6.9,
+     "fibre_g": 2.6
+    }
+   }
+  },
+  {
+   "id": "NI132",
+   "name": "Dahi bhalla",
+   "aliases": [
+    "dahi vada"
+   ],
+   "category": "snack",
+   "diet": "veg",
+   "unit": "plate",
+   "unit_g": 220,
+   "density": null,
+   "has_fat": true,
+   "per_100g": {
+    "light": {
+     "kcal": 139.2,
+     "protein_g": 6.3,
+     "carbs_g": 18.0,
+     "fat_g": 4.5,
+     "fibre_g": 2.3
+    },
+    "normal": {
+     "kcal": 156.5,
+     "protein_g": 6.2,
+     "carbs_g": 17.5,
+     "fat_g": 6.6,
+     "fibre_g": 2.3
+    },
+    "rich": {
+     "kcal": 173.0,
+     "protein_g": 6.1,
+     "carbs_g": 17.2,
+     "fat_g": 8.7,
+     "fibre_g": 2.2
+    }
+   }
+  },
+  {
+   "id": "NI133",
+   "name": "Chana chaat",
+   "aliases": [
+    "chole chaat"
+   ],
+   "category": "snack",
+   "diet": "veg",
+   "unit": "katori",
+   "unit_g": 120,
+   "density": 0.6,
+   "has_fat": false,
+   "per_100g": {
+    "normal": {
+     "kcal": 108.7,
+     "protein_g": 5.7,
+     "carbs_g": 15.1,
+     "fat_g": 1.7,
+     "fibre_g": 3.8
+    }
+   }
+  },
+  {
+   "id": "NI135",
+   "name": "Makhana",
+   "aliases": [
+    "roasted makhana",
+    "fox nuts"
+   ],
+   "category": "snack",
+   "diet": "veg",
+   "unit": "handful",
+   "unit_g": 16,
+   "density": null,
+   "has_fat": true,
+   "per_100g": {
+    "light": {
+     "kcal": 370.8,
+     "protein_g": 15.2,
+     "carbs_g": 63.4,
+     "fat_g": 6.9,
+     "fibre_g": 0.0
+    },
+    "normal": {
+     "kcal": 395.6,
+     "protein_g": 14.4,
+     "carbs_g": 60.4,
+     "fat_g": 11.2,
+     "fibre_g": 0.0
+    },
+    "rich": {
+     "kcal": 418.2,
+     "protein_g": 13.8,
+     "carbs_g": 57.7,
+     "fat_g": 15.2,
+     "fibre_g": 0.0
+    }
+   }
+  },
+  {
+   "id": "NI141",
+   "name": "Jalebi",
+   "aliases": [],
+   "category": "sweet",
+   "diet": "veg",
+   "unit": "piece",
+   "unit_g": 25,
+   "density": null,
+   "has_fat": true,
+   "per_100g": {
+    "light": {
+     "kcal": 403.5,
+     "protein_g": 2.8,
+     "carbs_g": 73.0,
+     "fat_g": 11.4,
+     "fibre_g": 0.7
+    },
+    "normal": {
+     "kcal": 453.1,
+     "protein_g": 2.5,
+     "carbs_g": 65.7,
+     "fat_g": 20.2,
+     "fibre_g": 0.6
+    },
+    "rich": {
+     "kcal": 493.7,
+     "protein_g": 2.3,
+     "carbs_g": 59.7,
+     "fat_g": 27.5,
+     "fibre_g": 0.6
+    }
+   }
+  },
+  {
+   "id": "NI143",
+   "name": "Sewaiyan kheer",
+   "aliases": [
+    "seviyan",
+    "vermicelli kheer"
+   ],
+   "category": "sweet",
+   "diet": "veg",
+   "unit": "katori",
+   "unit_g": 120,
+   "density": 1.05,
+   "has_fat": true,
+   "per_100g": {
+    "light": {
+     "kcal": 200.3,
+     "protein_g": 5.3,
+     "carbs_g": 24.5,
+     "fat_g": 9.1,
+     "fibre_g": 0.8
+    },
+    "normal": {
+     "kcal": 204.4,
+     "protein_g": 5.3,
+     "carbs_g": 24.4,
+     "fat_g": 9.6,
+     "fibre_g": 0.8
+    },
+    "rich": {
+     "kcal": 208.5,
+     "protein_g": 5.2,
+     "carbs_g": 24.2,
+     "fat_g": 10.2,
+     "fibre_g": 0.8
+    }
+   }
+  },
+  {
+   "id": "NI144",
+   "name": "Moong dal halwa",
+   "aliases": [],
+   "category": "sweet",
+   "diet": "veg",
+   "unit": "katori",
+   "unit_g": 100,
+   "density": 0.95,
+   "has_fat": true,
+   "per_100g": {
+    "light": {
+     "kcal": 389.8,
+     "protein_g": 9.8,
+     "carbs_g": 49.7,
+     "fat_g": 17.0,
+     "fibre_g": 3.3
+    },
+    "normal": {
+     "kcal": 444.5,
+     "protein_g": 8.8,
+     "carbs_g": 44.4,
+     "fat_g": 25.9,
+     "fibre_g": 3.0
+    },
+    "rich": {
+     "kcal": 488.6,
+     "protein_g": 7.9,
+     "carbs_g": 40.1,
+     "fat_g": 33.1,
+     "fibre_g": 2.7
+    }
+   }
+  },
+  {
+   "id": "NI145",
+   "name": "Green salad",
+   "aliases": [
+    "salad",
+    "kheera tamatar pyaz"
+   ],
+   "category": "side",
+   "diet": "veg",
+   "unit": "katori",
+   "unit_g": 120,
+   "density": 0.6,
+   "has_fat": false,
+   "per_100g": {
+    "normal": {
+     "kcal": 26.7,
+     "protein_g": 1.0,
+     "carbs_g": 4.7,
+     "fat_g": 0.3,
+     "fibre_g": 2.1
+    }
+   }
+  },
+  {
+   "id": "NI146",
+   "name": "Kachumber",
+   "aliases": [
+    "kachumber salad"
+   ],
+   "category": "side",
+   "diet": "veg",
+   "unit": "katori",
+   "unit_g": 120,
+   "density": 0.6,
+   "has_fat": false,
+   "per_100g": {
+    "normal": {
+     "kcal": 25.6,
+     "protein_g": 0.9,
+     "carbs_g": 4.6,
+     "fat_g": 0.3,
+     "fibre_g": 2.0
+    }
+   }
+  },
+  {
+   "id": "NI147",
+   "name": "Mango pickle",
+   "aliases": [
+    "aam ka achar",
+    "achar"
+   ],
+   "category": "side",
+   "diet": "veg",
+   "unit": "spoon",
+   "unit_g": 15,
+   "density": null,
+   "has_fat": true,
+   "per_100g": {
+    "light": {
+     "kcal": 211.4,
+     "protein_g": 0.4,
+     "carbs_g": 6.8,
+     "fat_g": 20.1,
+     "fibre_g": 1.9
+    },
+    "normal": {
+     "kcal": 326.1,
+     "protein_g": 0.4,
+     "carbs_g": 5.6,
+     "fat_g": 33.4,
+     "fibre_g": 1.6
+    },
+    "rich": {
+     "kcal": 408.1,
+     "protein_g": 0.3,
+     "carbs_g": 4.8,
+     "fat_g": 42.9,
+     "fibre_g": 1.4
+    }
+   }
+  },
+  {
+   "id": "NI148",
+   "name": "Roasted papad",
+   "aliases": [
+    "papad",
+    "papadum"
+   ],
+   "category": "side",
+   "diet": "veg",
+   "unit": "piece",
+   "unit_g": 12,
+   "density": null,
+   "has_fat": false,
+   "per_100g": {
+    "normal": {
+     "kcal": 371.0,
+     "protein_g": 25.6,
+     "carbs_g": 41.3,
+     "fat_g": 3.2,
+     "fibre_g": 18.6
+    }
+   }
+  },
+  {
+   "id": "NI149",
+   "name": "Green chutney",
+   "aliases": [
+    "hari chutney",
+    "pudina chutney"
+   ],
+   "category": "side",
+   "diet": "veg",
+   "unit": "spoon",
+   "unit_g": 15,
+   "density": null,
+   "has_fat": false,
+   "per_100g": {
+    "normal": {
+     "kcal": 29.4,
+     "protein_g": 3.2,
+     "carbs_g": 2.5,
+     "fat_g": 0.6,
+     "fibre_g": 4.1
+    }
+   }
+  },
+  {
+   "id": "NI150",
+   "name": "Imli chutney",
+   "aliases": [
+    "saunth",
+    "meethi chutney"
+   ],
+   "category": "side",
+   "diet": "veg",
+   "unit": "spoon",
+   "unit_g": 20,
+   "density": null,
+   "has_fat": false,
+   "per_100g": {
+    "normal": {
+     "kcal": 249.0,
+     "protein_g": 1.7,
+     "carbs_g": 59.3,
+     "fat_g": 0.1,
+     "fibre_g": 1.3
+    }
+   }
   }
  ]
 }
