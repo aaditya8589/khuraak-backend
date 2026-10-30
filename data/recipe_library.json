@@ -1,0 +1,1224 @@
+{
+ "_about": "Healthy recipe library for the Khuraak chat. Ingredient grams are RAW per serving (dry dals, soya, rice before cooking). Extras are spices with negligible calories.",
+ "recipes": [
+  {
+   "id": "chickpea_chaat",
+   "name": "Chickpea chaat salad",
+   "serving": "1 bowl",
+   "ingredients": {
+    "kabuli_chana": 50,
+    "onion": 30,
+    "tomato": 40,
+    "cucumber": 40,
+    "lemon_juice": 10,
+    "coriander": 5
+   },
+   "extras": [
+    "chaat masala",
+    "salt",
+    "green chilli"
+   ],
+   "tags": [
+    "chatpata",
+    "tangy",
+    "spicy",
+    "no_cook",
+    "snack",
+    "lunch",
+    "dinner"
+   ],
+   "tip": "Use boiled chana; toss everything with chaat masala."
+  },
+  {
+   "id": "sprouts_bhel",
+   "name": "Sprouts bhel",
+   "serving": "1 bowl",
+   "ingredients": {
+    "moong_whole": 40,
+    "onion": 25,
+    "tomato": 30,
+    "cucumber": 30,
+    "peanuts": 10,
+    "lemon_juice": 10,
+    "coriander": 5
+   },
+   "extras": [
+    "chaat masala",
+    "salt",
+    "green chilli"
+   ],
+   "tags": [
+    "chatpata",
+    "tangy",
+    "crunchy",
+    "no_cook",
+    "snack",
+    "breakfast"
+   ],
+   "tip": ""
+  },
+  {
+   "id": "soya_chaat",
+   "name": "Soya chunks chaat",
+   "serving": "1 bowl",
+   "ingredients": {
+    "soya_chunks": 35,
+    "onion": 30,
+    "tomato": 40,
+    "cucumber": 30,
+    "curd": 30,
+    "lemon_juice": 10,
+    "coriander": 5
+   },
+   "extras": [
+    "chaat masala",
+    "salt",
+    "green chilli"
+   ],
+   "tags": [
+    "chatpata",
+    "tangy",
+    "spicy",
+    "snack",
+    "lunch"
+   ],
+   "tip": "Boil and squeeze the soya chunks first."
+  },
+  {
+   "id": "egg_chaat",
+   "name": "Egg chaat",
+   "serving": "1 plate",
+   "ingredients": {
+    "egg_boiled": 100,
+    "onion": 25,
+    "tomato": 30,
+    "lemon_juice": 5,
+    "coriander": 5
+   },
+   "extras": [
+    "chaat masala",
+    "salt",
+    "green chilli"
+   ],
+   "tags": [
+    "chatpata",
+    "spicy",
+    "no_cook",
+    "snack",
+    "breakfast"
+   ],
+   "tip": "2 boiled eggs, halved."
+  },
+  {
+   "id": "bhuna_chana_chaat",
+   "name": "Bhuna chana chaat",
+   "serving": "1 bowl",
+   "ingredients": {
+    "chana_whole": 40,
+    "onion": 25,
+    "tomato": 30,
+    "lemon_juice": 8,
+    "coriander": 5
+   },
+   "extras": [
+    "chaat masala",
+    "salt",
+    "green chilli"
+   ],
+   "tags": [
+    "chatpata",
+    "crunchy",
+    "no_cook",
+    "snack"
+   ],
+   "tip": ""
+  },
+  {
+   "id": "peanut_chaat",
+   "name": "Peanut chaat",
+   "serving": "1 bowl",
+   "ingredients": {
+    "peanuts": 40,
+    "onion": 25,
+    "tomato": 30,
+    "lemon_juice": 8,
+    "coriander": 5
+   },
+   "extras": [
+    "chaat masala",
+    "salt",
+    "green chilli"
+   ],
+   "tags": [
+    "chatpata",
+    "crunchy",
+    "no_cook",
+    "snack"
+   ],
+   "tip": ""
+  },
+  {
+   "id": "corn_chaat",
+   "name": "Masala corn chaat",
+   "serving": "1 cup",
+   "ingredients": {
+    "sweet_corn": 120,
+    "butter": 5,
+    "lemon_juice": 5,
+    "coriander": 3
+   },
+   "extras": [
+    "chaat masala",
+    "red chilli powder",
+    "salt"
+   ],
+   "tags": [
+    "chatpata",
+    "tangy",
+    "snack",
+    "quick"
+   ],
+   "tip": ""
+  },
+  {
+   "id": "dahi_chana_chaat",
+   "name": "Dahi chana chaat",
+   "serving": "1 bowl",
+   "ingredients": {
+    "curd": 120,
+    "kabuli_chana": 30,
+    "tamarind": 5,
+    "jaggery": 5,
+    "pomegranate": 20,
+    "coriander": 3
+   },
+   "extras": [
+    "chaat masala",
+    "roasted jeera",
+    "salt"
+   ],
+   "tags": [
+    "chatpata",
+    "tangy",
+    "sweet",
+    "creamy",
+    "no_cook",
+    "snack"
+   ],
+   "tip": ""
+  },
+  {
+   "id": "paneer_tikka",
+   "name": "Paneer tikka salad",
+   "serving": "1 plate",
+   "ingredients": {
+    "paneer": 100,
+    "capsicum": 50,
+    "onion": 30,
+    "curd": 30,
+    "oil": 3,
+    "lemon_juice": 5
+   },
+   "extras": [
+    "tikka masala",
+    "salt"
+   ],
+   "tags": [
+    "spicy",
+    "chatpata",
+    "snack",
+    "dinner"
+   ],
+   "tip": "Pan-roast or air-fry; skip the cream."
+  },
+  {
+   "id": "soya_tikka",
+   "name": "Tandoori soya tikka",
+   "serving": "1 plate",
+   "ingredients": {
+    "soya_chunks": 40,
+    "curd": 60,
+    "onion": 30,
+    "capsicum": 40,
+    "oil": 3
+   },
+   "extras": [
+    "tandoori masala",
+    "salt"
+   ],
+   "tags": [
+    "spicy",
+    "chatpata",
+    "snack",
+    "dinner"
+   ],
+   "tip": ""
+  },
+  {
+   "id": "chilli_paneer_dry",
+   "name": "Chilli paneer (light)",
+   "serving": "1 plate",
+   "ingredients": {
+    "paneer": 100,
+    "capsicum": 60,
+    "onion": 40,
+    "oil": 5
+   },
+   "extras": [
+    "soy sauce",
+    "green chilli",
+    "garlic",
+    "vinegar"
+   ],
+   "tags": [
+    "spicy",
+    "savory",
+    "dinner",
+    "snack"
+   ],
+   "tip": "Toss, don't deep-fry."
+  },
+  {
+   "id": "chicken_tikka_bites",
+   "name": "Chicken tikka bites",
+   "serving": "1 plate",
+   "ingredients": {
+    "chicken_breast": 150,
+    "curd": 40,
+    "onion": 30,
+    "oil": 4,
+    "lemon_juice": 5
+   },
+   "extras": [
+    "tikka masala",
+    "salt"
+   ],
+   "tags": [
+    "spicy",
+    "chatpata",
+    "snack",
+    "dinner"
+   ],
+   "tip": ""
+  },
+  {
+   "id": "fish_tikka",
+   "name": "Fish tikka",
+   "serving": "1 plate",
+   "ingredients": {
+    "fish_rohu": 150,
+    "curd": 40,
+    "oil": 4,
+    "lemon_juice": 5
+   },
+   "extras": [
+    "ajwain",
+    "red chilli",
+    "salt"
+   ],
+   "tags": [
+    "spicy",
+    "dinner",
+    "snack"
+   ],
+   "tip": ""
+  },
+  {
+   "id": "egg_white_bhurji",
+   "name": "Spicy egg white bhurji",
+   "serving": "1 plate",
+   "ingredients": {
+    "egg_white": 150,
+    "onion": 30,
+    "tomato": 40,
+    "oil": 3,
+    "coriander": 3
+   },
+   "extras": [
+    "green chilli",
+    "haldi",
+    "salt"
+   ],
+   "tags": [
+    "spicy",
+    "savory",
+    "breakfast",
+    "quick"
+   ],
+   "tip": "About 5 egg whites."
+  },
+  {
+   "id": "masala_poha_peanut",
+   "name": "Masala poha with peanuts",
+   "serving": "1 plate",
+   "ingredients": {
+    "poha": 40,
+    "onion": 30,
+    "peas": 20,
+    "peanuts": 10,
+    "oil": 5,
+    "lemon_juice": 5,
+    "coriander": 3
+   },
+   "extras": [
+    "rai",
+    "curry leaves",
+    "haldi",
+    "salt"
+   ],
+   "tags": [
+    "savory",
+    "tangy",
+    "breakfast",
+    "quick"
+   ],
+   "tip": ""
+  },
+  {
+   "id": "moong_chilla",
+   "name": "Moong dal chilla",
+   "serving": "2 chillas",
+   "ingredients": {
+    "moong_dal": 50,
+    "onion": 20,
+    "tomato": 20,
+    "oil": 5,
+    "coriander": 3
+   },
+   "extras": [
+    "green chilli",
+    "ginger",
+    "salt"
+   ],
+   "tags": [
+    "savory",
+    "spicy",
+    "breakfast",
+    "dinner"
+   ],
+   "tip": "Soak dal 2 hours, grind, cook thin on a tawa."
+  },
+  {
+   "id": "besan_chilla_veg",
+   "name": "Besan veggie chilla",
+   "serving": "2 chillas",
+   "ingredients": {
+    "besan": 45,
+    "onion": 20,
+    "tomato": 20,
+    "capsicum": 20,
+    "oil": 5
+   },
+   "extras": [
+    "ajwain",
+    "green chilli",
+    "salt"
+   ],
+   "tags": [
+    "savory",
+    "spicy",
+    "breakfast",
+    "quick"
+   ],
+   "tip": ""
+  },
+  {
+   "id": "oats_chilla",
+   "name": "Masala oats chilla",
+   "serving": "2 chillas",
+   "ingredients": {
+    "oats": 40,
+    "besan": 15,
+    "onion": 20,
+    "tomato": 20,
+    "oil": 4
+   },
+   "extras": [
+    "green chilli",
+    "salt"
+   ],
+   "tags": [
+    "savory",
+    "spicy",
+    "breakfast",
+    "quick"
+   ],
+   "tip": ""
+  },
+  {
+   "id": "paneer_bhurji_roti",
+   "name": "Paneer bhurji with roti",
+   "serving": "1 plate",
+   "ingredients": {
+    "paneer": 80,
+    "onion": 30,
+    "tomato": 40,
+    "oil": 4,
+    "atta": 60
+   },
+   "extras": [
+    "haldi",
+    "green chilli",
+    "salt"
+   ],
+   "tags": [
+    "spicy",
+    "savory",
+    "comfort",
+    "lunch",
+    "dinner"
+   ],
+   "tip": "2 rotis."
+  },
+  {
+   "id": "makhana_masala",
+   "name": "Roasted masala makhana",
+   "serving": "1 bowl",
+   "ingredients": {
+    "makhana": 30,
+    "ghee": 3
+   },
+   "extras": [
+    "chaat masala",
+    "black pepper",
+    "salt"
+   ],
+   "tags": [
+    "crunchy",
+    "savory",
+    "snack",
+    "quick"
+   ],
+   "tip": ""
+  },
+  {
+   "id": "chana_peanut_mix",
+   "name": "Chana-peanut munch mix",
+   "serving": "1 small bowl",
+   "ingredients": {
+    "chana_whole": 25,
+    "peanuts": 15,
+    "makhana": 10
+   },
+   "extras": [
+    "chaat masala"
+   ],
+   "tags": [
+    "crunchy",
+    "savory",
+    "snack",
+    "no_cook"
+   ],
+   "tip": "Use roasted chana and peanuts."
+  },
+  {
+   "id": "masala_papad",
+   "name": "Masala papad (roasted)",
+   "serving": "2 papads",
+   "ingredients": {
+    "papad": 24,
+    "onion": 20,
+    "tomato": 20,
+    "coriander": 3
+   },
+   "extras": [
+    "chaat masala",
+    "red chilli"
+   ],
+   "tags": [
+    "crunchy",
+    "chatpata",
+    "snack",
+    "quick"
+   ],
+   "tip": ""
+  },
+  {
+   "id": "corn_bhel",
+   "name": "Corn and puffed-poha bhel",
+   "serving": "1 bowl",
+   "ingredients": {
+    "sweet_corn": 60,
+    "poha": 20,
+    "onion": 20,
+    "tomato": 20,
+    "peanuts": 10,
+    "lemon_juice": 5
+   },
+   "extras": [
+    "chaat masala",
+    "salt",
+    "green chilli"
+   ],
+   "tags": [
+    "crunchy",
+    "chatpata",
+    "snack"
+   ],
+   "tip": ""
+  },
+  {
+   "id": "banana_oats_shake",
+   "name": "Banana oats shake",
+   "serving": "1 glass",
+   "ingredients": {
+    "milk_toned": 250,
+    "banana": 100,
+    "oats": 20
+   },
+   "extras": [
+    "elaichi"
+   ],
+   "tags": [
+    "sweet",
+    "creamy",
+    "drink",
+    "breakfast",
+    "no_cook"
+   ],
+   "tip": "No sugar needed."
+  },
+  {
+   "id": "cocoa_banana_shake",
+   "name": "Chocolate banana protein shake",
+   "serving": "1 glass",
+   "ingredients": {
+    "milk_toned": 250,
+    "banana": 80,
+    "cocoa": 8,
+    "peanuts": 10
+   },
+   "extras": [],
+   "tags": [
+    "sweet",
+    "chocolate",
+    "creamy",
+    "drink",
+    "snack",
+    "no_cook"
+   ],
+   "tip": "Blend with ice."
+  },
+  {
+   "id": "dates_shake",
+   "name": "Khajoor milkshake",
+   "serving": "1 glass",
+   "ingredients": {
+    "milk_toned": 250,
+    "dates": 25,
+    "almonds": 8
+   },
+   "extras": [
+    "elaichi"
+   ],
+   "tags": [
+    "sweet",
+    "creamy",
+    "drink",
+    "no_cook"
+   ],
+   "tip": ""
+  },
+  {
+   "id": "fruit_curd_bowl",
+   "name": "Fruit dahi bowl",
+   "serving": "1 bowl",
+   "ingredients": {
+    "curd": 150,
+    "banana": 50,
+    "apple": 50,
+    "pomegranate": 30,
+    "almonds": 5
+   },
+   "extras": [
+    "cinnamon"
+   ],
+   "tags": [
+    "sweet",
+    "creamy",
+    "refreshing",
+    "breakfast",
+    "dessert",
+    "no_cook"
+   ],
+   "tip": "Use thick hung curd if you have it."
+  },
+  {
+   "id": "apple_cinnamon_oats",
+   "name": "Apple cinnamon oats",
+   "serving": "1 bowl",
+   "ingredients": {
+    "oats": 40,
+    "milk_toned": 200,
+    "apple": 80,
+    "raisins": 8
+   },
+   "extras": [
+    "cinnamon"
+   ],
+   "tags": [
+    "sweet",
+    "comfort",
+    "breakfast",
+    "quick"
+   ],
+   "tip": ""
+  },
+  {
+   "id": "light_kheer",
+   "name": "Light rice kheer",
+   "serving": "1 katori",
+   "ingredients": {
+    "milk_toned": 200,
+    "rice": 15,
+    "jaggery": 10,
+    "almonds": 5
+   },
+   "extras": [
+    "elaichi",
+    "saffron"
+   ],
+   "tags": [
+    "sweet",
+    "creamy",
+    "comfort",
+    "dessert"
+   ],
+   "tip": ""
+  },
+  {
+   "id": "meetha_dalia_protein",
+   "name": "Meetha dalia with nuts",
+   "serving": "1 bowl",
+   "ingredients": {
+    "dalia": 40,
+    "milk_toned": 200,
+    "jaggery": 10,
+    "almonds": 6
+   },
+   "extras": [
+    "elaichi"
+   ],
+   "tags": [
+    "sweet",
+    "comfort",
+    "breakfast"
+   ],
+   "tip": ""
+  },
+  {
+   "id": "light_suji_halwa",
+   "name": "Light suji halwa",
+   "serving": "1 small katori",
+   "ingredients": {
+    "suji": 25,
+    "ghee": 5,
+    "jaggery": 15,
+    "milk_toned": 100,
+    "almonds": 4
+   },
+   "extras": [
+    "elaichi"
+   ],
+   "tags": [
+    "sweet",
+    "comfort",
+    "dessert"
+   ],
+   "tip": ""
+  },
+  {
+   "id": "peanut_chikki_bites",
+   "name": "Peanut gud bites",
+   "serving": "2 pieces",
+   "ingredients": {
+    "peanuts": 20,
+    "jaggery": 15
+   },
+   "extras": [],
+   "tags": [
+    "sweet",
+    "crunchy",
+    "dessert",
+    "snack"
+   ],
+   "tip": "A small treat that still gives protein."
+  },
+  {
+   "id": "dates_almond_balls",
+   "name": "Date and almond laddoo",
+   "serving": "2 laddoos",
+   "ingredients": {
+    "dates": 30,
+    "almonds": 10,
+    "oats": 10
+   },
+   "extras": [
+    "cocoa (optional)"
+   ],
+   "tags": [
+    "sweet",
+    "chocolate",
+    "dessert",
+    "snack",
+    "no_cook"
+   ],
+   "tip": ""
+  },
+  {
+   "id": "cocoa_curd_mousse",
+   "name": "Chocolate dahi mousse",
+   "serving": "1 bowl",
+   "ingredients": {
+    "curd": 150,
+    "cocoa": 6,
+    "jaggery": 10,
+    "banana": 40
+   },
+   "extras": [],
+   "tags": [
+    "sweet",
+    "chocolate",
+    "creamy",
+    "dessert",
+    "no_cook"
+   ],
+   "tip": "Whisk thick curd with cocoa and mashed banana."
+  },
+  {
+   "id": "papaya_pom_chaat",
+   "name": "Papaya anar fruit chaat",
+   "serving": "1 bowl",
+   "ingredients": {
+    "papaya": 150,
+    "pomegranate": 40,
+    "apple": 60,
+    "lemon_juice": 5
+   },
+   "extras": [
+    "chaat masala",
+    "black salt"
+   ],
+   "tags": [
+    "sweet",
+    "tangy",
+    "refreshing",
+    "snack",
+    "no_cook"
+   ],
+   "tip": ""
+  },
+  {
+   "id": "light_khichdi",
+   "name": "Moong dal khichdi (light)",
+   "serving": "1 bowl",
+   "ingredients": {
+    "rice": 40,
+    "moong_dal": 35,
+    "ghee": 4,
+    "carrot": 30,
+    "peas": 20
+   },
+   "extras": [
+    "jeera",
+    "haldi",
+    "salt"
+   ],
+   "tags": [
+    "comfort",
+    "savory",
+    "dinner",
+    "lunch"
+   ],
+   "tip": ""
+  },
+  {
+   "id": "masoor_soup",
+   "name": "Masoor dal soup",
+   "serving": "1 big bowl",
+   "ingredients": {
+    "masoor_dal": 40,
+    "tomato": 60,
+    "onion": 30,
+    "ghee": 3
+   },
+   "extras": [
+    "jeera",
+    "black pepper",
+    "lemon"
+   ],
+   "tags": [
+    "comfort",
+    "savory",
+    "dinner",
+    "light"
+   ],
+   "tip": ""
+  },
+  {
+   "id": "palak_paneer_light",
+   "name": "Palak paneer (light)",
+   "serving": "1 katori + 2 roti",
+   "ingredients": {
+    "spinach": 150,
+    "paneer": 80,
+    "onion": 30,
+    "tomato": 30,
+    "oil": 5,
+    "atta": 60
+   },
+   "extras": [
+    "garlic",
+    "jeera",
+    "garam masala"
+   ],
+   "tags": [
+    "comfort",
+    "creamy",
+    "lunch",
+    "dinner"
+   ],
+   "tip": ""
+  },
+  {
+   "id": "egg_curry_light",
+   "name": "Egg curry (light) with roti",
+   "serving": "1 plate",
+   "ingredients": {
+    "egg_boiled": 100,
+    "tomato": 80,
+    "onion": 50,
+    "oil": 5,
+    "atta": 60
+   },
+   "extras": [
+    "garam masala",
+    "haldi"
+   ],
+   "tags": [
+    "comfort",
+    "spicy",
+    "lunch",
+    "dinner"
+   ],
+   "tip": ""
+  },
+  {
+   "id": "chicken_curry_light",
+   "name": "Home chicken curry (light)",
+   "serving": "1 katori + rice",
+   "ingredients": {
+    "chicken_breast": 150,
+    "onion": 50,
+    "tomato": 60,
+    "curd": 30,
+    "oil": 6,
+    "rice": 50
+   },
+   "extras": [
+    "garam masala",
+    "ginger-garlic"
+   ],
+   "tags": [
+    "comfort",
+    "spicy",
+    "lunch",
+    "dinner"
+   ],
+   "tip": ""
+  },
+  {
+   "id": "rajma_bowl",
+   "name": "Rajma rice bowl",
+   "serving": "1 bowl",
+   "ingredients": {
+    "rajma": 45,
+    "rice": 50,
+    "onion": 30,
+    "tomato": 50,
+    "oil": 5
+   },
+   "extras": [
+    "garam masala",
+    "jeera"
+   ],
+   "tags": [
+    "comfort",
+    "spicy",
+    "lunch"
+   ],
+   "tip": ""
+  },
+  {
+   "id": "chole_roti",
+   "name": "Chole with 2 roti",
+   "serving": "1 plate",
+   "ingredients": {
+    "kabuli_chana": 50,
+    "onion": 40,
+    "tomato": 50,
+    "oil": 6,
+    "atta": 60
+   },
+   "extras": [
+    "chole masala",
+    "amchur"
+   ],
+   "tags": [
+    "comfort",
+    "spicy",
+    "chatpata",
+    "lunch",
+    "dinner"
+   ],
+   "tip": ""
+  },
+  {
+   "id": "soya_pulao",
+   "name": "Soya matar pulao",
+   "serving": "1 plate",
+   "ingredients": {
+    "rice": 60,
+    "soya_chunks": 25,
+    "peas": 40,
+    "onion": 30,
+    "oil": 6
+   },
+   "extras": [
+    "whole garam masala",
+    "salt"
+   ],
+   "tags": [
+    "comfort",
+    "savory",
+    "lunch",
+    "dinner"
+   ],
+   "tip": ""
+  },
+  {
+   "id": "paneer_paratha_curd",
+   "name": "Paneer paratha with dahi",
+   "serving": "1 paratha + dahi",
+   "ingredients": {
+    "atta": 50,
+    "paneer": 50,
+    "oil": 5,
+    "curd": 100
+   },
+   "extras": [
+    "ajwain",
+    "green chilli"
+   ],
+   "tags": [
+    "comfort",
+    "savory",
+    "breakfast"
+   ],
+   "tip": ""
+  },
+  {
+   "id": "veg_dalia_khichdi",
+   "name": "Vegetable dalia khichdi",
+   "serving": "1 bowl",
+   "ingredients": {
+    "dalia": 45,
+    "moong_dal": 20,
+    "carrot": 30,
+    "peas": 30,
+    "ghee": 4
+   },
+   "extras": [
+    "jeera",
+    "haldi"
+   ],
+   "tags": [
+    "comfort",
+    "savory",
+    "dinner",
+    "light"
+   ],
+   "tip": ""
+  },
+  {
+   "id": "mushroom_matar_roti",
+   "name": "Mushroom matar with roti",
+   "serving": "1 plate",
+   "ingredients": {
+    "mushroom": 120,
+    "peas": 50,
+    "onion": 40,
+    "tomato": 50,
+    "oil": 5,
+    "atta": 60
+   },
+   "extras": [
+    "garam masala"
+   ],
+   "tags": [
+    "comfort",
+    "spicy",
+    "dinner"
+   ],
+   "tip": ""
+  },
+  {
+   "id": "paneer_sandwich",
+   "name": "Paneer veggie sandwich",
+   "serving": "1 sandwich",
+   "ingredients": {
+    "bread_white": 50,
+    "paneer": 50,
+    "cucumber": 30,
+    "tomato": 30,
+    "butter": 4
+   },
+   "extras": [
+    "green chutney",
+    "black pepper"
+   ],
+   "tags": [
+    "savory",
+    "quick",
+    "breakfast",
+    "snack"
+   ],
+   "tip": ""
+  },
+  {
+   "id": "egg_paratha",
+   "name": "Egg paratha",
+   "serving": "1 paratha",
+   "ingredients": {
+    "atta": 50,
+    "egg_raw": 50,
+    "onion": 20,
+    "oil": 6
+   },
+   "extras": [
+    "green chilli",
+    "salt"
+   ],
+   "tags": [
+    "savory",
+    "comfort",
+    "breakfast"
+   ],
+   "tip": ""
+  },
+  {
+   "id": "masala_chaas",
+   "name": "Masala chaas",
+   "serving": "1 big glass",
+   "ingredients": {
+    "curd": 120,
+    "mint": 3,
+    "coriander": 3
+   },
+   "extras": [
+    "roasted jeera",
+    "black salt"
+   ],
+   "tags": [
+    "refreshing",
+    "tangy",
+    "drink",
+    "no_cook"
+   ],
+   "tip": ""
+  },
+  {
+   "id": "jaljeera_light",
+   "name": "Nimbu-pudina shikanji",
+   "serving": "1 glass",
+   "ingredients": {
+    "lemon_juice": 20,
+    "jaggery": 8,
+    "mint": 3
+   },
+   "extras": [
+    "black salt",
+    "roasted jeera"
+   ],
+   "tags": [
+    "refreshing",
+    "tangy",
+    "drink",
+    "no_cook"
+   ],
+   "tip": ""
+  },
+  {
+   "id": "kheera_raita_bowl",
+   "name": "Kheera pudina raita",
+   "serving": "1 bowl",
+   "ingredients": {
+    "curd": 150,
+    "cucumber": 80,
+    "mint": 3
+   },
+   "extras": [
+    "roasted jeera",
+    "salt"
+   ],
+   "tags": [
+    "refreshing",
+    "creamy",
+    "no_cook",
+    "snack"
+   ],
+   "tip": ""
+  },
+  {
+   "id": "chicken_salad",
+   "name": "Chicken salad bowl",
+   "serving": "1 bowl",
+   "ingredients": {
+    "chicken_breast": 120,
+    "cucumber": 60,
+    "tomato": 50,
+    "onion": 20,
+    "capsicum": 30,
+    "lemon_juice": 8,
+    "oil": 3
+   },
+   "extras": [
+    "black pepper",
+    "salt"
+   ],
+   "tags": [
+    "refreshing",
+    "tangy",
+    "lunch",
+    "dinner"
+   ],
+   "tip": ""
+  },
+  {
+   "id": "chana_corn_salad",
+   "name": "Chana corn salad",
+   "serving": "1 bowl",
+   "ingredients": {
+    "kabuli_chana": 35,
+    "sweet_corn": 60,
+    "cucumber": 40,
+    "tomato": 40,
+    "onion": 20,
+    "lemon_juice": 8
+   },
+   "extras": [
+    "chaat masala",
+    "salt",
+    "green chilli"
+   ],
+   "tags": [
+    "refreshing",
+    "tangy",
+    "chatpata",
+    "lunch",
+    "no_cook"
+   ],
+   "tip": ""
+  }
+ ]
+}

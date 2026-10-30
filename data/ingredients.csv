@@ -67,6 +67,11 @@ coriander,Dhania (coriander leaves),G009,Coriander leaves,31.1,3.52,1.93,0.7,4.6
 tamarind,Imli (tamarind pulp),E064,"Tamarind, pulp",288.5,2.92,67.35,0.15,5.31,20.83,IFCT 2017 (NIN),
 jaggery,Gud (jaggery),I001,"Jaggery, cane",353.7,1.85,84.87,0.16,0.0,11.2,IFCT 2017 (NIN),
 raw_mango,Raw mango (kairi),D057,"Mango, green, raw",49.0,0.69,10.59,0.08,3.01,85.14,IFCT 2017 (NIN),
+apple,Apple,E001,"Apple, big",62.4,0.29,13.11,0.64,2.59,83.01,IFCT 2017 (NIN),
+pomegranate,Pomegranate (anar),E055,"Pomegranate, maroon seeds",54.7,1.33,11.58,0.15,2.83,83.55,IFCT 2017 (NIN),
+papaya,"Papaya, ripe",E049,"Papaya, ripe",23.9,0.42,4.61,0.16,2.83,91.47,IFCT 2017 (NIN),
+sweet_corn,Sweet corn (bhutta),A008,"Maize, tender, sweet",96.8,4.16,16.42,1.35,3.3,74.4,IFCT 2017 (NIN),
+dates,"Dates (khajoor), dry",E018,"Dates, dry, dark brown",310.9,2.38,72.67,0.35,9.1,13.13,IFCT 2017 (NIN),
 sugar,Sugar (white),19335,"SUGARS,GRANULATED",387.0,0.0,99.98,0.0,0.0,0.02,USDA SR28,
 butter,"Butter, salted",01001,"BUTTER,WITH SALT",717.0,0.85,0.06,81.11,0.0,15.87,USDA SR28,
 cream,Fresh cream,01052,"CREAM,FLUID,LT WHIPPING",292.0,2.17,2.96,30.91,0.0,63.5,USDA SR28,USDA light whipping cream (about 31% fat); Indian fresh cream is often 25%: REVIEW
@@ -82,3 +87,4 @@ milk_toned,"Milk, toned",01077,"MILK,WHL,3.25% MILKFAT,W/ ADDED VITAMIN D",61.0,
 lemon_juice,Nimbu (lemon juice),09152,"LEMON JUICE,RAW",22.0,0.35,6.6,0.24,0.3,92.31,USDA SR28,"IFCT lemon juice lists no carbohydrate, so USDA is used"
 papad,"Papad (urad, dry)",42200,PAPAD,371.0,25.56,41.27,3.25,18.6,3.49,USDA SR28,
 makhana,"Makhana (lotus seeds, dried)",12013,"LOTUS SEEDS,DRIED",332.0,15.41,64.47,1.97,0.0,14.16,USDA SR28,USDA lists no fibre for lotus seeds: REVIEW
+cocoa,"Cocoa powder, unsweetened",19165,"COCOA,DRY PDR,UNSWTND",228.0,19.6,20.9,13.7,37.0,3.0,USDA SR28,

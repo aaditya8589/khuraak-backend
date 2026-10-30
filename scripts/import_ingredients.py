@@ -95,6 +95,12 @@ IFCT: dict[str, tuple[str, str, str]] = {
     "tamarind":        ("E064", "Imli (tamarind pulp)", ""),
     "jaggery":         ("I001", "Gud (jaggery)", ""),
     "raw_mango":       ("D057", "Raw mango (kairi)", ""),
+    # added for the recipe library
+    "apple":           ("E001", "Apple", ""),
+    "pomegranate":     ("E055", "Pomegranate (anar)", ""),
+    "papaya":          ("E049", "Papaya, ripe", ""),
+    "sweet_corn":      ("A008", "Sweet corn (bhutta)", ""),
+    "dates":           ("E018", "Dates (khajoor), dry", ""),
 }
 
 # ingredient_id -> (USDA NDB number, display name, note). Only items IFCT lacks.
@@ -114,7 +120,12 @@ USDA: dict[str, tuple[str, str, str]] = {
     "lemon_juice":  ("09152", "Nimbu (lemon juice)", "IFCT lemon juice lists no carbohydrate, so USDA is used"),
     "papad":        ("42200", "Papad (urad, dry)", ""),
     "makhana":      ("12013", "Makhana (lotus seeds, dried)", "USDA lists no fibre for lotus seeds: REVIEW"),
+    "cocoa":        ("19165", "Cocoa powder, unsweetened", ""),
 }
+
+# Items whose source energy is right even though it doesn't match 4/4/9 macros
+# (cocoa: protein and fat are poorly digested, so USDA uses lower specific factors).
+TRUST_SOURCE_ENERGY = {"cocoa"}
 
 IFCT_FIELDS = {"enerc": "energy_kj", "protcnt": "protein_g", "choavldf": "carbs_g",
                "fatce": "fat_g", "fibtg": "fibre_g", "water": "water_g"}
@@ -181,7 +192,7 @@ def main(ifct_csv: str, sr28_txt: str) -> None:
                 v = table[code]
                 notes = [note] if note else []
                 kcal = v["kcal"]
-                if not consistent(kcal, v):
+                if iid not in TRUST_SOURCE_ENERGY and not consistent(kcal, v):
                     kcal = atwater(v)
                     notes.append("Energy missing or inconsistent in source; computed from macros "
                                  "(Atwater 4/4/9/2): REVIEW")

@@ -1,0 +1,2444 @@
+{
+ "recipes": [
+  {
+   "id": "chickpea_chaat",
+   "name": "Chickpea chaat salad",
+   "serving": "1 bowl",
+   "ingredients": [
+    {
+     "name": "Kabuli chana (dry)",
+     "grams": 50
+    },
+    {
+     "name": "Onion",
+     "grams": 30
+    },
+    {
+     "name": "Tomato, ripe",
+     "grams": 40
+    },
+    {
+     "name": "Cucumber",
+     "grams": 40
+    },
+    {
+     "name": "Nimbu (lemon juice)",
+     "grams": 10
+    },
+    {
+     "name": "Dhania (coriander leaves)",
+     "grams": 5
+    }
+   ],
+   "extras": [
+    "chaat masala",
+    "salt",
+    "green chilli"
+   ],
+   "tags": [
+    "chatpata",
+    "tangy",
+    "spicy",
+    "no_cook",
+    "snack",
+    "lunch",
+    "dinner"
+   ],
+   "tip": "Use boiled chana; toss everything with chaat masala.",
+   "diet": "veg",
+   "jain": false,
+   "nutrition": {
+    "kcal": 222.8,
+    "protein_g": 11.5,
+    "carbs_g": 31.5,
+    "fat_g": 3.4,
+    "fibre_g": 8.7
+   }
+  },
+  {
+   "id": "sprouts_bhel",
+   "name": "Sprouts bhel",
+   "serving": "1 bowl",
+   "ingredients": [
+    {
+     "name": "Moong, whole (green)",
+     "grams": 40
+    },
+    {
+     "name": "Onion",
+     "grams": 25
+    },
+    {
+     "name": "Tomato, ripe",
+     "grams": 30
+    },
+    {
+     "name": "Cucumber",
+     "grams": 30
+    },
+    {
+     "name": "Groundnut (peanuts)",
+     "grams": 10
+    },
+    {
+     "name": "Nimbu (lemon juice)",
+     "grams": 10
+    },
+    {
+     "name": "Dhania (coriander leaves)",
+     "grams": 5
+    }
+   ],
+   "extras": [
+    "chaat masala",
+    "salt",
+    "green chilli"
+   ],
+   "tags": [
+    "chatpata",
+    "tangy",
+    "crunchy",
+    "no_cook",
+    "snack",
+    "breakfast"
+   ],
+   "tip": "",
+   "diet": "veg",
+   "jain": false,
+   "nutrition": {
+    "kcal": 197.0,
+    "protein_g": 12.4,
+    "carbs_g": 25.2,
+    "fat_g": 4.7,
+    "fibre_g": 9.9
+   }
+  },
+  {
+   "id": "soya_chaat",
+   "name": "Soya chunks chaat",
+   "serving": "1 bowl",
+   "ingredients": [
+    {
+     "name": "Soya chunks (dry)",
+     "grams": 35
+    },
+    {
+     "name": "Onion",
+     "grams": 30
+    },
+    {
+     "name": "Tomato, ripe",
+     "grams": 40
+    },
+    {
+     "name": "Cucumber",
+     "grams": 30
+    },
+    {
+     "name": "Curd (dahi), whole milk",
+     "grams": 30
+    },
+    {
+     "name": "Nimbu (lemon juice)",
+     "grams": 10
+    },
+    {
+     "name": "Dhania (coriander leaves)",
+     "grams": 5
+    }
+   ],
+   "extras": [
+    "chaat masala",
+    "salt",
+    "green chilli"
+   ],
+   "tags": [
+    "chatpata",
+    "tangy",
+    "spicy",
+    "snack",
+    "lunch"
+   ],
+   "tip": "Boil and squeeze the soya chunks first.",
+   "diet": "veg",
+   "jain": false,
+   "nutrition": {
+    "kcal": 164.6,
+    "protein_g": 20.3,
+    "carbs_g": 12.9,
+    "fat_g": 1.8,
+    "fibre_g": 8.5
+   }
+  },
+  {
+   "id": "egg_chaat",
+   "name": "Egg chaat",
+   "serving": "1 plate",
+   "ingredients": [
+    {
+     "name": "Egg, whole, boiled",
+     "grams": 100
+    },
+    {
+     "name": "Onion",
+     "grams": 25
+    },
+    {
+     "name": "Tomato, ripe",
+     "grams": 30
+    },
+    {
+     "name": "Nimbu (lemon juice)",
+     "grams": 5
+    },
+    {
+     "name": "Dhania (coriander leaves)",
+     "grams": 5
+    }
+   ],
+   "extras": [
+    "chaat masala",
+    "salt",
+    "green chilli"
+   ],
+   "tags": [
+    "chatpata",
+    "spicy",
+    "no_cook",
+    "snack",
+    "breakfast"
+   ],
+   "tip": "2 boiled eggs, halved.",
+   "diet": "egg",
+   "jain": false,
+   "nutrition": {
+    "kcal": 168.2,
+    "protein_g": 14.3,
+    "carbs_g": 3.6,
+    "fat_g": 10.8,
+    "fibre_g": 1.4
+   }
+  },
+  {
+   "id": "bhuna_chana_chaat",
+   "name": "Bhuna chana chaat",
+   "serving": "1 bowl",
+   "ingredients": [
+    {
+     "name": "Kala chana (whole Bengal gram, dry)",
+     "grams": 40
+    },
+    {
+     "name": "Onion",
+     "grams": 25
+    },
+    {
+     "name": "Tomato, ripe",
+     "grams": 30
+    },
+    {
+     "name": "Nimbu (lemon juice)",
+     "grams": 8
+    },
+    {
+     "name": "Dhania (coriander leaves)",
+     "grams": 5
+    }
+   ],
+   "extras": [
+    "chaat masala",
+    "salt",
+    "green chilli"
+   ],
+   "tags": [
+    "chatpata",
+    "crunchy",
+    "no_cook",
+    "snack"
+   ],
+   "tip": "",
+   "diet": "veg",
+   "jain": false,
+   "nutrition": {
+    "kcal": 136.0,
+    "protein_g": 8.4,
+    "carbs_g": 19.7,
+    "fat_g": 2.3,
+    "fibre_g": 11.5
+   }
+  },
+  {
+   "id": "peanut_chaat",
+   "name": "Peanut chaat",
+   "serving": "1 bowl",
+   "ingredients": [
+    {
+     "name": "Groundnut (peanuts)",
+     "grams": 40
+    },
+    {
+     "name": "Onion",
+     "grams": 25
+    },
+    {
+     "name": "Tomato, ripe",
+     "grams": 30
+    },
+    {
+     "name": "Nimbu (lemon juice)",
+     "grams": 8
+    },
+    {
+     "name": "Dhania (coriander leaves)",
+     "grams": 5
+    }
+   ],
+   "extras": [
+    "chaat masala",
+    "salt",
+    "green chilli"
+   ],
+   "tags": [
+    "chatpata",
+    "crunchy",
+    "no_cook",
+    "snack"
+   ],
+   "tip": "",
+   "diet": "veg",
+   "jain": false,
+   "nutrition": {
+    "kcal": 229.2,
+    "protein_g": 10.3,
+    "carbs_g": 10.7,
+    "fat_g": 16.1,
+    "fibre_g": 5.6
+   }
+  },
+  {
+   "id": "corn_chaat",
+   "name": "Masala corn chaat",
+   "serving": "1 cup",
+   "ingredients": [
+    {
+     "name": "Sweet corn (bhutta)",
+     "grams": 120
+    },
+    {
+     "name": "Butter, salted",
+     "grams": 5
+    },
+    {
+     "name": "Nimbu (lemon juice)",
+     "grams": 5
+    },
+    {
+     "name": "Dhania (coriander leaves)",
+     "grams": 3
+    }
+   ],
+   "extras": [
+    "chaat masala",
+    "red chilli powder",
+    "salt"
+   ],
+   "tags": [
+    "chatpata",
+    "tangy",
+    "snack",
+    "quick"
+   ],
+   "tip": "",
+   "diet": "veg",
+   "jain": true,
+   "nutrition": {
+    "kcal": 154.0,
+    "protein_g": 5.2,
+    "carbs_g": 20.1,
+    "fat_g": 5.7,
+    "fibre_g": 4.1
+   }
+  },
+  {
+   "id": "dahi_chana_chaat",
+   "name": "Dahi chana chaat",
+   "serving": "1 bowl",
+   "ingredients": [
+    {
+     "name": "Curd (dahi), whole milk",
+     "grams": 120
+    },
+    {
+     "name": "Kabuli chana (dry)",
+     "grams": 30
+    },
+    {
+     "name": "Imli (tamarind pulp)",
+     "grams": 5
+    },
+    {
+     "name": "Gud (jaggery)",
+     "grams": 5
+    },
+    {
+     "name": "Pomegranate (anar)",
+     "grams": 20
+    },
+    {
+     "name": "Dhania (coriander leaves)",
+     "grams": 3
+    }
+   ],
+   "extras": [
+    "chaat masala",
+    "roasted jeera",
+    "salt"
+   ],
+   "tags": [
+    "chatpata",
+    "tangy",
+    "sweet",
+    "creamy",
+    "no_cook",
+    "snack"
+   ],
+   "tip": "",
+   "diet": "veg",
+   "jain": true,
+   "nutrition": {
+    "kcal": 230.6,
+    "protein_g": 10.9,
+    "carbs_g": 30.8,
+    "fat_g": 5.8,
+    "fibre_g": 4.6
+   }
+  },
+  {
+   "id": "paneer_tikka",
+   "name": "Paneer tikka salad",
+   "serving": "1 plate",
+   "ingredients": [
+    {
+     "name": "Paneer",
+     "grams": 100
+    },
+    {
+     "name": "Capsicum, green",
+     "grams": 50
+    },
+    {
+     "name": "Onion",
+     "grams": 30
+    },
+    {
+     "name": "Curd (dahi), whole milk",
+     "grams": 30
+    },
+    {
+     "name": "Cooking oil (refined sunflower)",
+     "grams": 3
+    },
+    {
+     "name": "Nimbu (lemon juice)",
+     "grams": 5
+    }
+   ],
+   "extras": [
+    "tikka masala",
+    "salt"
+   ],
+   "tags": [
+    "spicy",
+    "chatpata",
+    "snack",
+    "dinner"
+   ],
+   "tip": "Pan-roast or air-fry; skip the cream.",
+   "diet": "veg",
+   "jain": false,
+   "nutrition": {
+    "kcal": 326.8,
+    "protein_g": 20.9,
+    "carbs_g": 17.9,
+    "fat_g": 19.0,
+    "fibre_g": 1.8
+   }
+  },
+  {
+   "id": "soya_tikka",
+   "name": "Tandoori soya tikka",
+   "serving": "1 plate",
+   "ingredients": [
+    {
+     "name": "Soya chunks (dry)",
+     "grams": 40
+    },
+    {
+     "name": "Curd (dahi), whole milk",
+     "grams": 60
+    },
+    {
+     "name": "Onion",
+     "grams": 30
+    },
+    {
+     "name": "Capsicum, green",
+     "grams": 40
+    },
+    {
+     "name": "Cooking oil (refined sunflower)",
+     "grams": 3
+    }
+   ],
+   "extras": [
+    "tandoori masala",
+    "salt"
+   ],
+   "tags": [
+    "spicy",
+    "chatpata",
+    "snack",
+    "dinner"
+   ],
+   "tip": "",
+   "diet": "veg",
+   "jain": false,
+   "nutrition": {
+    "kcal": 215.3,
+    "protein_g": 23.6,
+    "carbs_g": 13.0,
+    "fat_g": 5.6,
+    "fibre_g": 8.6
+   }
+  },
+  {
+   "id": "chilli_paneer_dry",
+   "name": "Chilli paneer (light)",
+   "serving": "1 plate",
+   "ingredients": [
+    {
+     "name": "Paneer",
+     "grams": 100
+    },
+    {
+     "name": "Capsicum, green",
+     "grams": 60
+    },
+    {
+     "name": "Onion",
+     "grams": 40
+    },
+    {
+     "name": "Cooking oil (refined sunflower)",
+     "grams": 5
+    }
+   ],
+   "extras": [
+    "soy sauce",
+    "green chilli",
+    "garlic",
+    "vinegar"
+   ],
+   "tags": [
+    "spicy",
+    "savory",
+    "dinner",
+    "snack"
+   ],
+   "tip": "Toss, don't deep-fry.",
+   "diet": "veg",
+   "jain": false,
+   "nutrition": {
+    "kcal": 331.9,
+    "protein_g": 20.1,
+    "carbs_g": 17.3,
+    "fat_g": 20.1,
+    "fibre_g": 2.2
+   }
+  },
+  {
+   "id": "chicken_tikka_bites",
+   "name": "Chicken tikka bites",
+   "serving": "1 plate",
+   "ingredients": [
+    {
+     "name": "Chicken breast, skinless",
+     "grams": 150
+    },
+    {
+     "name": "Curd (dahi), whole milk",
+     "grams": 40
+    },
+    {
+     "name": "Onion",
+     "grams": 30
+    },
+    {
+     "name": "Cooking oil (refined sunflower)",
+     "grams": 4
+    },
+    {
+     "name": "Nimbu (lemon juice)",
+     "grams": 5
+    }
+   ],
+   "extras": [
+    "tikka masala",
+    "salt"
+   ],
+   "tags": [
+    "spicy",
+    "chatpata",
+    "snack",
+    "dinner"
+   ],
+   "tip": "",
+   "diet": "nonveg",
+   "jain": false,
+   "nutrition": {
+    "kcal": 328.3,
+    "protein_g": 34.6,
+    "carbs_g": 5.1,
+    "fat_g": 18.9,
+    "fibre_g": 0.8
+   }
+  },
+  {
+   "id": "fish_tikka",
+   "name": "Fish tikka",
+   "serving": "1 plate",
+   "ingredients": [
+    {
+     "name": "Fish, rohu",
+     "grams": 150
+    },
+    {
+     "name": "Curd (dahi), whole milk",
+     "grams": 40
+    },
+    {
+     "name": "Cooking oil (refined sunflower)",
+     "grams": 4
+    },
+    {
+     "name": "Nimbu (lemon juice)",
+     "grams": 5
+    }
+   ],
+   "extras": [
+    "ajwain",
+    "red chilli",
+    "salt"
+   ],
+   "tags": [
+    "spicy",
+    "dinner",
+    "snack"
+   ],
+   "tip": "",
+   "diet": "nonveg",
+   "jain": false,
+   "nutrition": {
+    "kcal": 214.9,
+    "protein_g": 31.0,
+    "carbs_g": 2.2,
+    "fat_g": 8.9,
+    "fibre_g": 0.0
+   }
+  },
+  {
+   "id": "egg_white_bhurji",
+   "name": "Spicy egg white bhurji",
+   "serving": "1 plate",
+   "ingredients": [
+    {
+     "name": "Egg white, raw",
+     "grams": 150
+    },
+    {
+     "name": "Onion",
+     "grams": 30
+    },
+    {
+     "name": "Tomato, ripe",
+     "grams": 40
+    },
+    {
+     "name": "Cooking oil (refined sunflower)",
+     "grams": 3
+    },
+    {
+     "name": "Dhania (coriander leaves)",
+     "grams": 3
+    }
+   ],
+   "extras": [
+    "green chilli",
+    "haldi",
+    "salt"
+   ],
+   "tags": [
+    "spicy",
+    "savory",
+    "breakfast",
+    "quick"
+   ],
+   "tip": "About 5 egg whites.",
+   "diet": "egg",
+   "jain": false,
+   "nutrition": {
+    "kcal": 117.2,
+    "protein_g": 17.2,
+    "carbs_g": 4.0,
+    "fat_g": 3.4,
+    "fibre_g": 1.6
+   }
+  },
+  {
+   "id": "masala_poha_peanut",
+   "name": "Masala poha with peanuts",
+   "serving": "1 plate",
+   "ingredients": [
+    {
+     "name": "Rice flakes (poha)",
+     "grams": 40
+    },
+    {
+     "name": "Onion",
+     "grams": 30
+    },
+    {
+     "name": "Green peas, fresh",
+     "grams": 20
+    },
+    {
+     "name": "Groundnut (peanuts)",
+     "grams": 10
+    },
+    {
+     "name": "Cooking oil (refined sunflower)",
+     "grams": 5
+    },
+    {
+     "name": "Nimbu (lemon juice)",
+     "grams": 5
+    },
+    {
+     "name": "Dhania (coriander leaves)",
+     "grams": 3
+    }
+   ],
+   "extras": [
+    "rai",
+    "curry leaves",
+    "haldi",
+    "salt"
+   ],
+   "tags": [
+    "savory",
+    "tangy",
+    "breakfast",
+    "quick"
+   ],
+   "tip": "",
+   "diet": "veg",
+   "jain": false,
+   "nutrition": {
+    "kcal": 271.2,
+    "protein_g": 7.4,
+    "carbs_g": 38.1,
+    "fat_g": 9.6,
+    "fibre_g": 4.6
+   }
+  },
+  {
+   "id": "moong_chilla",
+   "name": "Moong dal chilla",
+   "serving": "2 chillas",
+   "ingredients": [
+    {
+     "name": "Moong dal (yellow, split)",
+     "grams": 50
+    },
+    {
+     "name": "Onion",
+     "grams": 20
+    },
+    {
+     "name": "Tomato, ripe",
+     "grams": 20
+    },
+    {
+     "name": "Cooking oil (refined sunflower)",
+     "grams": 5
+    },
+    {
+     "name": "Dhania (coriander leaves)",
+     "grams": 3
+    }
+   ],
+   "extras": [
+    "green chilli",
+    "ginger",
+    "salt"
+   ],
+   "tags": [
+    "savory",
+    "spicy",
+    "breakfast",
+    "dinner"
+   ],
+   "tip": "Soak dal 2 hours, grind, cook thin on a tawa.",
+   "diet": "veg",
+   "jain": false,
+   "nutrition": {
+    "kcal": 222.4,
+    "protein_g": 12.5,
+    "carbs_g": 28.8,
+    "fat_g": 5.8,
+    "fibre_g": 5.7
+   }
+  },
+  {
+   "id": "besan_chilla_veg",
+   "name": "Besan veggie chilla",
+   "serving": "2 chillas",
+   "ingredients": [
+    {
+     "name": "Besan (gram flour)",
+     "grams": 45
+    },
+    {
+     "name": "Onion",
+     "grams": 20
+    },
+    {
+     "name": "Tomato, ripe",
+     "grams": 20
+    },
+    {
+     "name": "Capsicum, green",
+     "grams": 20
+    },
+    {
+     "name": "Cooking oil (refined sunflower)",
+     "grams": 5
+    }
+   ],
+   "extras": [
+    "ajwain",
+    "green chilli",
+    "salt"
+   ],
+   "tags": [
+    "savory",
+    "spicy",
+    "breakfast",
+    "quick"
+   ],
+   "tip": "",
+   "diet": "veg",
+   "jain": false,
+   "nutrition": {
+    "kcal": 235.9,
+    "protein_g": 10.8,
+    "carbs_g": 24.0,
+    "fat_g": 8.2,
+    "fibre_g": 6.1
+   }
+  },
+  {
+   "id": "oats_chilla",
+   "name": "Masala oats chilla",
+   "serving": "2 chillas",
+   "ingredients": [
+    {
+     "name": "Oats, rolled",
+     "grams": 40
+    },
+    {
+     "name": "Besan (gram flour)",
+     "grams": 15
+    },
+    {
+     "name": "Onion",
+     "grams": 20
+    },
+    {
+     "name": "Tomato, ripe",
+     "grams": 20
+    },
+    {
+     "name": "Cooking oil (refined sunflower)",
+     "grams": 4
+    }
+   ],
+   "extras": [
+    "green chilli",
+    "salt"
+   ],
+   "tags": [
+    "savory",
+    "spicy",
+    "breakfast",
+    "quick"
+   ],
+   "tip": "",
+   "diet": "veg",
+   "jain": false,
+   "nutrition": {
+    "kcal": 259.2,
+    "protein_g": 9.1,
+    "carbs_g": 32.5,
+    "fat_g": 7.8,
+    "fibre_g": 6.5
+   }
+  },
+  {
+   "id": "paneer_bhurji_roti",
+   "name": "Paneer bhurji with roti",
+   "serving": "1 plate",
+   "ingredients": [
+    {
+     "name": "Paneer",
+     "grams": 80
+    },
+    {
+     "name": "Onion",
+     "grams": 30
+    },
+    {
+     "name": "Tomato, ripe",
+     "grams": 40
+    },
+    {
+     "name": "Cooking oil (refined sunflower)",
+     "grams": 4
+    },
+    {
+     "name": "Wheat flour (atta)",
+     "grams": 60
+    }
+   ],
+   "extras": [
+    "haldi",
+    "green chilli",
+    "salt"
+   ],
+   "tags": [
+    "spicy",
+    "savory",
+    "comfort",
+    "lunch",
+    "dinner"
+   ],
+   "tip": "2 rotis.",
+   "diet": "veg",
+   "jain": false,
+   "nutrition": {
+    "kcal": 456.7,
+    "protein_g": 22.2,
+    "carbs_g": 52.4,
+    "fat_g": 17.0,
+    "fibre_g": 8.3
+   }
+  },
+  {
+   "id": "makhana_masala",
+   "name": "Roasted masala makhana",
+   "serving": "1 bowl",
+   "ingredients": [
+    {
+     "name": "Makhana (lotus seeds, dried)",
+     "grams": 30
+    },
+    {
+     "name": "Ghee",
+     "grams": 3
+    }
+   ],
+   "extras": [
+    "chaat masala",
+    "black pepper",
+    "salt"
+   ],
+   "tags": [
+    "crunchy",
+    "savory",
+    "snack",
+    "quick"
+   ],
+   "tip": "",
+   "diet": "veg",
+   "jain": true,
+   "nutrition": {
+    "kcal": 126.6,
+    "protein_g": 4.6,
+    "carbs_g": 19.3,
+    "fat_g": 3.6,
+    "fibre_g": 0.0
+   }
+  },
+  {
+   "id": "chana_peanut_mix",
+   "name": "Chana-peanut munch mix",
+   "serving": "1 small bowl",
+   "ingredients": [
+    {
+     "name": "Kala chana (whole Bengal gram, dry)",
+     "grams": 25
+    },
+    {
+     "name": "Groundnut (peanuts)",
+     "grams": 15
+    },
+    {
+     "name": "Makhana (lotus seeds, dried)",
+     "grams": 10
+    }
+   ],
+   "extras": [
+    "chaat masala"
+   ],
+   "tags": [
+    "crunchy",
+    "savory",
+    "snack",
+    "no_cook"
+   ],
+   "tip": "Use roasted chana and peanuts.",
+   "diet": "veg",
+   "jain": true,
+   "nutrition": {
+    "kcal": 183.0,
+    "protein_g": 9.8,
+    "carbs_g": 18.9,
+    "fat_g": 7.4,
+    "fibre_g": 7.9
+   }
+  },
+  {
+   "id": "masala_papad",
+   "name": "Masala papad (roasted)",
+   "serving": "2 papads",
+   "ingredients": [
+    {
+     "name": "Papad (urad, dry)",
+     "grams": 24
+    },
+    {
+     "name": "Onion",
+     "grams": 20
+    },
+    {
+     "name": "Tomato, ripe",
+     "grams": 20
+    },
+    {
+     "name": "Dhania (coriander leaves)",
+     "grams": 3
+    }
+   ],
+   "extras": [
+    "chaat masala",
+    "red chilli"
+   ],
+   "tags": [
+    "crunchy",
+    "chatpata",
+    "snack",
+    "quick"
+   ],
+   "tip": "",
+   "diet": "veg",
+   "jain": false,
+   "nutrition": {
+    "kcal": 103.5,
+    "protein_g": 6.7,
+    "carbs_g": 12.4,
+    "fat_g": 0.9,
+    "fibre_g": 5.4
+   }
+  },
+  {
+   "id": "corn_bhel",
+   "name": "Corn and puffed-poha bhel",
+   "serving": "1 bowl",
+   "ingredients": [
+    {
+     "name": "Sweet corn (bhutta)",
+     "grams": 60
+    },
+    {
+     "name": "Rice flakes (poha)",
+     "grams": 20
+    },
+    {
+     "name": "Onion",
+     "grams": 20
+    },
+    {
+     "name": "Tomato, ripe",
+     "grams": 20
+    },
+    {
+     "name": "Groundnut (peanuts)",
+     "grams": 10
+    },
+    {
+     "name": "Nimbu (lemon juice)",
+     "grams": 5
+    }
+   ],
+   "extras": [
+    "chaat masala",
+    "salt",
+    "green chilli"
+   ],
+   "tags": [
+    "crunchy",
+    "chatpata",
+    "snack"
+   ],
+   "tip": "",
+   "diet": "veg",
+   "jain": false,
+   "nutrition": {
+    "kcal": 195.4,
+    "protein_g": 6.8,
+    "carbs_g": 29.7,
+    "fat_g": 5.2,
+    "fibre_g": 4.6
+   }
+  },
+  {
+   "id": "banana_oats_shake",
+   "name": "Banana oats shake",
+   "serving": "1 glass",
+   "ingredients": [
+    {
+     "name": "Milk, toned",
+     "grams": 250
+    },
+    {
+     "name": "Banana, ripe",
+     "grams": 100
+    },
+    {
+     "name": "Oats, rolled",
+     "grams": 20
+    }
+   ],
+   "extras": [
+    "elaichi"
+   ],
+   "tags": [
+    "sweet",
+    "creamy",
+    "drink",
+    "breakfast",
+    "no_cook"
+   ],
+   "tip": "No sugar needed.",
+   "diet": "veg",
+   "jain": true,
+   "nutrition": {
+    "kcal": 333.5,
+    "protein_g": 11.7,
+    "carbs_g": 47.1,
+    "fat_g": 9.8,
+    "fibre_g": 4.0
+   }
+  },
+  {
+   "id": "cocoa_banana_shake",
+   "name": "Chocolate banana protein shake",
+   "serving": "1 glass",
+   "ingredients": [
+    {
+     "name": "Milk, toned",
+     "grams": 250
+    },
+    {
+     "name": "Banana, ripe",
+     "grams": 80
+    },
+    {
+     "name": "Cocoa powder, unsweetened",
+     "grams": 8
+    },
+    {
+     "name": "Groundnut (peanuts)",
+     "grams": 10
+    }
+   ],
+   "extras": [],
+   "tags": [
+    "sweet",
+    "chocolate",
+    "creamy",
+    "drink",
+    "snack",
+    "no_cook"
+   ],
+   "tip": "Blend with ice.",
+   "diet": "veg",
+   "jain": true,
+   "nutrition": {
+    "kcal": 306.9,
+    "protein_g": 12.8,
+    "carbs_g": 34.3,
+    "fat_g": 13.4,
+    "fibre_g": 5.5
+   }
+  },
+  {
+   "id": "dates_shake",
+   "name": "Khajoor milkshake",
+   "serving": "1 glass",
+   "ingredients": [
+    {
+     "name": "Milk, toned",
+     "grams": 250
+    },
+    {
+     "name": "Dates (khajoor), dry",
+     "grams": 25
+    },
+    {
+     "name": "Almonds",
+     "grams": 8
+    }
+   ],
+   "extras": [
+    "elaichi"
+   ],
+   "tags": [
+    "sweet",
+    "creamy",
+    "drink",
+    "no_cook"
+   ],
+   "tip": "",
+   "diet": "veg",
+   "jain": true,
+   "nutrition": {
+    "kcal": 279.0,
+    "protein_g": 9.9,
+    "carbs_g": 30.4,
+    "fat_g": 12.9,
+    "fibre_g": 3.3
+   }
+  },
+  {
+   "id": "fruit_curd_bowl",
+   "name": "Fruit dahi bowl",
+   "serving": "1 bowl",
+   "ingredients": [
+    {
+     "name": "Curd (dahi), whole milk",
+     "grams": 150
+    },
+    {
+     "name": "Banana, ripe",
+     "grams": 50
+    },
+    {
+     "name": "Apple",
+     "grams": 50
+    },
+    {
+     "name": "Pomegranate (anar)",
+     "grams": 30
+    },
+    {
+     "name": "Almonds",
+     "grams": 5
+    }
+   ],
+   "extras": [
+    "cinnamon"
+   ],
+   "tags": [
+    "sweet",
+    "creamy",
+    "refreshing",
+    "breakfast",
+    "dessert",
+    "no_cook"
+   ],
+   "tip": "Use thick hung curd if you have it.",
+   "diet": "veg",
+   "jain": true,
+   "nutrition": {
+    "kcal": 222.2,
+    "protein_g": 7.3,
+    "carbs_g": 29.0,
+    "fat_g": 8.3,
+    "fibre_g": 3.8
+   }
+  },
+  {
+   "id": "apple_cinnamon_oats",
+   "name": "Apple cinnamon oats",
+   "serving": "1 bowl",
+   "ingredients": [
+    {
+     "name": "Oats, rolled",
+     "grams": 40
+    },
+    {
+     "name": "Milk, toned",
+     "grams": 200
+    },
+    {
+     "name": "Apple",
+     "grams": 80
+    },
+    {
+     "name": "Raisins (kishmish)",
+     "grams": 8
+    }
+   ],
+   "extras": [
+    "cinnamon"
+   ],
+   "tags": [
+    "sweet",
+    "comfort",
+    "breakfast",
+    "quick"
+   ],
+   "tip": "",
+   "diet": "veg",
+   "jain": true,
+   "nutrition": {
+    "kcal": 347.4,
+    "protein_g": 12.0,
+    "carbs_g": 49.2,
+    "fat_g": 9.7,
+    "fibre_g": 6.4
+   }
+  },
+  {
+   "id": "light_kheer",
+   "name": "Light rice kheer",
+   "serving": "1 katori",
+   "ingredients": [
+    {
+     "name": "Milk, toned",
+     "grams": 200
+    },
+    {
+     "name": "Rice, raw, milled",
+     "grams": 15
+    },
+    {
+     "name": "Gud (jaggery)",
+     "grams": 10
+    },
+    {
+     "name": "Almonds",
+     "grams": 5
+    }
+   ],
+   "extras": [
+    "elaichi",
+    "saffron"
+   ],
+   "tags": [
+    "sweet",
+    "creamy",
+    "comfort",
+    "dessert"
+   ],
+   "tip": "",
+   "diet": "veg",
+   "jain": true,
+   "nutrition": {
+    "kcal": 241.3,
+    "protein_g": 8.6,
+    "carbs_g": 30.0,
+    "fat_g": 9.5,
+    "fibre_g": 1.1
+   }
+  },
+  {
+   "id": "meetha_dalia_protein",
+   "name": "Meetha dalia with nuts",
+   "serving": "1 bowl",
+   "ingredients": [
+    {
+     "name": "Dalia (broken wheat)",
+     "grams": 40
+    },
+    {
+     "name": "Milk, toned",
+     "grams": 200
+    },
+    {
+     "name": "Gud (jaggery)",
+     "grams": 10
+    },
+    {
+     "name": "Almonds",
+     "grams": 6
+    }
+   ],
+   "extras": [
+    "elaichi"
+   ],
+   "tags": [
+    "sweet",
+    "comfort",
+    "breakfast"
+   ],
+   "tip": "",
+   "diet": "veg",
+   "jain": true,
+   "nutrition": {
+    "kcal": 330.6,
+    "protein_g": 11.9,
+    "carbs_g": 45.9,
+    "fat_g": 10.6,
+    "fibre_g": 4.3
+   }
+  },
+  {
+   "id": "light_suji_halwa",
+   "name": "Light suji halwa",
+   "serving": "1 small katori",
+   "ingredients": [
+    {
+     "name": "Semolina (suji/rava)",
+     "grams": 25
+    },
+    {
+     "name": "Ghee",
+     "grams": 5
+    },
+    {
+     "name": "Gud (jaggery)",
+     "grams": 15
+    },
+    {
+     "name": "Milk, toned",
+     "grams": 100
+    },
+    {
+     "name": "Almonds",
+     "grams": 4
+    }
+   ],
+   "extras": [
+    "elaichi"
+   ],
+   "tags": [
+    "sweet",
+    "comfort",
+    "dessert"
+   ],
+   "tip": "",
+   "diet": "veg",
+   "jain": true,
+   "nutrition": {
+    "kcal": 266.8,
+    "protein_g": 7.0,
+    "carbs_g": 34.8,
+    "fat_g": 10.8,
+    "fibre_g": 3.0
+   }
+  },
+  {
+   "id": "peanut_chikki_bites",
+   "name": "Peanut gud bites",
+   "serving": "2 pieces",
+   "ingredients": [
+    {
+     "name": "Groundnut (peanuts)",
+     "grams": 20
+    },
+    {
+     "name": "Gud (jaggery)",
+     "grams": 15
+    }
+   ],
+   "extras": [],
+   "tags": [
+    "sweet",
+    "crunchy",
+    "dessert",
+    "snack"
+   ],
+   "tip": "A small treat that still gives protein.",
+   "diet": "veg",
+   "jain": true,
+   "nutrition": {
+    "kcal": 157.1,
+    "protein_g": 5.0,
+    "carbs_g": 16.2,
+    "fat_g": 8.0,
+    "fibre_g": 2.1
+   }
+  },
+  {
+   "id": "dates_almond_balls",
+   "name": "Date and almond laddoo",
+   "serving": "2 laddoos",
+   "ingredients": [
+    {
+     "name": "Dates (khajoor), dry",
+     "grams": 30
+    },
+    {
+     "name": "Almonds",
+     "grams": 10
+    },
+    {
+     "name": "Oats, rolled",
+     "grams": 10
+    }
+   ],
+   "extras": [
+    "cocoa (optional)"
+   ],
+   "tags": [
+    "sweet",
+    "chocolate",
+    "dessert",
+    "snack",
+    "no_cook"
+   ],
+   "tip": "",
+   "diet": "veg",
+   "jain": true,
+   "nutrition": {
+    "kcal": 192.1,
+    "protein_g": 3.9,
+    "carbs_g": 27.9,
+    "fat_g": 6.6,
+    "fibre_g": 5.0
+   }
+  },
+  {
+   "id": "cocoa_curd_mousse",
+   "name": "Chocolate dahi mousse",
+   "serving": "1 bowl",
+   "ingredients": [
+    {
+     "name": "Curd (dahi), whole milk",
+     "grams": 150
+    },
+    {
+     "name": "Cocoa powder, unsweetened",
+     "grams": 6
+    },
+    {
+     "name": "Gud (jaggery)",
+     "grams": 10
+    },
+    {
+     "name": "Banana, ripe",
+     "grams": 40
+    }
+   ],
+   "extras": [],
+   "tags": [
+    "sweet",
+    "chocolate",
+    "creamy",
+    "dessert",
+    "no_cook"
+   ],
+   "tip": "Whisk thick curd with cocoa and mashed banana.",
+   "diet": "veg",
+   "jain": true,
+   "nutrition": {
+    "kcal": 182.6,
+    "protein_g": 7.1,
+    "carbs_g": 26.2,
+    "fat_g": 5.8,
+    "fibre_g": 3.0
+   }
+  },
+  {
+   "id": "papaya_pom_chaat",
+   "name": "Papaya anar fruit chaat",
+   "serving": "1 bowl",
+   "ingredients": [
+    {
+     "name": "Papaya, ripe",
+     "grams": 150
+    },
+    {
+     "name": "Pomegranate (anar)",
+     "grams": 40
+    },
+    {
+     "name": "Apple",
+     "grams": 60
+    },
+    {
+     "name": "Nimbu (lemon juice)",
+     "grams": 5
+    }
+   ],
+   "extras": [
+    "chaat masala",
+    "black salt"
+   ],
+   "tags": [
+    "sweet",
+    "tangy",
+    "refreshing",
+    "snack",
+    "no_cook"
+   ],
+   "tip": "",
+   "diet": "veg",
+   "jain": true,
+   "nutrition": {
+    "kcal": 96.3,
+    "protein_g": 1.4,
+    "carbs_g": 19.7,
+    "fat_g": 0.7,
+    "fibre_g": 6.9
+   }
+  },
+  {
+   "id": "light_khichdi",
+   "name": "Moong dal khichdi (light)",
+   "serving": "1 bowl",
+   "ingredients": [
+    {
+     "name": "Rice, raw, milled",
+     "grams": 40
+    },
+    {
+     "name": "Moong dal (yellow, split)",
+     "grams": 35
+    },
+    {
+     "name": "Ghee",
+     "grams": 4
+    },
+    {
+     "name": "Carrot",
+     "grams": 30
+    },
+    {
+     "name": "Green peas, fresh",
+     "grams": 20
+    }
+   ],
+   "extras": [
+    "jeera",
+    "haldi",
+    "salt"
+   ],
+   "tags": [
+    "comfort",
+    "savory",
+    "dinner",
+    "lunch"
+   ],
+   "tip": "",
+   "diet": "veg",
+   "jain": false,
+   "nutrition": {
+    "kcal": 318.8,
+    "protein_g": 13.3,
+    "carbs_g": 53.7,
+    "fat_g": 4.8,
+    "fibre_g": 6.9
+   }
+  },
+  {
+   "id": "masoor_soup",
+   "name": "Masoor dal soup",
+   "serving": "1 big bowl",
+   "ingredients": [
+    {
+     "name": "Masoor dal",
+     "grams": 40
+    },
+    {
+     "name": "Tomato, ripe",
+     "grams": 60
+    },
+    {
+     "name": "Onion",
+     "grams": 30
+    },
+    {
+     "name": "Ghee",
+     "grams": 3
+    }
+   ],
+   "extras": [
+    "jeera",
+    "black pepper",
+    "lemon"
+   ],
+   "tags": [
+    "comfort",
+    "savory",
+    "dinner",
+    "light"
+   ],
+   "tip": "",
+   "diet": "veg",
+   "jain": false,
+   "nutrition": {
+    "kcal": 182.1,
+    "protein_g": 10.7,
+    "carbs_g": 25.5,
+    "fat_g": 3.7,
+    "fibre_g": 6.0
+   }
+  },
+  {
+   "id": "palak_paneer_light",
+   "name": "Palak paneer (light)",
+   "serving": "1 katori + 2 roti",
+   "ingredients": [
+    {
+     "name": "Spinach (palak)",
+     "grams": 150
+    },
+    {
+     "name": "Paneer",
+     "grams": 80
+    },
+    {
+     "name": "Onion",
+     "grams": 30
+    },
+    {
+     "name": "Tomato, ripe",
+     "grams": 30
+    },
+    {
+     "name": "Cooking oil (refined sunflower)",
+     "grams": 5
+    },
+    {
+     "name": "Wheat flour (atta)",
+     "grams": 60
+    }
+   ],
+   "extras": [
+    "garlic",
+    "jeera",
+    "garam masala"
+   ],
+   "tags": [
+    "comfort",
+    "creamy",
+    "lunch",
+    "dinner"
+   ],
+   "tip": "",
+   "diet": "veg",
+   "jain": false,
+   "nutrition": {
+    "kcal": 500.4,
+    "protein_g": 25.4,
+    "carbs_g": 55.2,
+    "fat_g": 18.9,
+    "fibre_g": 11.7
+   }
+  },
+  {
+   "id": "egg_curry_light",
+   "name": "Egg curry (light) with roti",
+   "serving": "1 plate",
+   "ingredients": [
+    {
+     "name": "Egg, whole, boiled",
+     "grams": 100
+    },
+    {
+     "name": "Tomato, ripe",
+     "grams": 80
+    },
+    {
+     "name": "Onion",
+     "grams": 50
+    },
+    {
+     "name": "Cooking oil (refined sunflower)",
+     "grams": 5
+    },
+    {
+     "name": "Wheat flour (atta)",
+     "grams": 60
+    }
+   ],
+   "extras": [
+    "garam masala",
+    "haldi"
+   ],
+   "tags": [
+    "comfort",
+    "spicy",
+    "lunch",
+    "dinner"
+   ],
+   "tip": "",
+   "diet": "egg",
+   "jain": false,
+   "nutrition": {
+    "kcal": 424.6,
+    "protein_g": 21.2,
+    "carbs_g": 45.5,
+    "fat_g": 17.0,
+    "fibre_g": 9.5
+   }
+  },
+  {
+   "id": "chicken_curry_light",
+   "name": "Home chicken curry (light)",
+   "serving": "1 katori + rice",
+   "ingredients": [
+    {
+     "name": "Chicken breast, skinless",
+     "grams": 150
+    },
+    {
+     "name": "Onion",
+     "grams": 50
+    },
+    {
+     "name": "Tomato, ripe",
+     "grams": 60
+    },
+    {
+     "name": "Curd (dahi), whole milk",
+     "grams": 30
+    },
+    {
+     "name": "Cooking oil (refined sunflower)",
+     "grams": 6
+    },
+    {
+     "name": "Rice, raw, milled",
+     "grams": 50
+    }
+   ],
+   "extras": [
+    "garam masala",
+    "ginger-garlic"
+   ],
+   "tags": [
+    "comfort",
+    "spicy",
+    "lunch",
+    "dinner"
+   ],
+   "tip": "",
+   "diet": "nonveg",
+   "jain": false,
+   "nutrition": {
+    "kcal": 538.7,
+    "protein_g": 39.0,
+    "carbs_g": 46.9,
+    "fat_g": 21.1,
+    "fibre_g": 3.7
+   }
+  },
+  {
+   "id": "rajma_bowl",
+   "name": "Rajma rice bowl",
+   "serving": "1 bowl",
+   "ingredients": [
+    {
+     "name": "Rajma, red (dry)",
+     "grams": 45
+    },
+    {
+     "name": "Rice, raw, milled",
+     "grams": 50
+    },
+    {
+     "name": "Onion",
+     "grams": 30
+    },
+    {
+     "name": "Tomato, ripe",
+     "grams": 50
+    },
+    {
+     "name": "Cooking oil (refined sunflower)",
+     "grams": 5
+    }
+   ],
+   "extras": [
+    "garam masala",
+    "jeera"
+   ],
+   "tags": [
+    "comfort",
+    "spicy",
+    "lunch"
+   ],
+   "tip": "",
+   "diet": "veg",
+   "jain": false,
+   "nutrition": {
+    "kcal": 382.0,
+    "protein_g": 13.8,
+    "carbs_g": 65.2,
+    "fat_g": 6.4,
+    "fibre_g": 10.5
+   }
+  },
+  {
+   "id": "chole_roti",
+   "name": "Chole with 2 roti",
+   "serving": "1 plate",
+   "ingredients": [
+    {
+     "name": "Kabuli chana (dry)",
+     "grams": 50
+    },
+    {
+     "name": "Onion",
+     "grams": 40
+    },
+    {
+     "name": "Tomato, ripe",
+     "grams": 50
+    },
+    {
+     "name": "Cooking oil (refined sunflower)",
+     "grams": 6
+    },
+    {
+     "name": "Wheat flour (atta)",
+     "grams": 60
+    }
+   ],
+   "extras": [
+    "chole masala",
+    "amchur"
+   ],
+   "tags": [
+    "comfort",
+    "spicy",
+    "chatpata",
+    "lunch",
+    "dinner"
+   ],
+   "tip": "",
+   "diet": "veg",
+   "jain": false,
+   "nutrition": {
+    "kcal": 464.2,
+    "protein_g": 17.6,
+    "carbs_g": 69.1,
+    "fat_g": 10.3,
+    "fibre_g": 14.8
+   }
+  },
+  {
+   "id": "soya_pulao",
+   "name": "Soya matar pulao",
+   "serving": "1 plate",
+   "ingredients": [
+    {
+     "name": "Rice, raw, milled",
+     "grams": 60
+    },
+    {
+     "name": "Soya chunks (dry)",
+     "grams": 25
+    },
+    {
+     "name": "Green peas, fresh",
+     "grams": 40
+    },
+    {
+     "name": "Onion",
+     "grams": 30
+    },
+    {
+     "name": "Cooking oil (refined sunflower)",
+     "grams": 6
+    }
+   ],
+   "extras": [
+    "whole garam masala",
+    "salt"
+   ],
+   "tags": [
+    "comfort",
+    "savory",
+    "lunch",
+    "dinner"
+   ],
+   "tip": "",
+   "diet": "veg",
+   "jain": false,
+   "nutrition": {
+    "kcal": 396.5,
+    "protein_g": 21.0,
+    "carbs_g": 58.7,
+    "fat_g": 6.7,
+    "fibre_g": 9.3
+   }
+  },
+  {
+   "id": "paneer_paratha_curd",
+   "name": "Paneer paratha with dahi",
+   "serving": "1 paratha + dahi",
+   "ingredients": [
+    {
+     "name": "Wheat flour (atta)",
+     "grams": 50
+    },
+    {
+     "name": "Paneer",
+     "grams": 50
+    },
+    {
+     "name": "Cooking oil (refined sunflower)",
+     "grams": 5
+    },
+    {
+     "name": "Curd (dahi), whole milk",
+     "grams": 100
+    }
+   ],
+   "extras": [
+    "ajwain",
+    "green chilli"
+   ],
+   "tags": [
+    "comfort",
+    "savory",
+    "breakfast"
+   ],
+   "tip": "",
+   "diet": "veg",
+   "jain": true,
+   "nutrition": {
+    "kcal": 395.1,
+    "protein_g": 18.2,
+    "carbs_g": 43.0,
+    "fat_g": 16.4,
+    "fibre_g": 5.7
+   }
+  },
+  {
+   "id": "veg_dalia_khichdi",
+   "name": "Vegetable dalia khichdi",
+   "serving": "1 bowl",
+   "ingredients": [
+    {
+     "name": "Dalia (broken wheat)",
+     "grams": 45
+    },
+    {
+     "name": "Moong dal (yellow, split)",
+     "grams": 20
+    },
+    {
+     "name": "Carrot",
+     "grams": 30
+    },
+    {
+     "name": "Green peas, fresh",
+     "grams": 30
+    },
+    {
+     "name": "Ghee",
+     "grams": 4
+    }
+   ],
+   "extras": [
+    "jeera",
+    "haldi"
+   ],
+   "tags": [
+    "comfort",
+    "savory",
+    "dinner",
+    "light"
+   ],
+   "tip": "",
+   "diet": "veg",
+   "jain": false,
+   "nutrition": {
+    "kcal": 289.3,
+    "protein_g": 12.1,
+    "carbs_g": 46.8,
+    "fat_g": 5.1,
+    "fibre_g": 9.0
+   }
+  },
+  {
+   "id": "mushroom_matar_roti",
+   "name": "Mushroom matar with roti",
+   "serving": "1 plate",
+   "ingredients": [
+    {
+     "name": "Button mushroom",
+     "grams": 120
+    },
+    {
+     "name": "Green peas, fresh",
+     "grams": 50
+    },
+    {
+     "name": "Onion",
+     "grams": 40
+    },
+    {
+     "name": "Tomato, ripe",
+     "grams": 50
+    },
+    {
+     "name": "Cooking oil (refined sunflower)",
+     "grams": 5
+    },
+    {
+     "name": "Wheat flour (atta)",
+     "grams": 60
+    }
+   ],
+   "extras": [
+    "garam masala"
+   ],
+   "tags": [
+    "comfort",
+    "spicy",
+    "dinner"
+   ],
+   "tip": "",
+   "diet": "veg",
+   "jain": false,
+   "nutrition": {
+    "kcal": 339.8,
+    "protein_g": 15.4,
+    "carbs_g": 52.0,
+    "fat_g": 6.8,
+    "fibre_g": 15.6
+   }
+  },
+  {
+   "id": "paneer_sandwich",
+   "name": "Paneer veggie sandwich",
+   "serving": "1 sandwich",
+   "ingredients": [
+    {
+     "name": "White bread",
+     "grams": 50
+    },
+    {
+     "name": "Paneer",
+     "grams": 50
+    },
+    {
+     "name": "Cucumber",
+     "grams": 30
+    },
+    {
+     "name": "Tomato, ripe",
+     "grams": 30
+    },
+    {
+     "name": "Butter, salted",
+     "grams": 4
+    }
+   ],
+   "extras": [
+    "green chutney",
+    "black pepper"
+   ],
+   "tags": [
+    "savory",
+    "quick",
+    "breakfast",
+    "snack"
+   ],
+   "tip": "",
+   "diet": "veg",
+   "jain": true,
+   "nutrition": {
+    "kcal": 302.4,
+    "protein_g": 14.4,
+    "carbs_g": 31.4,
+    "fat_g": 12.5,
+    "fibre_g": 2.5
+   }
+  },
+  {
+   "id": "egg_paratha",
+   "name": "Egg paratha",
+   "serving": "1 paratha",
+   "ingredients": [
+    {
+     "name": "Wheat flour (atta)",
+     "grams": 50
+    },
+    {
+     "name": "Egg, whole, raw",
+     "grams": 50
+    },
+    {
+     "name": "Onion",
+     "grams": 20
+    },
+    {
+     "name": "Cooking oil (refined sunflower)",
+     "grams": 6
+    }
+   ],
+   "extras": [
+    "green chilli",
+    "salt"
+   ],
+   "tags": [
+    "savory",
+    "comfort",
+    "breakfast"
+   ],
+   "tip": "",
+   "diet": "egg",
+   "jain": false,
+   "nutrition": {
+    "kcal": 291.1,
+    "protein_g": 12.2,
+    "carbs_g": 34.0,
+    "fat_g": 11.4,
+    "fibre_g": 6.2
+   }
+  },
+  {
+   "id": "masala_chaas",
+   "name": "Masala chaas",
+   "serving": "1 big glass",
+   "ingredients": [
+    {
+     "name": "Curd (dahi), whole milk",
+     "grams": 120
+    },
+    {
+     "name": "Pudina (mint leaves)",
+     "grams": 3
+    },
+    {
+     "name": "Dhania (coriander leaves)",
+     "grams": 3
+    }
+   ],
+   "extras": [
+    "roasted jeera",
+    "black salt"
+   ],
+   "tags": [
+    "refreshing",
+    "tangy",
+    "drink",
+    "no_cook"
+   ],
+   "tip": "",
+   "diet": "veg",
+   "jain": true,
+   "nutrition": {
+    "kcal": 75.2,
+    "protein_g": 4.4,
+    "carbs_g": 5.7,
+    "fat_g": 3.9,
+    "fibre_g": 0.3
+   }
+  },
+  {
+   "id": "jaljeera_light",
+   "name": "Nimbu-pudina shikanji",
+   "serving": "1 glass",
+   "ingredients": [
+    {
+     "name": "Nimbu (lemon juice)",
+     "grams": 20
+    },
+    {
+     "name": "Gud (jaggery)",
+     "grams": 8
+    },
+    {
+     "name": "Pudina (mint leaves)",
+     "grams": 3
+    }
+   ],
+   "extras": [
+    "black salt",
+    "roasted jeera"
+   ],
+   "tags": [
+    "refreshing",
+    "tangy",
+    "drink",
+    "no_cook"
+   ],
+   "tip": "",
+   "diet": "veg",
+   "jain": true,
+   "nutrition": {
+    "kcal": 33.8,
+    "protein_g": 0.4,
+    "carbs_g": 8.2,
+    "fat_g": 0.1,
+    "fibre_g": 0.2
+   }
+  },
+  {
+   "id": "kheera_raita_bowl",
+   "name": "Kheera pudina raita",
+   "serving": "1 bowl",
+   "ingredients": [
+    {
+     "name": "Curd (dahi), whole milk",
+     "grams": 150
+    },
+    {
+     "name": "Cucumber",
+     "grams": 80
+    },
+    {
+     "name": "Pudina (mint leaves)",
+     "grams": 3
+    }
+   ],
+   "extras": [
+    "roasted jeera",
+    "salt"
+   ],
+   "tags": [
+    "refreshing",
+    "creamy",
+    "no_cook",
+    "snack"
+   ],
+   "tip": "",
+   "diet": "veg",
+   "jain": true,
+   "nutrition": {
+    "kcal": 108.3,
+    "protein_g": 5.9,
+    "carbs_g": 9.8,
+    "fat_g": 5.0,
+    "fibre_g": 1.9
+   }
+  },
+  {
+   "id": "chicken_salad",
+   "name": "Chicken salad bowl",
+   "serving": "1 bowl",
+   "ingredients": [
+    {
+     "name": "Chicken breast, skinless",
+     "grams": 120
+    },
+    {
+     "name": "Cucumber",
+     "grams": 60
+    },
+    {
+     "name": "Tomato, ripe",
+     "grams": 50
+    },
+    {
+     "name": "Onion",
+     "grams": 20
+    },
+    {
+     "name": "Capsicum, green",
+     "grams": 30
+    },
+    {
+     "name": "Nimbu (lemon juice)",
+     "grams": 8
+    },
+    {
+     "name": "Cooking oil (refined sunflower)",
+     "grams": 3
+    }
+   ],
+   "extras": [
+    "black pepper",
+    "salt"
+   ],
+   "tags": [
+    "refreshing",
+    "tangy",
+    "lunch",
+    "dinner"
+   ],
+   "tip": "",
+   "diet": "nonveg",
+   "jain": false,
+   "nutrition": {
+    "kcal": 266.8,
+    "protein_g": 27.7,
+    "carbs_g": 6.4,
+    "fat_g": 14.3,
+    "fibre_g": 3.3
+   }
+  },
+  {
+   "id": "chana_corn_salad",
+   "name": "Chana corn salad",
+   "serving": "1 bowl",
+   "ingredients": [
+    {
+     "name": "Kabuli chana (dry)",
+     "grams": 35
+    },
+    {
+     "name": "Sweet corn (bhutta)",
+     "grams": 60
+    },
+    {
+     "name": "Cucumber",
+     "grams": 40
+    },
+    {
+     "name": "Tomato, ripe",
+     "grams": 40
+    },
+    {
+     "name": "Onion",
+     "grams": 20
+    },
+    {
+     "name": "Nimbu (lemon juice)",
+     "grams": 8
+    }
+   ],
+   "extras": [
+    "chaat masala",
+    "salt",
+    "green chilli"
+   ],
+   "tags": [
+    "refreshing",
+    "tangy",
+    "chatpata",
+    "lunch",
+    "no_cook"
+   ],
+   "tip": "",
+   "diet": "veg",
+   "jain": false,
+   "nutrition": {
+    "kcal": 217.4,
+    "protein_g": 10.6,
+    "carbs_g": 32.5,
+    "fat_g": 3.2,
+    "fibre_g": 8.3
+   }
+  }
+ ]
+}

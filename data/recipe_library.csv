@@ -1,0 +1,54 @@
+id,name,serving,diet,kcal,protein_g,carbs_g,fat_g,fibre_g,tags
+chickpea_chaat,Chickpea chaat salad,1 bowl,veg,222.8,11.5,31.5,3.4,8.7,chatpata|tangy|spicy|no_cook|snack|lunch|dinner
+sprouts_bhel,Sprouts bhel,1 bowl,veg,197.0,12.4,25.2,4.7,9.9,chatpata|tangy|crunchy|no_cook|snack|breakfast
+soya_chaat,Soya chunks chaat,1 bowl,veg,164.6,20.3,12.9,1.8,8.5,chatpata|tangy|spicy|snack|lunch
+egg_chaat,Egg chaat,1 plate,egg,168.2,14.3,3.6,10.8,1.4,chatpata|spicy|no_cook|snack|breakfast
+bhuna_chana_chaat,Bhuna chana chaat,1 bowl,veg,136.0,8.4,19.7,2.3,11.5,chatpata|crunchy|no_cook|snack
+peanut_chaat,Peanut chaat,1 bowl,veg,229.2,10.3,10.7,16.1,5.6,chatpata|crunchy|no_cook|snack
+corn_chaat,Masala corn chaat,1 cup,veg,154.0,5.2,20.1,5.7,4.1,chatpata|tangy|snack|quick
+dahi_chana_chaat,Dahi chana chaat,1 bowl,veg,230.6,10.9,30.8,5.8,4.6,chatpata|tangy|sweet|creamy|no_cook|snack
+paneer_tikka,Paneer tikka salad,1 plate,veg,326.8,20.9,17.9,19.0,1.8,spicy|chatpata|snack|dinner
+soya_tikka,Tandoori soya tikka,1 plate,veg,215.3,23.6,13.0,5.6,8.6,spicy|chatpata|snack|dinner
+chilli_paneer_dry,Chilli paneer (light),1 plate,veg,331.9,20.1,17.3,20.1,2.2,spicy|savory|dinner|snack
+chicken_tikka_bites,Chicken tikka bites,1 plate,nonveg,328.3,34.6,5.1,18.9,0.8,spicy|chatpata|snack|dinner
+fish_tikka,Fish tikka,1 plate,nonveg,214.9,31.0,2.2,8.9,0.0,spicy|dinner|snack
+egg_white_bhurji,Spicy egg white bhurji,1 plate,egg,117.2,17.2,4.0,3.4,1.6,spicy|savory|breakfast|quick
+masala_poha_peanut,Masala poha with peanuts,1 plate,veg,271.2,7.4,38.1,9.6,4.6,savory|tangy|breakfast|quick
+moong_chilla,Moong dal chilla,2 chillas,veg,222.4,12.5,28.8,5.8,5.7,savory|spicy|breakfast|dinner
+besan_chilla_veg,Besan veggie chilla,2 chillas,veg,235.9,10.8,24.0,8.2,6.1,savory|spicy|breakfast|quick
+oats_chilla,Masala oats chilla,2 chillas,veg,259.2,9.1,32.5,7.8,6.5,savory|spicy|breakfast|quick
+paneer_bhurji_roti,Paneer bhurji with roti,1 plate,veg,456.7,22.2,52.4,17.0,8.3,spicy|savory|comfort|lunch|dinner
+makhana_masala,Roasted masala makhana,1 bowl,veg,126.6,4.6,19.3,3.6,0.0,crunchy|savory|snack|quick
+chana_peanut_mix,Chana-peanut munch mix,1 small bowl,veg,183.0,9.8,18.9,7.4,7.9,crunchy|savory|snack|no_cook
+masala_papad,Masala papad (roasted),2 papads,veg,103.5,6.7,12.4,0.9,5.4,crunchy|chatpata|snack|quick
+corn_bhel,Corn and puffed-poha bhel,1 bowl,veg,195.4,6.8,29.7,5.2,4.6,crunchy|chatpata|snack
+banana_oats_shake,Banana oats shake,1 glass,veg,333.5,11.7,47.1,9.8,4.0,sweet|creamy|drink|breakfast|no_cook
+cocoa_banana_shake,Chocolate banana protein shake,1 glass,veg,306.9,12.8,34.3,13.4,5.5,sweet|chocolate|creamy|drink|snack|no_cook
+dates_shake,Khajoor milkshake,1 glass,veg,279.0,9.9,30.4,12.9,3.3,sweet|creamy|drink|no_cook
+fruit_curd_bowl,Fruit dahi bowl,1 bowl,veg,222.2,7.3,29.0,8.3,3.8,sweet|creamy|refreshing|breakfast|dessert|no_cook
+apple_cinnamon_oats,Apple cinnamon oats,1 bowl,veg,347.4,12.0,49.2,9.7,6.4,sweet|comfort|breakfast|quick
+light_kheer,Light rice kheer,1 katori,veg,241.3,8.6,30.0,9.5,1.1,sweet|creamy|comfort|dessert
+meetha_dalia_protein,Meetha dalia with nuts,1 bowl,veg,330.6,11.9,45.9,10.6,4.3,sweet|comfort|breakfast
+light_suji_halwa,Light suji halwa,1 small katori,veg,266.8,7.0,34.8,10.8,3.0,sweet|comfort|dessert
+peanut_chikki_bites,Peanut gud bites,2 pieces,veg,157.1,5.0,16.2,8.0,2.1,sweet|crunchy|dessert|snack
+dates_almond_balls,Date and almond laddoo,2 laddoos,veg,192.1,3.9,27.9,6.6,5.0,sweet|chocolate|dessert|snack|no_cook
+cocoa_curd_mousse,Chocolate dahi mousse,1 bowl,veg,182.6,7.1,26.2,5.8,3.0,sweet|chocolate|creamy|dessert|no_cook
+papaya_pom_chaat,Papaya anar fruit chaat,1 bowl,veg,96.3,1.4,19.7,0.7,6.9,sweet|tangy|refreshing|snack|no_cook
+light_khichdi,Moong dal khichdi (light),1 bowl,veg,318.8,13.3,53.7,4.8,6.9,comfort|savory|dinner|lunch
+masoor_soup,Masoor dal soup,1 big bowl,veg,182.1,10.7,25.5,3.7,6.0,comfort|savory|dinner|light
+palak_paneer_light,Palak paneer (light),1 katori + 2 roti,veg,500.4,25.4,55.2,18.9,11.7,comfort|creamy|lunch|dinner
+egg_curry_light,Egg curry (light) with roti,1 plate,egg,424.6,21.2,45.5,17.0,9.5,comfort|spicy|lunch|dinner
+chicken_curry_light,Home chicken curry (light),1 katori + rice,nonveg,538.7,39.0,46.9,21.1,3.7,comfort|spicy|lunch|dinner
+rajma_bowl,Rajma rice bowl,1 bowl,veg,382.0,13.8,65.2,6.4,10.5,comfort|spicy|lunch
+chole_roti,Chole with 2 roti,1 plate,veg,464.2,17.6,69.1,10.3,14.8,comfort|spicy|chatpata|lunch|dinner
+soya_pulao,Soya matar pulao,1 plate,veg,396.5,21.0,58.7,6.7,9.3,comfort|savory|lunch|dinner
+paneer_paratha_curd,Paneer paratha with dahi,1 paratha + dahi,veg,395.1,18.2,43.0,16.4,5.7,comfort|savory|breakfast
+veg_dalia_khichdi,Vegetable dalia khichdi,1 bowl,veg,289.3,12.1,46.8,5.1,9.0,comfort|savory|dinner|light
+mushroom_matar_roti,Mushroom matar with roti,1 plate,veg,339.8,15.4,52.0,6.8,15.6,comfort|spicy|dinner
+paneer_sandwich,Paneer veggie sandwich,1 sandwich,veg,302.4,14.4,31.4,12.5,2.5,savory|quick|breakfast|snack
+egg_paratha,Egg paratha,1 paratha,egg,291.1,12.2,34.0,11.4,6.2,savory|comfort|breakfast
+masala_chaas,Masala chaas,1 big glass,veg,75.2,4.4,5.7,3.9,0.3,refreshing|tangy|drink|no_cook
+jaljeera_light,Nimbu-pudina shikanji,1 glass,veg,33.8,0.4,8.2,0.1,0.2,refreshing|tangy|drink|no_cook
+kheera_raita_bowl,Kheera pudina raita,1 bowl,veg,108.3,5.9,9.8,5.0,1.9,refreshing|creamy|no_cook|snack
+chicken_salad,Chicken salad bowl,1 bowl,nonveg,266.8,27.7,6.4,14.3,3.3,refreshing|tangy|lunch|dinner
+chana_corn_salad,Chana corn salad,1 bowl,veg,217.4,10.6,32.5,3.2,8.3,refreshing|tangy|chatpata|lunch|no_cook
